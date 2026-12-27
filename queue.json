@@ -1,1 +1,65 @@
-{"at":"2026-12-26T22:15:31Z","posts":[{"who":"azeem","id":"2136938369460613378","about":"Lindy credential disclosure delay","say":"Ask who carries the loss for anything done with those credentials during the three days"},{"who":"MelvinInvests","id":"2136948928729993302","about":"Nvidia neocloud financing risk","say":"Point out that a neocloud short of financing still leaves its lenders holding the debt"},{"who":"saso_capital","id":"2136939300981711097","about":"Week of cyber incidents listed","say":"Point out that several of the listed leaks came through outside vendors"},{"who":"faststocknewss","id":"2136927221558149386","about":"CoreWeave default odds and debt","say":"Point out that a $132.5bn backlog only helps if the customers behind it keep paying"},{"who":"danielisdizzy","id":"2136920198489702491","about":"CoreWeave debt and Meta-backed loan","say":"Ask how much of the $132.5bn backlog sits with Meta"},{"who":"rubendominguez","id":"2136915206798528650","about":"Oracle AI spending and cash burn","say":"Ask whether the build pays for itself before the old debt comes due"},{"who":"Sam_Badawi","id":"2136915032139313401","about":"Oracle 30-year bond yield rising","say":"Point out that a rising bond yield is the credit market marking the AI spending"},{"who":"stocksnipa","id":"2136907377832268213","about":"IREN $20.3bn backlog partners","say":"Point out that Microsoft is close to half of the $20.3bn backlog"},{"who":"TheTranscript_","id":"2136899852919558454","about":"Dell checks neocloud cash flows","say":"Say that weekly cash-flow reviews with neoclouds are a credit check by another name"},{"who":"CyberSecLad","id":"2136862104023863621","about":"Agents given copied staff keys","say":"Point out that copied staff keys already allowed the export"},{"who":"bamitav","id":"2136839631500873851","about":"Who answers for an agent loss","say":"Ask what the agent was allowed to decide without approval"},{"who":"LuisBerruga","id":"2136834624273715255","about":"Bank terms for customer AI agents","say":"Point out that the customer carries mistakes from both its own agent and the bank's"},{"who":"AlbertAnaBoss","id":"2136807849216905375","about":"SB Energy cash vs build costs","say":"Point out that rent credits do not repay lenders who funded an unfinished building"},{"who":"shanaka86","id":"2136791009690616133","about":"Nvidia prepaid forward in SB Energy","say":"Ask which exit unlocks Nvidia's $1.5bn now the listing is paused"},{"who":"binliu123","id":"2136763973177327699","about":"OpenAI 2027 compute bill vs revenue","say":"Point out that OpenAI's cash covers less than its signed compute bills"}]}
+{
+  "at": "2026-12-27T07:13:29Z",
+  "posts": [
+    {
+      "who": "azeem",
+      "id": "2136938369460613378",
+      "about": "Lindy took 3 days to flag a leak",
+      "say": "Ask whether Lindy's terms cap what it owes for a credential leak"
+    },
+    {
+      "who": "deanwball",
+      "id": "2136897239305855110",
+      "about": "Writing the next system card",
+      "say": "Ask who outside the lab actually relies on a system card"
+    },
+    {
+      "who": "shl",
+      "id": "2136820446138097888",
+      "about": "The era of over engineering",
+      "say": "Say agents make over-building cheap now and costly to maintain later"
+    },
+    {
+      "who": "nathanbenaich",
+      "id": "2136724289952809193",
+      "about": "Being called sub frontier",
+      "say": "Ask what spend level moves a lab from sub frontier to frontier"
+    },
+    {
+      "who": "marketsday",
+      "id": "2137062884085764133",
+      "about": "Oracle FCF minus $24.4bn in Q2",
+      "say": "Ask how much Oracle owes in leases that have not started yet"
+    },
+    {
+      "who": "CreusMoreira",
+      "id": "2137072068491633066",
+      "about": "BBVA limits sharing logins with AI",
+      "say": "Ask who carries the loss when an agent holding a password moves money"
+    },
+    {
+      "who": "majgeoinvesting",
+      "id": "2137045461697532020",
+      "about": "A data centre capex tracker",
+      "say": "Ask if the tracker splits owned capex from leased capacity"
+    },
+    {
+      "who": "livemint",
+      "id": "2137036502987395168",
+      "about": "SpaceX wants 10GW of compute in 2027",
+      "say": "Say 10GW is a financing story first and a compute story second"
+    },
+    {
+      "who": "ren_stocks",
+      "id": "2137043911965073811",
+      "about": "Wells Fargo sees $2T AI build",
+      "say": "Ask what happens to lenders if GPU rent falls to the betting market's $2"
+    }
+  ],
+  "quote": {
+    "who": "Ric_RTP",
+    "id": "2136835940437876752",
+    "about": "SoftBank freezes Ohio campus IPO",
+    "say": "Ask what the $105bn guarantee is worth if the Ohio buildings never finish"
+  }
+}
