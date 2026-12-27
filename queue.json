@@ -1,65 +1,47 @@
 {
-  "at": "2026-12-27T07:13:29Z",
+  "at": "2026-12-27T21:01:06Z",
   "posts": [
+    {
+      "who": "shl",
+      "id": "2137148207188591050",
+      "about": "AI spend as a moat against rivals",
+      "say": "Ask whose balance sheet carries the spend if the margins never come back"
+    },
+    {
+      "who": "azeem",
+      "id": "2137175163061895656",
+      "about": "AI stocks shaken like Lego blocks",
+      "say": "Say the credit market is shaking too, with hyperscaler default protection at record prices"
+    },
     {
       "who": "azeem",
       "id": "2136938369460613378",
-      "about": "Lindy took 3 days to flag a leak",
-      "say": "Ask whether Lindy's terms cap what it owes for a credential leak"
+      "about": "AI agent vendor leaked credentials",
+      "say": "Ask who pays to rotate every leaked key after a three-day delay"
     },
     {
-      "who": "deanwball",
-      "id": "2136897239305855110",
-      "about": "Writing the next system card",
-      "say": "Ask who outside the lab actually relies on a system card"
+      "who": "Mindset4Money_X",
+      "id": "2137273311394484539",
+      "about": "Index EPS riding on four chip firms",
+      "say": "Ask how much of the chip earnings bet rests on debt-funded capex"
     },
     {
-      "who": "shl",
-      "id": "2136820446138097888",
-      "about": "The era of over engineering",
-      "say": "Say agents make over-building cheap now and costly to maintain later"
+      "who": "gou_xiu83",
+      "id": "2137238077399589314",
+      "about": "Ohio mega campus IPO paused",
+      "say": "Ask who carries a half-built campus if the 90% debt stack stalls"
     },
     {
-      "who": "nathanbenaich",
-      "id": "2136724289952809193",
-      "about": "Being called sub frontier",
-      "say": "Ask what spend level moves a lab from sub frontier to frontier"
-    },
-    {
-      "who": "marketsday",
-      "id": "2137062884085764133",
-      "about": "Oracle FCF minus $24.4bn in Q2",
-      "say": "Ask how much Oracle owes in leases that have not started yet"
-    },
-    {
-      "who": "CreusMoreira",
-      "id": "2137072068491633066",
-      "about": "BBVA limits sharing logins with AI",
-      "say": "Ask who carries the loss when an agent holding a password moves money"
-    },
-    {
-      "who": "majgeoinvesting",
-      "id": "2137045461697532020",
-      "about": "A data centre capex tracker",
-      "say": "Ask if the tracker splits owned capex from leased capacity"
-    },
-    {
-      "who": "livemint",
-      "id": "2137036502987395168",
-      "about": "SpaceX wants 10GW of compute in 2027",
-      "say": "Say 10GW is a financing story first and a compute story second"
-    },
-    {
-      "who": "ren_stocks",
-      "id": "2137043911965073811",
-      "about": "Wells Fargo sees $2T AI build",
-      "say": "Ask what happens to lenders if GPU rent falls to the betting market's $2"
+      "who": "GlobalMktObserv",
+      "id": "2137247777260196264",
+      "about": "Chip cash flow up, hyperscalers down",
+      "say": "Ask who funds the gap once hyperscaler buyers stop paying from cash"
     }
   ],
   "quote": {
-    "who": "Ric_RTP",
-    "id": "2136835940437876752",
-    "about": "SoftBank freezes Ohio campus IPO",
-    "say": "Ask what the $105bn guarantee is worth if the Ohio buildings never finish"
+    "who": "trevornoren",
+    "id": "2137285446669594946",
+    "about": "Hyperscaler CDS at record prices",
+    "say": "Ask who is writing the protection, and what happens if they need it too"
   }
 }
