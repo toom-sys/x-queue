@@ -1,61 +1,126 @@
 {
-  "at": "2026-12-28T15:28:49Z",
+  "at": "2026-12-28T20:18:06Z",
   "posts": [
     {
-      "who": "HeyAlvaAI",
-      "id": "2137570064945537353",
-      "about": "OpenAI misses enterprise target",
-      "why": "WSJ: OpenAI missed its enterprise target by 42%. Big Tech still plans more 2027 spend.",
-      "say": "Ask what the 42% WSJ miss is measured against, bookings or revenue"
+      "who": "amasad",
+      "id": "2137584473013453165",
+      "about": "Big Tech spies and charges now",
+      "why": "Quotes Anthropic: a Claude Desktop test checked some accounts for resale, not chats.",
+      "say": "Push back that catching resellers is fair, but users should be told what is checked"
     },
     {
-      "who": "Seixas_Capital",
-      "id": "2137558537727340779",
-      "about": "The bear case on Oracle",
-      "why": "Oracle closed at $120.04 on 24 Dec, down 38.4% on the year, with a $638bn backlog.",
-      "say": "Say a $638bn backlog is only as good as the buyers behind it, not a floor"
+      "who": "MaryamMiradi",
+      "id": "2137643572010881102",
+      "about": "Twenty AI agent evaluation tools",
+      "why": "Lists 20 open-source agent eval tools, DeepEval to SWE-bench. May benchmark six next.",
+      "say": "Ask which of the 20 she would run first on an agent already in production"
     },
     {
-      "who": "Abbyxvx87",
-      "id": "2137560322160378068",
-      "about": "Neocloud takeovers by 2027",
-      "why": "SemiAnalysis predicts four or more neocloud deals by 2027. Neoclouds rent out GPUs.",
-      "say": "Guess which kind of buyer moves first on neoclouds before end 2027"
+      "who": "McDonaghMatthew",
+      "id": "2137643613676851327",
+      "about": "Bot wins back a denied claim",
+      "why": "Family story: a bot found a policy clause, called up, got a $900 denial reversed.",
+      "say": "Joke that the real skill was sitting through the hold music"
     },
     {
-      "who": "murtuza_merc",
-      "id": "2137566345407676680",
-      "about": "AI coding and security flaws",
-      "why": "OKX boss says AI does 99% of staff coding. A test found known flaws in 45% of AI tasks.",
-      "say": "Ask how the 45% flaw test checked the code, scanner or human review"
+      "who": "markfenner",
+      "id": "2137643123836641544",
+      "about": "SGLang turns off a 12% speed-up",
+      "why": "SGLang: 12% more input throughput on 32K prompts, near zero if cached. Off by default.",
+      "say": "Ask how a team spots cached-heavy traffic before switching it on"
     },
     {
-      "who": "jordanhudgens",
-      "id": "2137566827802698095",
-      "about": "Gemini Titanium found Chrome bugs",
-      "why": "Google says Gemini Titanium found 140 unknown Chrome bugs. Access is vetted partners only.",
-      "say": "Ask what he has built so far without Titanium access"
+      "who": "tanayj",
+      "id": "2137639975751487523",
+      "about": "Tinkerbench: agents fine-tune models",
+      "why": "Tinkerbench gives agents $250 to fine-tune a small model. Best lifted scores about 30%.",
+      "say": "Ask what the best agents did with the $250 that the weaker ones didn't"
     },
     {
-      "who": "iCarossio",
-      "id": "2137565766941634717",
-      "about": "Five years building AI hackers",
-      "why": "CTO of Escape Security, building AI hackers for five years across the US and France.",
-      "say": "Say I build agents on the side and ask what an AI hacker tests first"
+      "who": "rtehrani",
+      "id": "2137628665173184848",
+      "about": "OpenAI Q4 revenue growth slows",
+      "why": "FT: OpenAI fell behind its Q4 sales targets. It burned $13.5bn last quarter.",
+      "say": "Ask if a missed Q4 target matters more if the IPO lands in the first half of 2027"
     },
     {
-      "who": "hosseeb",
-      "id": "2137567248319496193",
-      "about": "2027 crypto predictions",
-      "why": "Dragonfly partner predicts 2027 is tough for crypto ideology, trading off security.",
-      "say": "Ask what would change his mind about 2027 being a tough year"
+      "who": "bindureddy",
+      "id": "2137614774079049942",
+      "about": "Her top five 2027 model releases",
+      "why": "Her five 2027 model releases include Astra 6.0 and DeepSeek Flash. She leaves out Opus.",
+      "say": "Guess DeepSeek Flash ends 2027 with the most users of her five"
     },
     {
-      "who": "McnallieM",
-      "id": "2137569707511398419",
-      "about": "Nvidia builds models, rents chips",
-      "why": "Jensen Huang said Nvidia will be a frontier model maker while also selling chips to labs.",
-      "say": "Compare Nvidia making models with Amazon selling to sellers it competes with"
+      "who": "HenrikZeberg",
+      "id": "2137624889108693158",
+      "about": "Cash left after AI capital spending",
+      "why": "Cash left per $100 of operating cash after capex: Microsoft $31, Amazon -$28, Oracle -$84.",
+      "say": "Compare Oracle at minus $84 with Amazon at minus $28, both positive in 2023"
+    },
+    {
+      "who": "MelvinInvests",
+      "id": "2137605756484755489",
+      "about": "Five firms drive 55% of capex rise",
+      "why": "Morgan Stanley: five firms make 55% of the 2026 capex rise. He expects a bigger 2027.",
+      "say": "Ask what would change his view that 2027 capex beats 2026"
+    }
+  ],
+  "waiting": [
+    {
+      "who": "vivekvarma05",
+      "id": "2137541546543317352",
+      "about": "Asks what you are working on",
+      "say": "Say you build AI agents on the side and map the money behind the AGI race",
+      "why": "Under your reply asking Varma what he is working on"
+    },
+    {
+      "who": "turkmenite",
+      "id": "2137538542343762316",
+      "about": "Asks for a follow reminder",
+      "say": "Say no rush, good to meet you",
+      "why": "Under your reply to PascuXavi saying pleasure to connect"
+    },
+    {
+      "who": "wunderwuzzi23",
+      "id": "2137538311497662527",
+      "about": "Says use normal disclosure rules",
+      "say": "Ask whether a 30-day disclosure window is fair to vendors",
+      "why": "Under your reply asking who decides a finding is safe to share"
+    },
+    {
+      "who": "DavviCCW",
+      "id": "2137375086734934025",
+      "about": "Asks if daily advice app has market",
+      "say": "Ask whether they have tested it on a small group yet",
+      "why": "Under your reply to AuerDigital asking what they are working on"
+    },
+    {
+      "who": "Awu0818",
+      "id": "2137353128504688981",
+      "about": "Separate edges make split checkable",
+      "say": "Say each edge should keep its own source link",
+      "why": "Under your reply agreeing to split equity from compute credits"
+    },
+    {
+      "who": "mithunsiddharth",
+      "id": "2137332200907686088",
+      "about": "Notes $70.7bn due, asks to connect",
+      "say": "Ask which line in the prospectus surprised them most",
+      "why": "Under your post on Anthropic's $900.9bn commitment"
+    },
+    {
+      "who": "AuerDigital",
+      "id": "2137308294230229384",
+      "about": "Asks what you are working on",
+      "say": "Say you build agents on the side and map the money behind the AGI race",
+      "why": "Under your reply asking AuerDigital what they are working on"
+    },
+    {
+      "who": "ssujayv",
+      "id": "2137307372204986628",
+      "about": "Building a social growth platform",
+      "say": "Ask what users struggle with most",
+      "why": "Under your reply asking ssujayv what they are building"
     }
   ]
 }
