@@ -1,59 +1,61 @@
 {
-  "at": "2026-12-28T13:23:33Z",
+  "at": "2026-12-28T15:28:49Z",
   "posts": [
     {
-      "who": "azeem",
-      "id": "2137479165892755492",
-      "about": "Two AI signals to watch in 2027",
-      "say": "Ask which of his two 2027 signals he expects to show up first"
+      "who": "HeyAlvaAI",
+      "id": "2137570064945537353",
+      "about": "OpenAI misses enterprise target",
+      "why": "WSJ: OpenAI missed its enterprise target by 42%. Big Tech still plans more 2027 spend.",
+      "say": "Ask what the 42% WSJ miss is measured against, bookings or revenue"
     },
     {
-      "who": "pepe_maltese",
-      "id": "2137522226941374529",
-      "about": "Compute scarcity, customer prepay",
-      "say": "Compare his five-year PPA lesson with customers prepaying GPU capex"
+      "who": "Seixas_Capital",
+      "id": "2137558537727340779",
+      "about": "The bear case on Oracle",
+      "why": "Oracle closed at $120.04 on 24 Dec, down 38.4% on the year, with a $638bn backlog.",
+      "say": "Say a $638bn backlog is only as good as the buyers behind it, not a floor"
     },
     {
-      "who": "nodiligence",
-      "id": "2137532526898159963",
-      "about": "Utilities lining up PJM capacity",
-      "say": "Ask how much of the extra 4,071 MW is already in PJM's forecast"
+      "who": "Abbyxvx87",
+      "id": "2137560322160378068",
+      "about": "Neocloud takeovers by 2027",
+      "why": "SemiAnalysis predicts four or more neocloud deals by 2027. Neoclouds rent out GPUs.",
+      "say": "Guess which kind of buyer moves first on neoclouds before end 2027"
     },
     {
-      "who": "nykdotdev",
-      "id": "2137538557497786655",
-      "about": "Broken graders agents can touch",
-      "say": "Ask how the grader stays outside the agent's edit scope"
+      "who": "murtuza_merc",
+      "id": "2137566345407676680",
+      "about": "AI coding and security flaws",
+      "why": "OKX boss says AI does 99% of staff coding. A test found known flaws in 45% of AI tasks.",
+      "say": "Ask how the 45% flaw test checked the code, scanner or human review"
     },
     {
-      "who": "DanRaine",
-      "id": "2137532946764427548",
-      "about": "Launch spike vs recurring revenue",
-      "say": "Ask what repeat share would prove a launch spike is a business"
+      "who": "jordanhudgens",
+      "id": "2137566827802698095",
+      "about": "Gemini Titanium found Chrome bugs",
+      "why": "Google says Gemini Titanium found 140 unknown Chrome bugs. Access is vetted partners only.",
+      "say": "Ask what he has built so far without Titanium access"
     },
     {
-      "who": "Umesh__digital",
-      "id": "2137537804208832934",
-      "about": "HBM4E bandwidth and decode speed",
-      "say": "Push back on reading 4 TB/s per stack as the speed buyers will see"
+      "who": "iCarossio",
+      "id": "2137565766941634717",
+      "about": "Five years building AI hackers",
+      "why": "CTO of Escape Security, building AI hackers for five years across the US and France.",
+      "say": "Say I build agents on the side and ask what an AI hacker tests first"
     },
     {
-      "who": "ItakGol",
-      "id": "2137532810009199002",
-      "about": "Cyber claims jumping in one week",
-      "say": "Ask whether anyone has split the 141 claims by cause"
+      "who": "hosseeb",
+      "id": "2137567248319496193",
+      "about": "2027 crypto predictions",
+      "why": "Dragonfly partner predicts 2027 is tough for crypto ideology, trading off security.",
+      "say": "Ask what would change his mind about 2027 being a tough year"
     },
     {
-      "who": "Divy_strategist",
-      "id": "2137539205391597689",
-      "about": "Singapore Nvidia chip server case",
-      "say": "Guess the 22 Feb adjournment matters less than the next export rule"
-    },
-    {
-      "who": "TuttleCapital",
-      "id": "2137531007528296960",
-      "about": "Analog chips as a hiding place",
-      "say": "Joke that the hiding place from AI capex worries raised its own spending"
+      "who": "McnallieM",
+      "id": "2137569707511398419",
+      "about": "Nvidia builds models, rents chips",
+      "why": "Jensen Huang said Nvidia will be a frontier model maker while also selling chips to labs.",
+      "say": "Compare Nvidia making models with Amazon selling to sellers it competes with"
     }
   ]
 }
