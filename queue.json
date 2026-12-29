@@ -1,217 +1,202 @@
 {
-  "at": "2026-12-29T21:04:50Z",
+  "at": "2026-12-29T22:06:01Z",
   "posts": [
     {
-      "who": "firstadopter",
-      "id": "2137973624401461528",
-      "about": "Technical leaders are the edge",
-      "why": "He says a technical leader who sets vision and hires well is a tech firm's real edge.",
-      "say": "Ask which AI lab boss passes his Jobs test today"
+      "who": "nodiligence",
+      "id": "2138024788417499197",
+      "about": "OpenAI chip sale and leaseback",
+      "say": "Compare it with aircraft sale-leasebacks. Airlines sell planes to lessors and lease them straight back. The price turns on what the plane is worth at the end."
     },
     {
-      "who": "superalesha",
-      "id": "2137982023780475064",
-      "about": "DeepMind breach in Alphabet 8-K",
-      "why": "Alphabet 8-K: one staff credential let an attacker copy Gemini files on Dec 24-25.",
-      "say": "Ask whether the 8-K says weights or source code"
+      "who": "TeslaBoomerMama",
+      "id": "2138025496797725099",
+      "about": "SpaceX bonds and 2027 capex",
+      "say": "Compare today's spread with the coupon at issue. SpaceX priced its $7bn of 2031 notes at 5.350% in its $25bn debut bond sale on 23 June."
     },
     {
-      "who": "commando_skiipz",
-      "id": "2137991348213133740",
-      "about": "Attacks will target model weights",
-      "why": "He expects more attacks on model weights as labs curb cyber use and distillation.",
-      "say": "Guess a date for the first lab to disclose stolen weights"
+      "who": "blockspace",
+      "id": "2138028787464097962",
+      "about": "Virginia data centre power rates",
+      "say": "Ask: what collateral backs the minimum charges? Dominion's GS-5 terms set it at $1.5 million per megavolt-ampere, with a 70% exemption if credit tests are met."
     },
     {
-      "who": "GlobalMktObserv",
-      "id": "2137972803533967800",
-      "about": "AI build bigger than railroads",
-      "why": "Columbia estimate: $10.3tn AI build 2025-32, 3.63% of US GDP a year vs 2.24% railroads.",
-      "say": "Compare with the railroads and ask how much is borrowed"
+      "who": "danielisdizzy",
+      "id": "2138031652227985533",
+      "about": "Oracle GPUs for Meta's Muse",
+      "say": "Ask: how much spare capacity is left for that buffer? On its December call, Oracle said its GPU fleet was running at 98% utilisation, which leaves little slack."
     },
     {
-      "who": "ChurchillWw",
-      "id": "2137968650120487068",
-      "about": "1MW racks need 18,500 amps",
-      "why": "Racks went from 5-10kW to 200kW; 1MW at 54V DC needs about 18,500 amps.",
-      "say": "Say higher-voltage DC looks unavoidable for old halls"
+      "who": "PForever1052",
+      "id": "2138031085896487333",
+      "about": "Capex versus operating cash flow",
+      "say": "Compare the quarterly claim with the latest annual filings. In its fiscal 2026 10-K, Oracle's capex was 174% of operating cash flow, the only one of five above 100%."
     },
     {
-      "who": "Jamesbuilds01",
-      "id": "2137945488812920847",
-      "about": "Chip export bill hits GPU rental",
-      "why": "Trump said he'd let a chip export bill become law; it makes firms track chips.",
-      "say": "Say rental rates are the cleanest read on the bill"
+      "who": "josenajarro",
+      "id": "2138026719692898311",
+      "about": "HPE CEO on funding AI demand",
+      "say": "Ask: which source of capital runs thin first? Bain estimates the industry needs $6 trillion in sales by 2031 to keep the funding flowing."
     },
     {
-      "who": "convequity",
-      "id": "2137964363566944450",
-      "about": "CUDA Tile eases a move off Nvidia",
-      "why": "They argue code written in tiles is easier to move from Nvidia to TPUs and custom chips.",
-      "say": "Push back: the lock-in is the tooling, not the kernels"
+      "who": "leblogALupus",
+      "id": "2137992964672454953",
+      "about": "AI credit spreads and CDS levels",
+      "say": "Compare these levels with early November. CoreWeave's five-year default swaps spiked above 1,289 basis points on 5 November, then eased to around 1,155 the next day."
     },
     {
-      "who": "rubendominguez",
-      "id": "2137963219444535592",
-      "about": "More tokens bought, less spent",
-      "why": "Ramp AI Index: US firms bought 8.1% more tokens and paid 10.6% less in 4 weeks to 27 Nov.",
-      "say": "Ask if the 10.6% is price cuts or a move to cheaper models"
+      "who": "jigyasa_grover",
+      "id": "2138003038241755208",
+      "about": "Gemini code stolen over Christmas",
+      "say": "Ask: what does Google's own statement say was taken? Its 29 December note says the attacker got copies of code from two Gemini models, and reports no tampering."
     },
     {
-      "who": "Abbyxvx87",
-      "id": "2137967208018165943",
-      "about": "IREN AI revenue from $3m to $200m",
-      "why": "IREN AI revenue: $3m in FY24 to $200m last quarter; $9.7bn Microsoft deal over 5 years.",
-      "say": "Ask what would make them less bullish on one big customer"
+      "who": "ChrisRMcGuire",
+      "id": "2138026385029374406",
+      "about": "Security rules for frontier labs",
+      "say": "Guess when a minimum security rule for labs arrives. Critical infrastructure rules usually follow a breach by years, and tend to start as voluntary guidance."
+    },
+    {
+      "who": "TriACJ1409",
+      "id": "2138030045666914358",
+      "about": "Microsoft moving to its own models",
+      "say": "Ask: can users see which model answered them? One PowerPoint deck made in Copilot can pass through as many as three AI models before it appears on screen."
+    },
+    {
+      "who": "RealMarvelX",
+      "id": "2137967029923578001",
+      "about": "Anthropic tips on wasted tokens",
+      "say": "Ask: which instruction did they remove first? Anthropic says it cut over 80% of Claude Code's system prompt for newer models with no measurable loss on coding tests."
+    },
+    {
+      "who": "Sonofpeace0001",
+      "id": "2138031790141186062",
+      "about": "MCP servers shipping their skills",
+      "say": "Ask: do work accounts load vendor skills automatically? Skills over MCP is on by default for Pro, Max and Ultra, and off by default for Team and Enterprise."
+    },
+    {
+      "who": "fammetaX",
+      "id": "2138023878370963846",
+      "about": "FCC raises Starmind altitude ceiling",
+      "say": "Guess when the first of these satellites actually flies. A licence for a million spacecraft is cheap to grant. Launch cadence is the harder limit, not altitude."
     },
     {
       "who": "gabriel_weil",
-      "id": "2137974745148661813",
-      "about": "Op-ed: AI firms need liability cover",
-      "why": "WaPo op-ed: AI firms should pay for harms and carry liability insurance sized to the risk.",
-      "say": "Ask what sets the limit when there is no loss history"
-    },
-    {
-      "who": "StableBread",
-      "id": "2137956312101380146",
-      "about": "AI-linked breaches cost $1m more",
-      "why": "IBM July 2026: average breach $4.99m; AI-linked attacks averaged $6.0m.",
-      "say": "Say the $1m gap is the number, then ask for it by industry"
-    },
-    {
-      "who": "Bamdalas",
-      "id": "2137987013487792194",
-      "about": "Polite scam beat 3 AI filters",
-      "why": "Three free prompt-injection filters were tested on 79 emails; a polite scam got past all.",
-      "say": "Ask what the polite email actually said"
-    },
-    {
-      "who": "vibecoderoliver",
-      "id": "2137967482946408759",
-      "about": "Labs wiping out startups overnight",
-      "why": "He says a $20m Series A tax startup could become next month's ChatGPT feature.",
-      "say": "Joke about the new must-have slide in every Series A deck"
-    },
-    {
-      "who": "Rus_Khairullin",
-      "id": "2137949363217281234",
-      "about": "Would you let an agent trade?",
-      "why": "Nansen's CEO was asked whether people can trust AI agents to trade with their money.",
-      "say": "Say trust comes from limits, and name two you'd want"
+      "id": "2137975816625774717",
+      "about": "Op-ed on AI liability cover",
+      "say": "Ask: who prices a risk that has no claims history yet? New liability lines usually start with low limits and narrow wording until enough losses have been paid."
     }
   ],
   "quote": {
-    "who": "SeekingAlpha",
-    "id": "2138013594407338226",
-    "about": "Burry: AI infra bubble has busted",
-    "why": "Burry says data-centre financing is worsening and now sees capex peaking within a year.",
-    "say": "Guess the month the first big data-centre debt deal gets pulled, if he is right"
+    "who": "WOLF_Financial",
+    "id": "2137961720358240700",
+    "about": "Google TPU output to match Nvidia",
+    "say": "Push back on treating factory output as market share. Matching Nvidia's production says nothing about how many of those chips buyers outside Google will take."
   },
   "waiting": [
     {
       "who": "danbibik_",
       "id": "2137984821729329656",
       "about": "Building 4-agent email automation",
-      "say": "Ask what each of the four agents does, then share one of your own builds",
-      "why": "Under your reply welcoming Dan as a new connection"
+      "say": "Ask: what does each of the four agents handle? Splitting email into separate agents usually means one sorts, one drafts and one decides what needs a person.",
+      "why": "Under your reply welcoming Dan to connect"
     },
     {
       "who": "thevdm_",
       "id": "2137984484926439522",
-      "about": "WakeZ uses haptic vibrations",
-      "say": "Ask what the trials measured and what the pre-seed money is for",
-      "why": "Under your question on what WakeZ does and what the pre-seed is for"
+      "about": "WakeZ trials on wrist vibrations",
+      "say": "Ask: what did the trials measure? A published paper helps, but sample size and the comparison group decide how much weight its findings carry.",
+      "why": "Under your question on WakeZ and its pre-seed"
     },
     {
       "who": "bart",
       "id": "2137963819666153924",
       "about": "Paid or free isn't the test",
-      "say": "Ask what the criterion actually is, then",
-      "why": "Under your question on whether a free clinician tool counts"
-    },
-    {
-      "who": "jromie14",
-      "id": "2137950147011375505",
-      "about": "Jokes it was approved eyes closed",
-      "say": "Joke back about who signed it off, in one line",
-      "why": "Under your post saying $ANT is strange"
+      "say": "Ask: what is the test instead, in one line? Product rules often turn on whether software is supplied in the course of business, not on whether money changes hands.",
+      "why": "Under your question on a free clinician tool"
     },
     {
       "who": "MarketLensLive",
       "id": "2137941297491235199",
-      "about": "0.13x vs a 1.5x trigger gap",
-      "say": "Agree it is about customer backing, and ask which number they watch",
-      "why": "Under your post on Nvidia debt at 0.13x a year's earnings"
+      "about": "0.13x versus a 1.5x trigger",
+      "say": "Ask: which sign of customer backing would they watch first? Guarantees and purchase commitments often sit in footnotes, so they surface later than debt.",
+      "why": "Under your post on Nvidia debt at 0.13x"
     },
     {
       "who": "jeffersonchoi",
       "id": "2137936762047725763",
       "about": "AI does code and art; she writes",
-      "say": "Joke that she holds the real veto, and ask what the game is",
-      "why": "Under your question on which parts he uses AI for"
+      "say": "Joke that the writer always gets the final cut. Ask whether the story is finished, and whether players get to choose how it ends.",
+      "why": "Under your question on which parts use AI"
     },
     {
       "who": "vivekvarma05",
       "id": "2137906088351563992",
       "about": "Hardware or software side?",
-      "say": "Say which side drew you in, in one line",
-      "why": "Under your reply on wanting to get into wearable health tech"
+      "say": "Say which side drew you in, in one line. Then ask: which is harder as an indie developer, building the product or getting it distributed?",
+      "why": "Under your reply on wearable health tech"
     },
     {
       "who": "umarnoor2405",
       "id": "2137897874180489352",
       "about": "Keeping up with the pace. You?",
-      "say": "Say what you are building this week in one line",
-      "why": "Under your reply welcoming Umar as a new connection"
+      "say": "Ask: what does that pace look like in a developer community? Then say in one line what you have been reading over the holiday.",
+      "why": "Under your reply welcoming Umar to connect"
     },
     {
       "who": "IvicaDukoski",
       "id": "2137894337086451762",
       "about": "For every business owner, see site",
-      "say": "Ask which customer it helps most, rather than everyone",
-      "why": "Under your question on what problem it solves and for whom"
+      "say": "Ask: which single type of business gets the most from it? A product pitched at every business owner is harder to explain than one built for a narrow first customer.",
+      "why": "Under your question on the problem and buyer"
     },
     {
       "who": "Oliver1wtv",
       "id": "2137892341348454782",
       "about": "Using AI to make videos",
-      "say": "Ask which tools he uses and what the videos are for",
+      "say": "Ask: which tools does he use, and what are the videos for? Ask too whether he edits them by hand afterwards, since that is where most of the time tends to go.",
       "why": "Under your question on what he is working on"
     },
     {
       "who": "jromie14",
       "id": "2137852534199095310",
       "about": "MausBot on his own CentOS server",
-      "say": "Ask what is blocking the connection and what it should do first",
-      "why": "Under your question on what he is working on at the moment"
+      "say": "Ask: what is blocking the connection to his server? Self-hosted setups often stall on remote access and permissions rather than on the model itself.",
+      "why": "Under your question on what he is working on"
     },
     {
       "who": "alex_R_78",
       "id": "2137837921075904600",
       "about": "Suggests moving the talk to chat",
-      "say": "Say thanks and that you will message him",
-      "why": "Under your question on what he would recommend"
+      "say": "Say thanks and suggest a time that suits you. Asking one specific question up front, such as which local partner matters most, gives the chat a clear starting point.",
+      "why": "Under your question on the French market"
     },
     {
       "who": "aapakari",
       "id": "2137830152541479406",
       "about": "Commercial or risk: which is harder?",
-      "say": "Say which side needs more convincing in general terms, no names",
-      "why": "Under an older post of yours (2137241941951594845)"
+      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more often in his own work.",
+      "why": "Under your introduction post on your day job"
     },
     {
       "who": "Awu0818",
       "id": "2137721119104770175",
-      "about": "Link per edge; check equity/credits",
-      "say": "Agree, and ask which deal he would split into equity and credits first",
-      "why": "Under your reply agreeing each map edge should keep its link"
+      "about": "Link per edge; equity vs credits",
+      "say": "Ask: which deal to split into equity and credits first? Circular deals are easiest to check where both sides publish the amounts in filings.",
+      "why": "Under your reply on keeping links on edges"
     },
     {
-      "who": "JordanVossAI",
-      "id": "2137678940487680153",
-      "about": "Left corporate; AI keeps costs low",
-      "say": "Ask which layer has saved him the most so far",
-      "why": "Under your question on whether he is working on something"
+      "who": "NearFavor",
+      "id": "2137666657556586865",
+      "about": "NearFavor asks what you are watching",
+      "say": "Say in one line that you follow who funds the AI buildout. Then ask how NearFavor checks that the people it matches are verified.",
+      "why": "Under your introduction post"
+    },
+    {
+      "who": "AuerDigital",
+      "id": "2137655146372907446",
+      "about": "Tested; adding rental software links",
+      "say": "Ask: how many hosts are using it now that testing is done? Ask too which rental software integration hosts ask for most often.",
+      "why": "Under your question on testing with users"
     }
   ]
 }
