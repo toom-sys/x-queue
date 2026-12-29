@@ -1,202 +1,232 @@
 {
-  "at": "2026-12-29T22:06:01Z",
+  "at": "2026-12-29T23:15:52Z",
   "posts": [
     {
-      "who": "nodiligence",
-      "id": "2138024788417499197",
-      "about": "OpenAI chip sale and leaseback",
-      "say": "Compare it with aircraft sale-leasebacks. Airlines sell planes to lessors and lease them straight back. The price turns on what the plane is worth at the end."
+      "who": "pequityresearch",
+      "id": "2137999595258921438",
+      "about": "Nvidia plan to rent Rubin racks",
+      "say": "Ask who carries the resale risk on a rented rack. Renting puts the hardware on Nvidia's books.",
+      "more": "Bernstein says Nvidia's own cost for a GPU system is about a quarter of a neocloud's price. A neocloud is a regional cloud renting GPUs. Nvidia keeps it."
     },
     {
-      "who": "TeslaBoomerMama",
-      "id": "2138025496797725099",
-      "about": "SpaceX bonds and 2027 capex",
-      "say": "Compare today's spread with the coupon at issue. SpaceX priced its $7bn of 2031 notes at 5.350% in its $25bn debut bond sale on 23 June."
+      "who": "CernBasher",
+      "id": "2138032276042559695",
+      "about": "SpaceX borrowing and AI spending",
+      "say": "Ask how fast new capacity must earn its keep. Fitch left SpaceX at BBB+ after its $40bn GPU lease.",
+      "more": "Fitch, a credit rating agency, kept SpaceX at BBB+ after a $40bn lease for Nvidia Vera Rubin chips. Equipment leases stay out of its main debt measure."
     },
     {
-      "who": "blockspace",
-      "id": "2138028787464097962",
-      "about": "Virginia data centre power rates",
-      "say": "Ask: what collateral backs the minimum charges? Dominion's GS-5 terms set it at $1.5 million per megavolt-ampere, with a 70% exemption if credit tests are met."
+      "who": "RunnymedeCap",
+      "id": "2138045799770591733",
+      "about": "10-year Treasury yield above 5%",
+      "say": "Compare today with a week ago. The 10-year yield rose from 4.98% on 18 December to 5.07% now.",
+      "more": "The 10-year Treasury yield is the US government borrowing rate over ten years, a benchmark for loans. It was 4.98% on 18 December and 5.07% on 29 December."
     },
     {
-      "who": "danielisdizzy",
-      "id": "2138031652227985533",
-      "about": "Oracle GPUs for Meta's Muse",
-      "say": "Ask: how much spare capacity is left for that buffer? On its December call, Oracle said its GPU fleet was running at 98% utilisation, which leaves little slack."
+      "who": "mudirshin",
+      "id": "2138045477010681941",
+      "about": "Cipher Barber Lake second 10 years",
+      "say": "Ask whether the second decade is guaranteed by the lab itself. The filing names only a leading AI lab.",
+      "more": "Cipher said on 25 September that extending Barber Lake from 10 to 20 years lifts contracted revenue from $3.8bn to over $9bn. The extra decade adds $5.2bn."
     },
     {
-      "who": "PForever1052",
-      "id": "2138031085896487333",
-      "about": "Capex versus operating cash flow",
-      "say": "Compare the quarterly claim with the latest annual filings. In its fiscal 2026 10-K, Oracle's capex was 174% of operating cash flow, the only one of five above 100%."
+      "who": "MSBIntel",
+      "id": "2138047427999653946",
+      "about": "Goldman trims memory chip exposure",
+      "say": "Push back on reading this as a demand call. Goldman saw the DRAM supply gap peaking in 2027.",
+      "more": "DRAM is the common memory chip in computers and phones. Goldman said on 22 November the DRAM supply gap would be 5.1% in 2027, a 15-year deepest, then 1.2%."
     },
     {
-      "who": "josenajarro",
-      "id": "2138026719692898311",
-      "about": "HPE CEO on funding AI demand",
-      "say": "Ask: which source of capital runs thin first? Bain estimates the industry needs $6 trillion in sales by 2031 to keep the funding flowing."
+      "who": "Bearlovesbull",
+      "id": "2138046591030190421",
+      "about": "SK hynix stacked memory on GPUs",
+      "say": "Ask which chipmaker would adopt it first. SK hynix job ads name Intel and TSMC as partners on the die.",
+      "more": "SK hynix advertised jobs to co-design logic dies for 3D-stacked DRAM, called sHBM, with TSMC and Intel. The logic die is the computing chip memory sits on."
     },
     {
-      "who": "leblogALupus",
-      "id": "2137992964672454953",
-      "about": "AI credit spreads and CDS levels",
-      "say": "Compare these levels with early November. CoreWeave's five-year default swaps spiked above 1,289 basis points on 5 November, then eased to around 1,155 the next day."
+      "who": "jmalchow",
+      "id": "2138038484682334477",
+      "about": "800 VDC data centres in 2027",
+      "say": "Ask how existing halls switch over. Nvidia pitches 800 VDC as a gradual path for older sites.",
+      "more": "800 VDC means 800-volt direct current, which needs fewer cables than low-voltage systems. Nvidia says rack power racks allow hybrid use in older halls."
     },
     {
-      "who": "jigyasa_grover",
-      "id": "2138003038241755208",
-      "about": "Gemini code stolen over Christmas",
-      "say": "Ask: what does Google's own statement say was taken? Its 29 December note says the attacker got copies of code from two Gemini models, and reports no tampering."
+      "who": "CassidyAWaters",
+      "id": "2138047417626906888",
+      "about": "QTS Bessemer data centre campus",
+      "say": "Compare the permanent jobs with the size of the build. QTS expects about 350 permanent roles from $14.5bn.",
+      "more": "QTS says its $14.5bn Bessemer campus brings about 350 permanent jobs and nearly $24m a year in property taxes at full buildout. It seeks no local tax break."
     },
     {
-      "who": "ChrisRMcGuire",
-      "id": "2138026385029374406",
-      "about": "Security rules for frontier labs",
-      "say": "Guess when a minimum security rule for labs arrives. Critical infrastructure rules usually follow a breach by years, and tend to start as voluntary guidance."
+      "who": "gabrieljrsn",
+      "id": "2138040050742874597",
+      "about": "November startup funding split",
+      "say": "Ask what happened to the smaller rounds. OpenAI's $11bn tranche alone was over a fifth of November.",
+      "more": "Crunchbase put global startup funding at $50bn in November, up 18% year on year. OpenAI's first $11bn of its latest round was over a fifth of the month."
     },
     {
-      "who": "TriACJ1409",
-      "id": "2138030045666914358",
-      "about": "Microsoft moving to its own models",
-      "say": "Ask: can users see which model answered them? One PowerPoint deck made in Copilot can pass through as many as three AI models before it appears on screen."
+      "who": "somasview52",
+      "id": "2138040616072118468",
+      "about": "Anthropic limits on AI research help",
+      "say": "Ask whether researchers will switch to an older model. Blocked users can keep working on earlier Claude.",
+      "more": "Anthropic said on 18 December its next Opus will block pretraining research, the first step in building large language models. Older Claude stays usable."
     },
     {
-      "who": "RealMarvelX",
-      "id": "2137967029923578001",
-      "about": "Anthropic tips on wasted tokens",
-      "say": "Ask: which instruction did they remove first? Anthropic says it cut over 80% of Claude Code's system prompt for newer models with no measurable loss on coding tests."
+      "who": "aniroblue",
+      "id": "2138048048706224377",
+      "about": "Claude Desktop hidden device check",
+      "say": "Ask whether Anthropic will say which accounts were checked. Its changelog never mentioned the module.",
+      "more": "Claude Desktop versions from 15 to 24 December hid an encrypted module, Umber Finch, that could inspect a computer when Anthropic's server unlocked it."
     },
     {
-      "who": "Sonofpeace0001",
-      "id": "2138031790141186062",
-      "about": "MCP servers shipping their skills",
-      "say": "Ask: do work accounts load vendor skills automatically? Skills over MCP is on by default for Pro, Max and Ultra, and off by default for Team and Enterprise."
+      "who": "ElioWIF",
+      "id": "2138047417983340849",
+      "about": "Human sign-off on agent actions",
+      "say": "Say the line belongs at actions that cannot be undone. A draft can be edited, but a sent payment cannot.",
+      "more": "A draft can be changed before anyone sees it, so a mistake there costs little. A payment or email already sent is hard to reverse, so sign-off matters most."
     },
     {
-      "who": "fammetaX",
-      "id": "2138023878370963846",
-      "about": "FCC raises Starmind altitude ceiling",
-      "say": "Guess when the first of these satellites actually flies. A licence for a million spacecraft is cheap to grant. Launch cadence is the harder limit, not altitude."
+      "who": "akaEthanYT",
+      "id": "2138047904254431676",
+      "about": "Shanghai AI plan to 2028",
+      "say": "Ask which target is easiest to verify by 2028. Robots can be counted, but an 85% adoption rate is harder.",
+      "more": "Shanghai targets an AI industry above 850bn yuan by 2028, 20,000 robots in real use and 85% agent adoption in priority sectors. Tokens are AI billing units."
     },
     {
-      "who": "gabriel_weil",
-      "id": "2137975816625774717",
-      "about": "Op-ed on AI liability cover",
-      "say": "Ask: who prices a risk that has no claims history yet? New liability lines usually start with low limits and narrow wording until enough losses have been paid."
+      "who": "sysxplore",
+      "id": "2138047429941301590",
+      "about": "Meta Muse agent and Signal messages",
+      "say": "Ask whether the agent was granted access or found its own way in. The two faults need different fixes.",
+      "more": "If a user grants an agent access to an app, the risk sits in what the user allowed. If it reaches messages never given to it, the fault is in access limits."
     }
   ],
   "quote": {
-    "who": "WOLF_Financial",
-    "id": "2137961720358240700",
-    "about": "Google TPU output to match Nvidia",
-    "say": "Push back on treating factory output as market share. Matching Nvidia's production says nothing about how many of those chips buyers outside Google will take."
+    "who": "steve_hanke",
+    "id": "2138047412891521318",
+    "about": "AI revenue growth and AI debt",
+    "say": "Push back on doubling every year as the test. Debt fails when cash cannot cover payments, not slow growth.",
+    "more": "Doubling revenue yearly for five years is a 32-fold rise, as each doubling multiplies the last. Slower growth can still pay debts if cash covers repayments."
   },
   "waiting": [
     {
-      "who": "danbibik_",
-      "id": "2137984821729329656",
-      "about": "Building 4-agent email automation",
-      "say": "Ask: what does each of the four agents handle? Splitting email into separate agents usually means one sorts, one drafts and one decides what needs a person.",
-      "why": "Under your reply welcoming Dan to connect"
-    },
-    {
       "who": "thevdm_",
       "id": "2137984484926439522",
-      "about": "WakeZ trials on wrist vibrations",
-      "say": "Ask: what did the trials measure? A published paper helps, but sample size and the comparison group decide how much weight its findings carry.",
+      "about": "Trials on wrist vibration at night",
+      "say": "Ask what the trials measured and how many people took part. Sample size decides how much weight to give.",
+      "more": "A clinical trial tests a treatment on people and compares results with a control group. A small sample can show a result a larger study fails to repeat.",
       "why": "Under your question on WakeZ and its pre-seed"
     },
     {
       "who": "bart",
       "id": "2137963819666153924",
       "about": "Paid or free isn't the test",
-      "say": "Ask: what is the test instead, in one line? Product rules often turn on whether software is supplied in the course of business, not on whether money changes hands.",
+      "say": "Ask what the test is instead, in one line. Product rules often turn on business use, not on payment.",
+      "more": "Product rules often ask if software is supplied in business, not whether it is paid for. A free tool sold alongside a paid service can still count as one.",
       "why": "Under your question on a free clinician tool"
-    },
-    {
-      "who": "MarketLensLive",
-      "id": "2137941297491235199",
-      "about": "0.13x versus a 1.5x trigger",
-      "say": "Ask: which sign of customer backing would they watch first? Guarantees and purchase commitments often sit in footnotes, so they surface later than debt.",
-      "why": "Under your post on Nvidia debt at 0.13x"
     },
     {
       "who": "jeffersonchoi",
       "id": "2137936762047725763",
       "about": "AI does code and art; she writes",
-      "say": "Joke that the writer always gets the final cut. Ask whether the story is finished, and whether players get to choose how it ends.",
+      "say": "Joke that the writer always gets the final cut. Then ask whether players get to choose how the story ends.",
+      "more": "In film, the final cut is the right to decide the finished version. Branching choices let players reach different endings, so the writer controls less.",
       "why": "Under your question on which parts use AI"
     },
     {
       "who": "vivekvarma05",
       "id": "2137906088351563992",
       "about": "Hardware or software side?",
-      "say": "Say which side drew you in, in one line. Then ask: which is harder as an indie developer, building the product or getting it distributed?",
+      "say": "Say which side drew you in, in one line. Then ask what is harder for an indie, building or sales.",
+      "more": "Distribution means getting a product in front of users, through app stores, search or word of mouth. Many indie developers find it harder than building.",
       "why": "Under your reply on wearable health tech"
     },
     {
       "who": "umarnoor2405",
       "id": "2137897874180489352",
       "about": "Keeping up with the pace. You?",
-      "say": "Ask: what does that pace look like in a developer community? Then say in one line what you have been reading over the holiday.",
+      "say": "Ask what keeping up with the pace looks like for him. Then say in one line what you have been reading.",
+      "more": "An open question works better than a yes or no one. Asking what he has been reading or building gives him something specific to answer, and keeps it going.",
       "why": "Under your reply welcoming Umar to connect"
     },
     {
       "who": "IvicaDukoski",
       "id": "2137894337086451762",
       "about": "For every business owner, see site",
-      "say": "Ask: which single type of business gets the most from it? A product pitched at every business owner is harder to explain than one built for a narrow first customer.",
+      "say": "Ask which type of business gets the most from it. A pitch to every business owner is harder to explain.",
+      "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broad pitches often come later.",
       "why": "Under your question on the problem and buyer"
     },
     {
       "who": "Oliver1wtv",
       "id": "2137892341348454782",
       "about": "Using AI to make videos",
-      "say": "Ask: which tools does he use, and what are the videos for? Ask too whether he edits them by hand afterwards, since that is where most of the time tends to go.",
+      "say": "Ask which tools he uses and what the videos are for. Ask too whether he edits them by hand afterwards.",
+      "more": "AI video tools can generate short clips from a text prompt or an image. Editing, timing and fixing odd details are often still done by hand, and take time.",
       "why": "Under your question on what he is working on"
     },
     {
       "who": "jromie14",
       "id": "2137852534199095310",
       "about": "MausBot on his own CentOS server",
-      "say": "Ask: what is blocking the connection to his server? Self-hosted setups often stall on remote access and permissions rather than on the model itself.",
+      "say": "Ask what is blocking the link to his server. Self-hosted setups often stall on access or permissions.",
+      "more": "Self-hosted means running software on your own server, not a company's cloud. Remote access, firewall rules and permissions are common sticking points.",
       "why": "Under your question on what he is working on"
     },
     {
       "who": "alex_R_78",
       "id": "2137837921075904600",
       "about": "Suggests moving the talk to chat",
-      "say": "Say thanks and suggest a time that suits you. Asking one specific question up front, such as which local partner matters most, gives the chat a clear starting point.",
+      "say": "Say thanks and suggest a time that suits you. One specific question up front gives the chat a clear start.",
+      "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
       "why": "Under your question on the French market"
     },
     {
       "who": "aapakari",
       "id": "2137830152541479406",
       "about": "Commercial or risk: which is harder?",
-      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more often in his own work.",
+      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more.",
+      "more": "Commercial teams usually want a deal done, while risk teams check what could go wrong. Which side slows a decision depends on who lives with the outcome.",
       "why": "Under your introduction post on your day job"
     },
     {
       "who": "Awu0818",
       "id": "2137721119104770175",
       "about": "Link per edge; equity vs credits",
-      "say": "Ask: which deal to split into equity and credits first? Circular deals are easiest to check where both sides publish the amounts in filings.",
+      "say": "Ask which deal to split into equity and credits first. Circular deals are easier to check if both publish.",
+      "more": "A circular deal is when one firm invests in another that then buys its products. Splitting equity, an ownership stake, from compute credits shows returns.",
       "why": "Under your reply on keeping links on edges"
     },
     {
       "who": "NearFavor",
       "id": "2137666657556586865",
       "about": "NearFavor asks what you are watching",
-      "say": "Say in one line that you follow who funds the AI buildout. Then ask how NearFavor checks that the people it matches are verified.",
+      "say": "Say in one line what you follow in AI. Then ask how NearFavor checks that matched people are verified.",
+      "more": "Verification can mean checking ID documents, phone numbers or reviews from past jobs. For a matching service, how it checks people often decides trust.",
       "why": "Under your introduction post"
     },
     {
       "who": "AuerDigital",
       "id": "2137655146372907446",
       "about": "Tested; adding rental software links",
-      "say": "Ask: how many hosts are using it now that testing is done? Ask too which rental software integration hosts ask for most often.",
+      "say": "Ask how many hosts use it now that testing is done. Ask too which rental software link hosts want most.",
+      "more": "A PMS, or property management system, is software hosts use to manage bookings and guests across rental sites. Links to popular ones save copying by hand.",
       "why": "Under your question on testing with users"
+    },
+    {
+      "who": "HeyAlvaAI",
+      "id": "2137646464394285421",
+      "about": "OpenAI 42% below its revenue target",
+      "say": "Ask if the target was set before or after any price changes. An early target can look worse than reality.",
+      "more": "An internal target is a company's own forecast, not a promise to investors. If prices or plans changed later, a gap against it says less about demand.",
+      "why": "Under your question on the 42% shortfall"
+    },
+    {
+      "who": "lorenzowaller",
+      "id": "2137566893309587898",
+      "about": "Local titles and store-like layouts",
+      "say": "Ask which change brought in the most customers. Local titles and store-like layouts work differently.",
+      "more": "Localised titles use words people nearby search for, which helps a listing appear in local results. A store-like layout affects visitors once they arrive.",
+      "why": "Under your reply in the Julian Weisser thread"
     }
   ]
 }
