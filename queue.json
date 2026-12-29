@@ -1,224 +1,217 @@
 {
-  "at": "2026-12-29T16:13:00Z",
+  "at": "2026-12-29T21:04:50Z",
   "posts": [
     {
       "who": "firstadopter",
-      "id": "2137906355025727962",
-      "about": "The ASML Way beats Leo's ASML thesis",
-      "why": "He rates The ASML Way as making Leo's ASML thesis look simplistic.",
-      "say": "Ask which point in the book most undercuts the usual ASML thesis"
+      "id": "2137973624401461528",
+      "about": "Technical leaders are the edge",
+      "why": "He says a technical leader who sets vision and hires well is a tech firm's real edge.",
+      "say": "Ask which AI lab boss passes his Jobs test today"
     },
     {
-      "who": "azeem",
-      "id": "2137933660980437144",
-      "about": "AI services $20bn to $200bn in 2 yrs",
-      "why": "Azeem says AI services grew from $20bn to over $200bn in two years.",
-      "say": "Ask what share of the $200bn comes from end customers, not other AI firms"
+      "who": "superalesha",
+      "id": "2137982023780475064",
+      "about": "DeepMind breach in Alphabet 8-K",
+      "why": "Alphabet 8-K: one staff credential let an attacker copy Gemini files on Dec 24-25.",
+      "say": "Ask whether the 8-K says weights or source code"
     },
     {
-      "who": "nathanbenaich",
-      "id": "2137926628479283344",
-      "about": "NHN Cloud's 7,656 B200s in Seoul",
-      "why": "NHN Cloud has 7,656 B200s at one Seoul site, more than Naver and Kakao combined.",
-      "say": "Ask who is actually renting the 7,656 B200s in Seoul"
+      "who": "commando_skiipz",
+      "id": "2137991348213133740",
+      "about": "Attacks will target model weights",
+      "why": "He expects more attacks on model weights as labs curb cyber use and distillation.",
+      "say": "Guess a date for the first lab to disclose stolen weights"
     },
     {
-      "who": "wunderwuzzi23",
-      "id": "2137899095604056211",
-      "about": "Azure Arc SQL exploit chain",
-      "why": "Three-bug chain in Azure Arc SQL extension: unsigned auth token, open CORS, SQL injection.",
-      "say": "Say the unsigned auth token is the flaw that made the other two matter"
+      "who": "GlobalMktObserv",
+      "id": "2137972803533967800",
+      "about": "AI build bigger than railroads",
+      "why": "Columbia estimate: $10.3tn AI build 2025-32, 3.63% of US GDP a year vs 2.24% railroads.",
+      "say": "Compare with the railroads and ask how much is borrowed"
     },
     {
-      "who": "shl",
-      "id": "2137678178176868570",
-      "about": "AI says his ideas are really good",
-      "why": "Post jokes that the AI he pays to build his ideas rates them really good.",
-      "say": "Joke that it's like asking an estate agent if now is a good time to buy"
+      "who": "ChurchillWw",
+      "id": "2137968650120487068",
+      "about": "1MW racks need 18,500 amps",
+      "why": "Racks went from 5-10kW to 200kW; 1MW at 54V DC needs about 18,500 amps.",
+      "say": "Say higher-voltage DC looks unavoidable for old halls"
     },
     {
-      "who": "EthoChain",
-      "id": "2137898170545807821",
-      "about": "Gemini barred from breaking crypto",
-      "why": "Google DeepMind began Gemini safeguards on Dec 27 against helping break encryption.",
-      "say": "Ask how outsiders could check the encryption limits actually hold"
+      "who": "Jamesbuilds01",
+      "id": "2137945488812920847",
+      "about": "Chip export bill hits GPU rental",
+      "why": "Trump said he'd let a chip export bill become law; it makes firms track chips.",
+      "say": "Say rental rates are the cleanest read on the bill"
     },
     {
-      "who": "Alacritic_Super",
-      "id": "2137911225359257939",
-      "about": "Memory layer for coding agents",
-      "why": "Trail-Code is an open-source memory layer for Claude Code, Cursor and Codex.",
-      "say": "Ask if it keeps user rules across sessions or only code context"
+      "who": "convequity",
+      "id": "2137964363566944450",
+      "about": "CUDA Tile eases a move off Nvidia",
+      "why": "They argue code written in tiles is easier to move from Nvidia to TPUs and custom chips.",
+      "say": "Push back: the lock-in is the tooling, not the kernels"
     },
     {
-      "who": "O4SI5",
-      "id": "2137908567961112888",
-      "about": "House bans top Nvidia chips to China",
-      "why": "House voted 331-0 to ban top Nvidia chips to China; it becomes law Jan 1 unsigned.",
-      "say": "Guess when the first enforcement test lands, with a date"
+      "who": "rubendominguez",
+      "id": "2137963219444535592",
+      "about": "More tokens bought, less spent",
+      "why": "Ramp AI Index: US firms bought 8.1% more tokens and paid 10.6% less in 4 weeks to 27 Nov.",
+      "say": "Ask if the 10.6% is price cuts or a move to cheaper models"
     },
     {
-      "who": "ryanb_oates",
-      "id": "2137938693834863013",
-      "about": "£10bn Cambois data centre campus",
-      "why": "Blackstone-owned QTS plans a £10bn AI data centre campus at Cambois, Northumberland.",
-      "say": "Say the grid connection date matters more than the £10bn headline"
+      "who": "Abbyxvx87",
+      "id": "2137967208018165943",
+      "about": "IREN AI revenue from $3m to $200m",
+      "why": "IREN AI revenue: $3m in FY24 to $200m last quarter; $9.7bn Microsoft deal over 5 years.",
+      "say": "Ask what would make them less bullish on one big customer"
     },
     {
-      "who": "Noodle__Bob",
-      "id": "2137925236452450349",
-      "about": "Piggy banks next to fund AI buildout",
-      "why": "Joke: AI buildout has tapped pensions and private credit; mocks 6-year GPU loans.",
-      "say": "Joke that piggy banks at least have no covenants, unlike GPU loan holders"
+      "who": "gabriel_weil",
+      "id": "2137974745148661813",
+      "about": "Op-ed: AI firms need liability cover",
+      "why": "WaPo op-ed: AI firms should pay for harms and carry liability insurance sized to the risk.",
+      "say": "Ask what sets the limit when there is no loss history"
     },
     {
-      "who": "Bobbxu",
-      "id": "2137932407843979530",
-      "about": "Gavin Baker: Nvidia cheap vs Cisco",
-      "why": "Gavin Baker says hyperscalers see sub-1-year paybacks on data centre capex.",
-      "say": "Push back on the payback claim and ask how GPU replacement is counted"
+      "who": "StableBread",
+      "id": "2137956312101380146",
+      "about": "AI-linked breaches cost $1m more",
+      "why": "IBM July 2026: average breach $4.99m; AI-linked attacks averaged $6.0m.",
+      "say": "Say the $1m gap is the number, then ask for it by industry"
     },
     {
-      "who": "harikesh_devops",
-      "id": "2137907739716427985",
-      "about": "Agents with tools face injection",
-      "why": "Post says prompt injection turns serious once an agent can use real tools.",
-      "say": "Ask which tool they took away from an agent first after testing"
+      "who": "Bamdalas",
+      "id": "2137987013487792194",
+      "about": "Polite scam beat 3 AI filters",
+      "why": "Three free prompt-injection filters were tested on 79 emails; a polite scam got past all.",
+      "say": "Ask what the polite email actually said"
     },
     {
-      "who": "EvanKirstel",
-      "id": "2137932905972396497",
-      "about": "RobbyAnt raises $840m Series A",
-      "why": "Ant Group's RobbyAnt raised about $840m Series A for robot foundation models.",
-      "say": "Say the compute v hardware split of the $840m tells you the rollout plan"
+      "who": "vibecoderoliver",
+      "id": "2137967482946408759",
+      "about": "Labs wiping out startups overnight",
+      "why": "He says a $20m Series A tax startup could become next month's ChatGPT feature.",
+      "say": "Joke about the new must-have slide in every Series A deck"
     },
     {
-      "who": "morgancheatham",
-      "id": "2137944434201309368",
-      "about": "Marking 2026 predictions to market",
-      "why": "He marked his 2026 healthcare predictions to market before publishing 2027's.",
-      "say": "Ask which 2026 call missed most and how it changed the 2027 list"
-    },
-    {
-      "who": "chriscrosby1",
-      "id": "2137913863089562024",
-      "about": "Small 25MW data centres don't pay",
-      "why": "He argues network costs crush small 25MW standalone data centres.",
-      "say": "Push back that inference near users may be where small sites still work"
+      "who": "Rus_Khairullin",
+      "id": "2137949363217281234",
+      "about": "Would you let an agent trade?",
+      "why": "Nansen's CEO was asked whether people can trust AI agents to trade with their money.",
+      "say": "Say trust comes from limits, and name two you'd want"
     }
   ],
   "quote": {
-    "who": "madisoncox13",
-    "id": "2137912295619493926",
-    "about": "Who holds AI debt in SPVs?",
-    "why": "Post shares an org chart of AI debt held in SPVs and asks who holds it if the boom slows.",
-    "say": "Compare the SPV chart with a chain of leases: who is hit if one lessee walks"
+    "who": "SeekingAlpha",
+    "id": "2138013594407338226",
+    "about": "Burry: AI infra bubble has busted",
+    "why": "Burry says data-centre financing is worsening and now sees capex peaking within a year.",
+    "say": "Guess the month the first big data-centre debt deal gets pulled, if he is right"
   },
   "waiting": [
     {
+      "who": "danbibik_",
+      "id": "2137984821729329656",
+      "about": "Building 4-agent email automation",
+      "say": "Ask what each of the four agents does, then share one of your own builds",
+      "why": "Under your reply welcoming Dan as a new connection"
+    },
+    {
+      "who": "thevdm_",
+      "id": "2137984484926439522",
+      "about": "WakeZ uses haptic vibrations",
+      "say": "Ask what the trials measured and what the pre-seed money is for",
+      "why": "Under your question on what WakeZ does and what the pre-seed is for"
+    },
+    {
+      "who": "bart",
+      "id": "2137963819666153924",
+      "about": "Paid or free isn't the test",
+      "say": "Ask what the criterion actually is, then",
+      "why": "Under your question on whether a free clinician tool counts"
+    },
+    {
+      "who": "jromie14",
+      "id": "2137950147011375505",
+      "about": "Jokes it was approved eyes closed",
+      "say": "Joke back about who signed it off, in one line",
+      "why": "Under your post saying $ANT is strange"
+    },
+    {
       "who": "MarketLensLive",
       "id": "2137941297491235199",
-      "about": "Asks if your Nvidia debt read holds",
-      "say": "Confirm or correct his read that customer backing, not today's debt, is the risk",
-      "why": "Under your post on S&P cutting Nvidia to AA- at 0.13x debt"
+      "about": "0.13x vs a 1.5x trigger gap",
+      "say": "Agree it is about customer backing, and ask which number they watch",
+      "why": "Under your post on Nvidia debt at 0.13x a year's earnings"
     },
     {
       "who": "jeffersonchoi",
       "id": "2137936762047725763",
-      "about": "Girlfriend writes his game's story",
-      "say": "Ask what the game is about or when it is out",
-      "why": "Under your reply asking which parts of his game use AI"
-    },
-    {
-      "who": "imnullish",
-      "id": "2137919593670906237",
-      "about": "Says it's a long road",
-      "say": "Agree briefly and ask what stage he is at",
-      "why": "Under your reply 'It do be like that!'"
+      "about": "AI does code and art; she writes",
+      "say": "Joke that she holds the real veto, and ask what the game is",
+      "why": "Under your question on which parts he uses AI for"
     },
     {
       "who": "vivekvarma05",
       "id": "2137906088351563992",
-      "about": "Asks hardware or software side",
-      "say": "Say which side of wearable health tech drew you in",
-      "why": "Under your reply about wanting to get into wearable health tech"
+      "about": "Hardware or software side?",
+      "say": "Say which side drew you in, in one line",
+      "why": "Under your reply on wanting to get into wearable health tech"
     },
     {
       "who": "umarnoor2405",
       "id": "2137897874180489352",
-      "about": "Asks what you're up to",
-      "say": "Share one thing you are building this week",
-      "why": "Under your reply asking what's happening in his world"
+      "about": "Keeping up with the pace. You?",
+      "say": "Say what you are building this week in one line",
+      "why": "Under your reply welcoming Umar as a new connection"
     },
     {
       "who": "IvicaDukoski",
       "id": "2137894337086451762",
-      "about": "Says it suits every business owner",
-      "say": "Ask for the one customer type it suits best",
-      "why": "Under your reply asking what problem it solves and who buys"
+      "about": "For every business owner, see site",
+      "say": "Ask which customer it helps most, rather than everyone",
+      "why": "Under your question on what problem it solves and for whom"
     },
     {
       "who": "Oliver1wtv",
       "id": "2137892341348454782",
       "about": "Using AI to make videos",
       "say": "Ask which tools he uses and what the videos are for",
-      "why": "Under your reply asking what he is working on"
+      "why": "Under your question on what he is working on"
     },
     {
       "who": "jromie14",
       "id": "2137852534199095310",
-      "about": "MausBot as a second brain on CentOS",
-      "say": "Ask what he wants it to remember first",
-      "why": "Under your reply asking what he is working on"
+      "about": "MausBot on his own CentOS server",
+      "say": "Ask what is blocking the connection and what it should do first",
+      "why": "Under your question on what he is working on at the moment"
     },
     {
       "who": "alex_R_78",
       "id": "2137837921075904600",
-      "about": "Offers to talk in chat",
-      "say": "Thank him and say whether you'll pick it up in DMs",
-      "why": "Under your question on getting into the French market"
+      "about": "Suggests moving the talk to chat",
+      "say": "Say thanks and that you will message him",
+      "why": "Under your question on what he would recommend"
     },
     {
       "who": "aapakari",
       "id": "2137830152541479406",
-      "about": "Asks if commercial or risk is harder",
-      "say": "Answer in general terms about commercial speed and risk checks",
-      "why": "Under an older post of yours from 27 Dec"
+      "about": "Commercial or risk: which is harder?",
+      "say": "Say which side needs more convincing in general terms, no names",
+      "why": "Under an older post of yours (2137241941951594845)"
     },
     {
       "who": "Awu0818",
       "id": "2137721119104770175",
-      "about": "Equity v compute credit split",
-      "say": "Ask which deal's equity and credit split he would check first",
-      "why": "Under your reply about keeping a link on each edge of the map"
+      "about": "Link per edge; check equity/credits",
+      "say": "Agree, and ask which deal he would split into equity and credits first",
+      "why": "Under your reply agreeing each map edge should keep its link"
     },
     {
       "who": "JordanVossAI",
       "id": "2137678940487680153",
-      "about": "Left corporate, AI in every layer",
-      "say": "Ask which layer AI saves him the most on",
-      "why": "Under your reply asking what he is working on"
-    },
-    {
-      "who": "alexandermyrup",
-      "id": "2137677668586029335",
-      "about": "Starting product at an AI lab in Jan",
-      "say": "Wish him well for January and ask what he will work on",
-      "why": "Under your congrats on his numbers"
-    },
-    {
-      "who": "NearFavor",
-      "id": "2137666657556586865",
-      "about": "Asks what you're watching",
-      "say": "Name one thing you are watching in AI money right now",
-      "why": "Under your intro post"
-    },
-    {
-      "who": "AuerDigital",
-      "id": "2137655146372907446",
-      "about": "Adding Hostaway and Guesty PMS links",
-      "say": "Ask how many hosts are using it so far",
-      "why": "Under your reply on testing with a small user base"
+      "about": "Left corporate; AI keeps costs low",
+      "say": "Ask which layer has saved him the most so far",
+      "why": "Under your question on whether he is working on something"
     }
   ]
 }
