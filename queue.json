@@ -48,7 +48,7 @@
       "id": "2137911225359257939",
       "about": "Memory layer for coding agents",
       "why": "Trail-Code is an open-source memory layer for Claude Code, Cursor and Codex.",
-      "say": "Ask if it keeps rules like your padel agent's two follow-up cap"
+      "say": "Ask if it keeps user rules across sessions or only code context"
     },
     {
       "who": "O4SI5",
@@ -112,7 +112,7 @@
     "id": "2137912295619493926",
     "about": "Who holds AI debt in SPVs?",
     "why": "Post shares an org chart of AI debt held in SPVs and asks who holds it if the boom slows.",
-    "say": "Compare the SPV chart to your exposure map: who is hit if one lessee walks"
+    "say": "Compare the SPV chart with a chain of leases: who is hit if one lessee walks"
   },
   "waiting": [
     {
@@ -182,7 +182,7 @@
       "who": "aapakari",
       "id": "2137830152541479406",
       "about": "Asks if commercial or risk is harder",
-      "say": "Answer in general terms, naming no firm, client or deal",
+      "say": "Answer in general terms about commercial speed and risk checks",
       "why": "Under an older post of yours from 27 Dec"
     },
     {
