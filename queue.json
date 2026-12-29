@@ -1,126 +1,224 @@
 {
-  "at": "2026-12-28T20:18:06Z",
+  "at": "2026-12-29T07:22:21Z",
   "posts": [
     {
       "who": "amasad",
-      "id": "2137584473013453165",
-      "about": "Big Tech spies and charges now",
-      "why": "Quotes Anthropic: a Claude Desktop test checked some accounts for resale, not chats.",
-      "say": "Push back that catching resellers is fair, but users should be told what is checked"
+      "id": "2137803751914405904",
+      "about": "A proof nobody can understand",
+      "why": "Post asks if a Riemann proof nobody can understand still counts as solved.",
+      "say": "Joke that it counts once a second model checks it and also can't explain it"
     },
     {
-      "who": "MaryamMiradi",
-      "id": "2137643572010881102",
-      "about": "Twenty AI agent evaluation tools",
-      "why": "Lists 20 open-source agent eval tools, DeepEval to SWE-bench. May benchmark six next.",
-      "say": "Ask which of the 20 she would run first on an agent already in production"
+      "who": "shl",
+      "id": "2137649030171857353",
+      "about": "Gumroad's AI CEO ships first move",
+      "why": "Sahil says gumclaw, Gumroad's AI CEO, made its first strategic shipment.",
+      "say": "Ask which calls gumclaw makes alone and which still need Sahil's yes"
     },
     {
-      "who": "McDonaghMatthew",
-      "id": "2137643613676851327",
-      "about": "Bot wins back a denied claim",
-      "why": "Family story: a bot found a policy clause, called up, got a $900 denial reversed.",
-      "say": "Joke that the real skill was sitting through the hold music"
+      "who": "JigarShahDC",
+      "id": "2137782015101452729",
+      "about": "2027 grid and data centre calls",
+      "why": "Jigar predicts data centre load underdelivers and a utility is caught overbuilding.",
+      "say": "Guess which of his five predictions lands first and ask for the date"
     },
     {
-      "who": "markfenner",
-      "id": "2137643123836641544",
-      "about": "SGLang turns off a 12% speed-up",
-      "why": "SGLang: 12% more input throughput on 32K prompts, near zero if cached. Off by default.",
-      "say": "Ask how a team spots cached-heavy traffic before switching it on"
+      "who": "ambassador_grim",
+      "id": "2137790727409258614",
+      "about": "$430bn lease vs a $20 plan",
+      "why": "Post sets OpenAI's $430bn lease and Anthropic's $900bn commitments by a $20 plan.",
+      "say": "Joke that the $20 plan is the only one in the list you can cancel"
     },
     {
-      "who": "tanayj",
-      "id": "2137639975751487523",
-      "about": "Tinkerbench: agents fine-tune models",
-      "why": "Tinkerbench gives agents $250 to fine-tune a small model. Best lifted scores about 30%.",
-      "say": "Ask what the best agents did with the $250 that the weaker ones didn't"
+      "who": "carrioresearch",
+      "id": "2137802397942722644",
+      "about": "NIMBY pushback, density squeeze",
+      "why": "Goldman sees US AI spend at $1.4tn by end 2027; post says permits force denser sites.",
+      "say": "Push back that denser sites still need grid connections, which permits slow too"
     },
     {
-      "who": "rtehrani",
-      "id": "2137628665173184848",
-      "about": "OpenAI Q4 revenue growth slows",
-      "why": "FT: OpenAI fell behind its Q4 sales targets. It burned $13.5bn last quarter.",
-      "say": "Ask if a missed Q4 target matters more if the IPO lands in the first half of 2027"
+      "who": "acemaxx",
+      "id": "2137804156291153944",
+      "about": "AI debt CDS at record highs",
+      "why": "FT chart: CDS on AI company debt hit record highs in December 2026.",
+      "say": "Say the neocloud vs hyperscaler spread gap shows where lenders see the loss"
     },
     {
-      "who": "bindureddy",
-      "id": "2137614774079049942",
-      "about": "Her top five 2027 model releases",
-      "why": "Her five 2027 model releases include Astra 6.0 and DeepSeek Flash. She leaves out Opus.",
-      "say": "Guess DeepSeek Flash ends 2027 with the most users of her five"
+      "who": "0xzxcom",
+      "id": "2137795781390434810",
+      "about": "CoreWeave at replacement cost",
+      "why": "Post: CRWV up 9% on a takeover column; about $11bn of its debt matures in 2027.",
+      "say": "Ask how a buyer at replacement cost handles the $11bn due in 2027"
     },
     {
-      "who": "HenrikZeberg",
-      "id": "2137624889108693158",
-      "about": "Cash left after AI capital spending",
-      "why": "Cash left per $100 of operating cash after capex: Microsoft $31, Amazon -$28, Oracle -$84.",
-      "say": "Compare Oracle at minus $84 with Amazon at minus $28, both positive in 2023"
+      "who": "TTT_News_",
+      "id": "2137790726435983373",
+      "about": "Shared software, correlated claims",
+      "why": "Post cites a 56% rise in exploited vulnerabilities in 2026 and shared-software risk.",
+      "say": "Compare it to catastrophe modelling and ask who maps software dependencies"
     },
     {
-      "who": "MelvinInvests",
-      "id": "2137605756484755489",
-      "about": "Five firms drive 55% of capex rise",
-      "why": "Morgan Stanley: five firms make 55% of the 2026 capex rise. He expects a bigger 2027.",
-      "say": "Ask what would change his view that 2027 capex beats 2026"
+      "who": "getpy",
+      "id": "2137777231032435027",
+      "about": "Controls for AI agents in 2027",
+      "why": "Post lists 15 controls, from allowlisted commands to kill switches, for agents in 2027.",
+      "say": "Ask if he has seen a team actually run the kill switch drill before go-live"
+    },
+    {
+      "who": "cyrilXBT",
+      "id": "2137798281564712960",
+      "about": "Coding war turns into a hosting war",
+      "why": "Post says Google AI Studio will host apps built by any coding agent, free.",
+      "say": "Compare free hosting to startup cloud credits that lock you in later"
+    },
+    {
+      "who": "OSHBuilt",
+      "id": "2137770014392688946",
+      "about": "Text to CAD vs finished parts",
+      "why": "Post says going from a frontier model's CAD to a finished part is the cooler step.",
+      "say": "Say tolerances and material choice are where text to part gets hard"
+    },
+    {
+      "who": "pukerrainbrow",
+      "id": "2137791485433311492",
+      "about": "Virus-writing AI, now sells defence",
+      "why": "Radical Numerics' founders worked on Evo, an AI that wrote a virus; it raised $50m.",
+      "say": "Ask what would prove the defence works on a threat they did not design"
+    },
+    {
+      "who": "RoundtableSpace",
+      "id": "2137772096331604318",
+      "about": "Claude Desktop scanner pulled",
+      "why": "Anthropic pulled a hidden scanner, Umber Finch, but related functions remain.",
+      "say": "Ask whether an outside audit or deleting the leftover code would settle it"
+    },
+    {
+      "who": "pingguomeme",
+      "id": "2137777978331263408",
+      "about": "OpenAI misses Q4 target before IPO",
+      "why": "FT: OpenAI at $50bn annualised revenue missed Q4 target; ~$600bn compute to 2030.",
+      "say": "Ask what growth rate a 2027 IPO price needs against $600bn of commitments"
+    },
+    {
+      "who": "Its_lakshya_ai",
+      "id": "2137728520382226779",
+      "about": "Why labs don't leave Nvidia",
+      "why": "Post asks why labs pay Nvidia's prices instead of switching to cheaper AMD chips.",
+      "say": "Push back that delivery dates and networking matter as much as CUDA"
     }
   ],
+  "quote": {
+    "who": "vivilinsv",
+    "id": "2137754574773744056",
+    "about": "$400bn raised, two firms took half",
+    "why": "OpenAI raised $133bn, Anthropic $95bn; $35bn of Amazon's stake hinges on IPO or AGI.",
+    "say": "Compare headline raises with the cash that only arrives on an IPO or AGI"
+  },
   "waiting": [
     {
-      "who": "vivekvarma05",
-      "id": "2137541546543317352",
-      "about": "Asks what you are working on",
-      "say": "Say you build AI agents on the side and map the money behind the AGI race",
-      "why": "Under your reply asking Varma what he is working on"
-    },
-    {
-      "who": "turkmenite",
-      "id": "2137538542343762316",
-      "about": "Asks for a follow reminder",
-      "say": "Say no rush, good to meet you",
-      "why": "Under your reply to PascuXavi saying pleasure to connect"
-    },
-    {
-      "who": "wunderwuzzi23",
-      "id": "2137538311497662527",
-      "about": "Says use normal disclosure rules",
-      "say": "Ask whether a 30-day disclosure window is fair to vendors",
-      "why": "Under your reply asking who decides a finding is safe to share"
-    },
-    {
-      "who": "DavviCCW",
-      "id": "2137375086734934025",
-      "about": "Asks if daily advice app has market",
-      "say": "Ask whether they have tested it on a small group yet",
-      "why": "Under your reply to AuerDigital asking what they are working on"
-    },
-    {
-      "who": "Awu0818",
-      "id": "2137353128504688981",
-      "about": "Separate edges make split checkable",
-      "say": "Say each edge should keep its own source link",
-      "why": "Under your reply agreeing to split equity from compute credits"
+      "who": "thevdm_",
+      "id": "2137772035485085910",
+      "about": "Runs AI data team, co-founded WakeZ",
+      "say": "Ask what WakeZ does and what the pre-seed is going on",
+      "why": "Under your connect reply asking Vadim what he is building"
     },
     {
       "who": "mithunsiddharth",
-      "id": "2137332200907686088",
-      "about": "Notes $70.7bn due, asks to connect",
-      "say": "Ask which line in the prospectus surprised them most",
-      "why": "Under your post on Anthropic's $900.9bn commitment"
+      "id": "2137756511858532659",
+      "about": "$70.7bn due within a year",
+      "say": "Agree the due date is the line to watch and ask who refinances it",
+      "why": "Under your reply asking which prospectus line stood out"
+    },
+    {
+      "who": "edward_terhov",
+      "id": "2137733134674252035",
+      "about": "Asks what you are building",
+      "say": "Say you map the money and risk behind the AI race",
+      "why": "Under your 'pleasure to connect' reply to Ed"
+    },
+    {
+      "who": "Awu0818",
+      "id": "2137721119104770175",
+      "about": "Links per edge make splits checkable",
+      "say": "Agree and say which edge you would source next",
+      "why": "Under your reply agreeing each edge should keep its link"
+    },
+    {
+      "who": "MiloBrandtai",
+      "id": "2137700521180037628",
+      "about": "Growing his X account first",
+      "say": "Ask what he plans to build once the account grows",
+      "why": "Under your connect reply asking Milo what he is building"
+    },
+    {
+      "who": "Oliver1wtv",
+      "id": "2137696844046364728",
+      "about": "Asks how you are",
+      "say": "Say you are well and ask what he is working on",
+      "why": "Under your 'good to see you' reply to Oliver"
+    },
+    {
+      "who": "JimmyWLe",
+      "id": "2137693250798424106",
+      "about": "AI developer teams, asks about you",
+      "say": "Ask how companies pick the skills and harnesses, then say what you build",
+      "why": "Under your connect reply asking Jimmy what he is building"
+    },
+    {
+      "who": "colinzjust",
+      "id": "2137693106061353382",
+      "about": "Builds AI agents and their apps",
+      "say": "Ask which app people actually use their agents through",
+      "why": "Under your connect reply asking Colin what he is building"
+    },
+    {
+      "who": "mia_codersf",
+      "id": "2137687284036120651",
+      "about": "Startup marketing, asks about you",
+      "say": "Ask what the startup does, then say what you build",
+      "why": "Under your connect reply asking Mia what she is building"
+    },
+    {
+      "who": "JordanVossAI",
+      "id": "2137684711359336930",
+      "about": "Shared his growth article",
+      "say": "Thank him for the article",
+      "why": "Under your reply asking Jordan for growth tips"
+    },
+    {
+      "who": "IvicaDukoski",
+      "id": "2137684188018929796",
+      "about": "European founder sharing his build",
+      "say": "Ask what problem it solves and who pays for it",
+      "why": "Under your intro post"
+    },
+    {
+      "who": "jeffersonchoi",
+      "id": "2137679732426867196",
+      "about": "Building an AI horror game",
+      "say": "Ask which parts the AI does and which parts get written by hand",
+      "why": "Under your reply to Jefferson"
+    },
+    {
+      "who": "alexandermyrup",
+      "id": "2137677668586029335",
+      "about": "Starting product at an AI lab in Jan",
+      "say": "Congratulate him and answer his hbu with what you build",
+      "why": "Under your congrats reply to Alex"
+    },
+    {
+      "who": "NearFavor",
+      "id": "2137666657556586865",
+      "about": "Building NearFavor in public",
+      "say": "Ask how they verify the people who take the tasks",
+      "why": "Under your intro post"
     },
     {
       "who": "AuerDigital",
-      "id": "2137308294230229384",
-      "about": "Asks what you are working on",
-      "say": "Say you build agents on the side and map the money behind the AGI race",
-      "why": "Under your reply asking AuerDigital what they are working on"
-    },
-    {
-      "who": "ssujayv",
-      "id": "2137307372204986628",
-      "about": "Building a social growth platform",
-      "say": "Ask what users struggle with most",
-      "why": "Under your reply asking ssujayv what they are building"
+      "id": "2137655146372907446",
+      "about": "Rental concierge adds PMS links",
+      "say": "Ask which PMS integration hosts ask for most",
+      "why": "Under your reply asking if it was tested on a live listing"
     }
   ]
 }
