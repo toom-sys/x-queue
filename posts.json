@@ -1,1 +1,59 @@
-{"at":"2026-12-28T23:17:15Z","text":[{"name":"Splitting the interest","post":"Anthropic pays 1.6875% of the 10.25% interest on TeraWulf's $5.25bn notes.\n\nTeraWulf carries the other 8.5625%, about five times Anthropic's share, on a Kentucky campus Anthropic leased for 20 years.\n\nA bit like a tenant chipping in on the landlord's mortgage.","where":"TeraWulf exhibit 99.1, 16 Dec 2026","source":"https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm"},{"name":"Meta's safety net","post":"Meta's data centre guarantees went from $28bn to $41bn in nine months.\n\nThat's the maximum residual value guarantee on its unconsolidated data centre ventures.\n\nA bit like co-signing a mate's mortgage. Meta says no liability is recorded so far.","where":"Meta 10-Q, note 5, unconsolidated data centre ventures","source":"https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"},{"name":"How a link gets on","post":"My map has 43 companies on it, joined by 62 links.\n\nHow a link gets onto my map:\n1. Two companies, as nodes\n2. One type, such as pays, supplies or insures\n3. The amount\n4. The source document and the page\n\nEach link is one sourced fact. No source, no link.","where":"metriqs.io map data","source":"https://metriqs.io"},{"name":"Nvidia's fiscal 2028","post":"$203bn of Nvidia's $390bn supplier commitments falls due in fiscal 2028.\n\nThat's over half, bunched into one fiscal year, mostly memory and manufacturing.\n\nLike ordering kitchens for the whole house and most bills landing in one year.","where":"Nvidia 10-Q, note 10, commitments by fiscal year","source":"https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"},{"name":"Four years of cloud","post":"Google Cloud has $561bn signed that it hasn't delivered yet.\n\nCloud brought in $31bn last quarter. At that pace the backlog is over 18 quarters of sales, more than four years.\n\nA bit like a builder with four years of jobs booked and the scaffolding still up.","where":"Alphabet 10-Q, note 2, revenue backlog; segment revenues","source":"https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000084/goog-20260930.htm"}],"quote":[{"who":"BullTheoryio","id":"2137630829706899816","about":"AI debt bubble, CoreWeave and Oracle","say":"Depends what you count. CoreWeave's 10-Q puts debt principal at $48bn, with $11bn due in 2027. The $66bn here includes leases, so it's a different pile."},{"who":"Kalshi","id":"2137549319221768547","about":"CXMT off Pentagon military blacklist","say":"Narrower than a blacklist lift. CXMT leaves the Section 1260H list without prejudice to relisting, and that isn't the export blacklist. Doubt it shifts supply."},{"who":"zerohedge","id":"2137550035294314926","about":"Record goods deficit of $162.7bn","say":"Capital goods imports hit $181bn in November, up 76.9% on a year earlier, per Census table 1. Census doesn't split out AI kit, so the build's share is a guess."}],"pictures":["/table/neoclouds/","/table/default/"]}
+{
+  "at": "2026-12-29T06:22:47Z",
+  "text": [
+    {
+      "name": "The AGI clause",
+      "post": "AGI on Thursday or not, Microsoft's licence to OpenAI runs to 2032.\n\nThe old line said declaring AGI would cut Microsoft off. April's rewrite ended that. Microsoft keeps its licence to 2032 and OpenAI pays it a revenue share to 2030, whatever the tech does.",
+      "where": "Microsoft blog, 27 Apr 2026, amended agreement list",
+      "source": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+    },
+    {
+      "name": "Nvidia's credit score",
+      "post": "Nvidia's debt is 0.13x a year's earnings, and S&P still cut it.\n\nLast week it went down a notch to AA-. Another cut comes if debt passes 1.5x, and S&P names backing its customers' bills as one way that could happen. That's the number to watch.",
+      "where": "TECHi on the S&P notice, 23 Dec 2026, opening paragraphs",
+      "source": "https://www.techi.com/nvidia-credit-rating-sp-downgrade-debt-trigger/"
+    },
+    {
+      "name": "Beaver County's deal",
+      "post": "$1.1m a year sounds small until it's half a county's tax take.\n\nThat's what Google's planned data centre in Beaver County, Utah sends to cutting residents' property tax, under a deal approved yesterday. Local schools and services also get at least $26m a year.",
+      "where": "Utah Inland Port Authority release, 28 Dec 2026",
+      "source": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/"
+    },
+    {
+      "name": "Building on a promise",
+      "post": "A $45bn Anthropic deal, and the builder hasn't got the money yet.\n\nNscale has paused work on the West Virginia campus for Anthropic. It says financing isn't fully secured and expects it by end of March. Plenty of this race is contracts waiting on a lender.",
+      "where": "TNW, 10 Dec 2026, standfirst and Nscale statement",
+      "source": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+    },
+    {
+      "name": "Four checks on a deal",
+      "post": "A deal headline is worth nothing on my map without these 4.\n\nUse it on any AI deal you read about:\n1. who pays whom\n2. what kind of deal it is\n3. how much\n4. the document and the page it's on\n\nNo page, no link.",
+      "where": "metriqs.io, how each link is built",
+      "source": "https://metriqs.io"
+    }
+  ],
+  "quote": [
+    {
+      "who": "zerohedge",
+      "id": "2137629170691977550",
+      "about": "OpenAI's $90bn 2027 compute bill",
+      "say": "Worth adding the Azure side. In Oct 2025 OpenAI signed up for an extra $250bn of Microsoft cloud. A revenue miss doesn't shrink that order."
+    },
+    {
+      "who": "Kalshi_Finance",
+      "id": "2137732418362544325",
+      "about": "Electricians limit US data centres",
+      "say": "The workaround needs crews too. Developers have announced 101GW of their own gas power for data centres. About 2GW of it is actually running."
+    },
+    {
+      "who": "firesidealpha",
+      "id": "2137626804592754929",
+      "about": "Baker: Nvidia cheap vs Cisco in 2000",
+      "say": "Cheap on earnings maybe. A multiple misses the promises though. Nvidia has guaranteed up to $105bn of leases on OpenAI's Ohio campus if OpenAI can't pay."
+    }
+  ],
+  "pictures": [
+    "/news/nvidia-rating/",
+    "/table/backers/"
+  ]
+}
