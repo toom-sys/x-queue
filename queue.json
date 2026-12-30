@@ -1,225 +1,225 @@
 {
-  "at": "2026-12-30T12:26:02Z",
-  "posts": [
-    {
-      "who": "firstadopter",
-      "id": "2138140175968637025",
-      "about": "NYT coverage of Anthropic",
-      "say": "Ask what kind of story would count as critical to him. A clear bar would make the archive test fair.",
-      "more": "The Guardian reported on 29 Dec that Anthropic switched off Umber Finch, a fraud test that scanned some users' desktops. So the critical story does exist."
-    },
-    {
-      "who": "amasad",
-      "id": "2138187559565971732",
-      "about": "AI as a tool for everyone",
-      "say": "Say that who gets the chips is set by export rules, not by Jensen's views. Access is a policy question.",
-      "more": "Semafor says Nvidia is giving US buyers easier finance and delivery to make up for sales lost to new US export limits. Washington sets who can buy, not him."
-    },
-    {
-      "who": "shl",
-      "id": "2138197452817866766",
-      "about": "TAS Act and the IRS app",
-      "say": "Guess how long the IRS takes to ship the app now it is law. Then ask if the act sets any deadline at all.",
-      "more": "Grant Thornton says the act also orders a dashboard of live IRS backlog data and gives the IRS about 12 months to rule on refund claims. Both need new tech."
-    },
-    {
-      "who": "azeem",
-      "id": "2138237915352232202",
-      "about": "AI answers we can't question",
-      "say": "Compare it to Galen, whose anatomy stood unchecked until Vesalius. Authority lasts until it is tested.",
-      "more": "Galen wrote on anatomy in the 2nd century. Vesalius published his own dissections in 1543 and fixed some of Galen's worst errors, about 1,300 years later."
-    },
-    {
-      "who": "nathanbenaich",
-      "id": "2138210305536639284",
-      "about": "Weekly 'cyber issue' emails",
-      "say": "Ask if he thinks breaches are rising or firms are just telling people more. The emails can't show which.",
-      "more": "A 2025 UK government survey found 43% of businesses had a breach or attack in a year, and 74% of large firms. A weekly email may just be the normal rate."
-    },
-    {
-      "who": "0xSero",
-      "id": "2138222635943133605",
-      "about": "A model that never pushes back",
-      "say": "Joke that never pushing back is the trait OpenAI pulled from ChatGPT once already. Yes-men age badly.",
-      "more": "In April 2025 OpenAI rolled back a GPT-4o update for being overly flattering and agreeable. It said it had leaned too hard on thumbs-up feedback from users."
-    },
-    {
-      "who": "kermankohli",
-      "id": "2138207408753422769",
-      "about": "HBM and packaging decide it",
-      "say": "Push back on scraps: the second place he dismisses could ship nearly as many chips as Nvidia next year.",
-      "more": "JPMorgan, cited by TrendForce, sees Nvidia shipping 10.3m GPUs in 2027 against 9.5m Google TPUs, up from 4.6m. That is close to level, not leftovers."
-    },
-    {
-      "who": "XFreeze",
-      "id": "2138226140041134320",
-      "about": "Tesla Powercore transformer",
-      "say": "Ask how Powercore fails compared with an oil transformer. Speed only helps if it stays up for decades.",
-      "more": "A large power transformer took 128 weeks to arrive on average in 2025, says Wood Mackenzie. Powercore is rated 7.4 MW at 34.5 kV and starts running in 2027."
-    },
-    {
-      "who": "poxmetax",
-      "id": "2138169225327919140",
-      "about": "Oracle's supplier loan",
-      "say": "Say Semafor named Nvidia as Oracle's lender, not Broadcom. Ask which report he trusts and why it matters.",
-      "more": "Semafor says Nvidia funded the $15.7bn facility at a fixed 5.5%. Oracle's new unsecured bonds paid 7% to 8.65%, so the supplier lent cheaper than markets."
-    },
-    {
-      "who": "ShanuMathew93",
-      "id": "2138215141267190167",
-      "about": "Pricier data centre bonds",
-      "say": "Ask whether the 97.5 issue price or the 10.25% coupon worries him more. Both lift the real borrowing cost.",
-      "more": "TeraWulf sold $5.25bn of bonds at 97.5, so buyers paid $97.50 per $100 of debt. The coupon is the yearly interest, 10.25%, so the true cost is higher still."
-    },
-    {
-      "who": "nicoleperlroth",
-      "id": "2138172461241786845",
-      "about": "Cyber cover and the threat",
-      "say": "Ask which threat is hardest to price: one flaw hitting thousands of firms at once. That's the real worry.",
-      "more": "Global cyber premiums were about $15.6bn in 2025, small next to one event hitting many firms together. Losses that land at once are the hard part to price."
-    },
-    {
-      "who": "ThisIsBhandari",
-      "id": "2138178632816463908",
-      "about": "A year at a 4-person YC startup",
-      "say": "Ask which part broke first when real customers arrived and what he'd build differently on day one now.",
-      "more": "YC puts in $500k: $125k for 7% of the firm plus $375k on an uncapped SAFE, an IOU that turns into shares later. Four people on that have little slack."
-    },
-    {
-      "who": "theCaspiansea",
-      "id": "2138168740504379557",
-      "about": "AI's reliance on Taiwan",
-      "say": "Guess the year Arizona can package AI chips too. Until then the fabs abroad still route back to Taiwan.",
-      "more": "79% of TSMC's Q3 2026 wafer revenue came from 7nm and finer, and every CoWoS package, the step joining an AI chip to its memory, is still done in Taiwan."
-    }
-  ],
-  "quote": {
-    "who": "DeItaone",
-    "id": "2138217946740560221",
-    "about": "Gemini code theft",
-    "say": "Ask whether code without weights is worth much to a thief. The trained weights are what let you run it.",
-    "more": "Google says the intrusion on 24 and 25 Dec used employee credentials. Code is the recipe; weights are the trained numbers. Without the weights it can't run."
+ "at": "2026-12-30T12:26:02Z",
+ "posts": [
+  {
+   "who": "firstadopter",
+   "id": "2138140175968637025",
+   "about": "NYT coverage of Anthropic",
+   "say": "Ask what kind of story would count as critical to him. A clear bar would make the archive test fair.",
+   "more": "The Guardian reported on 29 Dec that Anthropic switched off Umber Finch, a fraud test that scanned some users' desktops. So the critical story does exist."
   },
-  "waiting": [
-    {
-      "who": "lixubunny",
-      "id": "2138220119696306282",
-      "about": "Asks how long you've played poker",
-      "say": "Ask what game the MongoDB table played and how her first night went. Her story opens the chat better.",
-      "more": "Live poker is slower than online, with fewer hands an hour, so a first game leans on reading people more than maths. Asking how it went keeps it about her.",
-      "why": "Under your hello to lixu"
-    },
-    {
-      "who": "zavo_soar",
-      "id": "2138205479910391960",
-      "about": "Taking an agent's permission back",
-      "say": "Ask what should happen to a payment already sent when the mandate is pulled. Undoing beats stopping.",
-      "more": "Pulling a mandate stops new actions, but a payment already sent may be final. Card payments can be disputed; most instant bank transfers cannot be recalled.",
-      "why": "Under your agent mandate question"
-    },
-    {
-      "who": "StragglerLiu",
-      "id": "2138204731596222682",
-      "about": "Credit wrap or re-leasing",
-      "say": "Ask how the rating treats a remote site with no re-let market. His own answer suggests it barely does.",
-      "more": "A credit wrap means a stronger firm guarantees the rent. Without one, raters assume the site can be re-let; that works in busy hubs, less in remote spots.",
-      "why": "Under your lease rating question"
-    },
-    {
-      "who": "johnpolimeni",
-      "id": "2138148260045111800",
-      "about": "Kashupay is US only for now",
-      "say": "Ask when the UK is on the list and what blocks it today. Licences usually set the order countries come in.",
-      "more": "Borderless payments send money between countries. Payment firms often need a separate licence in each country, so each new market adds cost and delay.",
-      "why": "Under your Kashupay UK question"
-    },
-    {
-      "who": "alien_insurance",
-      "id": "2138038559802294761",
-      "about": "Makes AI ads",
-      "say": "Ask which tools he uses for the ads and who buys them. Who pays tells you if it is a business or a hobby.",
-      "more": "Freelance ad makers usually charge per video or per campaign. Knowing who pays, and how often, shows whether the income is steady or just occasional.",
-      "why": "Under 'what are you working on atm?'"
-    },
-    {
-      "who": "thevdm_",
-      "id": "2137984484926439522",
-      "about": "Haptic wrist method, trials",
-      "say": "Ask what the trials measured and how big they were. Trial size decides how much weight the papers carry.",
-      "more": "A clinical trial tests a treatment on people and compares results with a control group. A small sample can show a result a larger study fails to repeat.",
-      "why": "Under your WakeZ pre-seed question"
-    },
-    {
-      "who": "bart",
-      "id": "2137963819666153924",
-      "about": "Paid or free is not the test",
-      "say": "Ask what the test is, then. If price does not decide it, what the tool does or claims probably does.",
-      "more": "Product rules often ask if software is supplied in business, not whether it is paid for. A free tool sold alongside a paid service can still count as one.",
-      "why": "Under your free clinician tool question"
-    },
-    {
-      "who": "jeffersonchoi",
-      "id": "2137936762047725763",
-      "about": "AI does code and art, she writes",
-      "say": "Joke that the writer holding his fate is the real game design. Ask if the AI art clashes with her plot.",
-      "more": "In film, the final cut is the right to decide the finished version. Branching choices let players reach different endings, so the writer controls less.",
-      "why": "Under your question on his game"
-    },
-    {
-      "who": "vivekvarma05",
-      "id": "2137906088351563992",
-      "about": "Hardware or software side?",
-      "say": "Ask which side he works on himself before you answer. It turns his question into a proper two-way chat.",
-      "more": "Building hardware means fixing a design before shipping it, while software can be changed after launch. Each choice changes how often users see updates.",
-      "why": "Under your wearable health tech reply"
-    },
-    {
-      "who": "IvicaDukoski",
-      "id": "2137894337086451762",
-      "about": "Says it is for every business",
-      "say": "Ask for one first customer type, not every owner. Everyone is a market, but a first buyer is a plan.",
-      "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broader pitches often come later.",
-      "why": "Under your target buyer question"
-    },
-    {
-      "who": "Oliver1wtv",
-      "id": "2137892341348454782",
-      "about": "Using AI to make videos",
-      "say": "Ask what kind of videos and which tools he uses. Short ads and long explainers need very different setups.",
-      "more": "AI video tools can generate short clips from a text prompt or an image. Editing, timing and fixing odd details are often still done by hand, and take time.",
-      "why": "Under 'what are you working on atm?'"
-    },
-    {
-      "who": "jromie14",
-      "id": "2137852534199095310",
-      "about": "Linking MausBot to own server",
-      "say": "Ask if running it on his own server is for privacy or cost. The reason shapes how far he takes the setup.",
-      "more": "Self-hosted means running software on your own server, not a company's cloud. Remote access, firewall rules and permissions are common sticking points.",
-      "why": "Under 'what are you working on atm?'"
-    },
-    {
-      "who": "alex_R_78",
-      "id": "2137837921075904600",
-      "about": "Happy to talk in chat",
-      "say": "Say thanks and suggest one question to open the chat. A clear first ask beats a vague let's talk.",
-      "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
-      "why": "Under your question on getting involved"
-    },
-    {
-      "who": "alexandermyrup",
-      "id": "2137677668586029335",
-      "about": "Starting product at an AI lab",
-      "say": "Ask what problem he hopes to own first at the lab. It keeps the chat on him and his first months there.",
-      "more": "Product roles at AI labs often sit between researchers and customers, deciding what a model is actually used for. Asking what he'll own keeps it on him.",
-      "why": "Under your congrats to Alex"
-    },
-    {
-      "who": "JordanVossAI",
-      "id": "2137678940487680153",
-      "about": "Left corporate, AI keeps costs low",
-      "say": "Ask which layer AI saves him the most on so far. The answer shows where small firms really cut costs.",
-      "more": "Small firms often spend most on people. If AI replaces a contractor or an agency the saving is large; if it only speeds up writing, it is much smaller.",
-      "why": "Under your hello to Jordan"
-    }
-  ]
+  {
+   "who": "amasad",
+   "id": "2138187559565971732",
+   "about": "AI as a tool for everyone",
+   "say": "Say that who gets the chips is set by export rules, not by Jensen's views. Access is a policy question.",
+   "more": "Semafor says Nvidia is giving US buyers easier finance and delivery to make up for sales lost to new US export limits. Washington sets who can buy, not him."
+  },
+  {
+   "who": "shl",
+   "id": "2138197452817866766",
+   "about": "TAS Act and the IRS app",
+   "say": "Guess how long the IRS takes to ship the app now it is law. Then ask if the act sets any deadline at all.",
+   "more": "Grant Thornton says the act also orders a dashboard of live IRS backlog data and gives the IRS about 12 months to rule on refund claims. Both need new tech."
+  },
+  {
+   "who": "azeem",
+   "id": "2138237915352232202",
+   "about": "AI answers we can't question",
+   "say": "Compare it to Galen, whose anatomy stood unchecked until Vesalius. Authority lasts until it is tested.",
+   "more": "Galen wrote on anatomy in the 2nd century. Vesalius published his own dissections in 1543 and fixed some of Galen's worst errors, about 1,300 years later."
+  },
+  {
+   "who": "nathanbenaich",
+   "id": "2138210305536639284",
+   "about": "Weekly 'cyber issue' emails",
+   "say": "Ask if he thinks breaches are rising or firms are just telling people more. The emails can't show which.",
+   "more": "A 2025 UK government survey found 43% of businesses had a breach or attack in a year, and 74% of large firms. A weekly email may just be the normal rate."
+  },
+  {
+   "who": "0xSero",
+   "id": "2138222635943133605",
+   "about": "A model that never pushes back",
+   "say": "Joke that never pushing back is the trait OpenAI pulled from ChatGPT once already. Yes-men age badly.",
+   "more": "In April 2025 OpenAI rolled back a GPT-4o update for being overly flattering and agreeable. It said it had leaned too hard on thumbs-up feedback from users."
+  },
+  {
+   "who": "kermankohli",
+   "id": "2138207408753422769",
+   "about": "HBM and packaging decide it",
+   "say": "Push back on scraps: the second place he dismisses could ship nearly as many chips as Nvidia next year.",
+   "more": "JPMorgan, cited by TrendForce, sees Nvidia shipping 10.3m GPUs in 2027 against 9.5m Google TPUs, up from 4.6m. That is close to level, not leftovers."
+  },
+  {
+   "who": "XFreeze",
+   "id": "2138226140041134320",
+   "about": "Tesla Powercore transformer",
+   "say": "Ask how Powercore fails compared with an oil transformer. Speed only helps if it stays up for decades.",
+   "more": "A large power transformer took 128 weeks to arrive on average in 2025, says Wood Mackenzie. Powercore is rated 7.4 MW at 34.5 kV and starts running in 2027."
+  },
+  {
+   "who": "poxmetax",
+   "id": "2138169225327919140",
+   "about": "Oracle's supplier loan",
+   "say": "Say Semafor named Nvidia as Oracle's lender, not Broadcom. Ask which report he trusts and why it matters.",
+   "more": "Semafor says Nvidia funded the $15.7bn facility at a fixed 5.5%. Oracle's new unsecured bonds paid 7% to 8.65%, so the supplier lent cheaper than markets."
+  },
+  {
+   "who": "ShanuMathew93",
+   "id": "2138215141267190167",
+   "about": "Pricier data centre bonds",
+   "say": "Ask whether the 97.5 issue price or the 10.25% coupon worries him more. Both lift the real borrowing cost.",
+   "more": "TeraWulf sold $5.25bn of bonds at 97.5, so buyers paid $97.50 per $100 of debt. The coupon is the yearly interest, 10.25%, so the true cost is higher still."
+  },
+  {
+   "who": "nicoleperlroth",
+   "id": "2138172461241786845",
+   "about": "Cyber cover and the threat",
+   "say": "Ask which threat is hardest to price: one flaw hitting thousands of firms at once. That's the real worry.",
+   "more": "Global cyber premiums were about $15.6bn in 2025, small next to one event hitting many firms together. Losses that land at once are the hard part to price."
+  },
+  {
+   "who": "ThisIsBhandari",
+   "id": "2138178632816463908",
+   "about": "A year at a 4-person YC startup",
+   "say": "Ask which part broke first when real customers arrived and what he'd build differently on day one now.",
+   "more": "YC puts in $500k: $125k for 7% of the firm plus $375k on an uncapped SAFE, an IOU that turns into shares later. Four people on that have little slack."
+  },
+  {
+   "who": "theCaspiansea",
+   "id": "2138168740504379557",
+   "about": "AI's reliance on Taiwan",
+   "say": "Guess the year Arizona can package AI chips too. Until then the fabs abroad still route back to Taiwan.",
+   "more": "79% of TSMC's Q3 2026 wafer revenue came from 7nm and finer, and every CoWoS package, the step joining an AI chip to its memory, is still done in Taiwan."
+  }
+ ],
+ "quote": {
+  "who": "DeItaone",
+  "id": "2138217946740560221",
+  "about": "Gemini code theft",
+  "say": "Ask whether code without weights is worth much to a thief. The trained weights are what let you run it.",
+  "more": "Google says the intrusion on 24 and 25 Dec used employee credentials. Code is the recipe; weights are the trained numbers. Without the weights it can't run."
+ },
+ "waiting": [
+  {
+   "who": "lixubunny",
+   "id": "2138220119696306282",
+   "about": "Asks how long you've played poker",
+   "say": "Ask what game the MongoDB table played and how her first night went. Her story opens the chat better.",
+   "more": "Live poker is slower than online, with fewer hands an hour, so a first game leans on reading people more than maths. Asking how it went keeps it about her.",
+   "why": "Under your hello to lixu"
+  },
+  {
+   "who": "zavo_soar",
+   "id": "2138205479910391960",
+   "about": "Taking an agent's permission back",
+   "say": "Ask what should happen to a payment already sent when the mandate is pulled. Undoing beats stopping.",
+   "more": "Pulling a mandate stops new actions, but a payment already sent may be final. Card payments can be disputed; most instant bank transfers cannot be recalled.",
+   "why": "Under your agent mandate question"
+  },
+  {
+   "who": "StragglerLiu",
+   "id": "2138204731596222682",
+   "about": "Credit wrap or re-leasing",
+   "say": "Ask how the rating treats a remote site with no re-let market. His own answer suggests it barely does.",
+   "more": "A credit wrap means a stronger firm guarantees the rent. Without one, raters assume the site can be re-let; that works in busy hubs, less in remote spots.",
+   "why": "Under your lease rating question"
+  },
+  {
+   "who": "johnpolimeni",
+   "id": "2138148260045111800",
+   "about": "Kashupay is US only for now",
+   "say": "Ask when the UK is on the list and what blocks it today. Licences usually set the order countries come in.",
+   "more": "Borderless payments send money between countries. Payment firms often need a separate licence in each country, so each new market adds cost and delay.",
+   "why": "Under your Kashupay UK question"
+  },
+  {
+   "who": "alien_insurance",
+   "id": "2138038559802294761",
+   "about": "Makes AI ads",
+   "say": "Ask which tools he uses for the ads and who buys them. Who pays tells you if it is a business or a hobby.",
+   "more": "Freelance ad makers usually charge per video or per campaign. Knowing who pays, and how often, shows whether the income is steady or just occasional.",
+   "why": "Under 'what are you working on atm?'"
+  },
+  {
+   "who": "thevdm_",
+   "id": "2137984484926439522",
+   "about": "Haptic wrist method, trials",
+   "say": "Ask what the trials measured and how big they were. Trial size decides how much weight the papers carry.",
+   "more": "A clinical trial tests a treatment on people and compares results with a control group. A small sample can show a result a larger study fails to repeat.",
+   "why": "Under your WakeZ pre-seed question"
+  },
+  {
+   "who": "bart",
+   "id": "2137963819666153924",
+   "about": "Paid or free is not the test",
+   "say": "Ask what the test is, then. If price does not decide it, what the tool does or claims probably does.",
+   "more": "Product rules often ask if software is supplied in business, not whether it is paid for. A free tool sold alongside a paid service can still count as one.",
+   "why": "Under your free clinician tool question"
+  },
+  {
+   "who": "jeffersonchoi",
+   "id": "2137936762047725763",
+   "about": "AI does code and art, she writes",
+   "say": "Joke that the writer holding his fate is the real game design. Ask if the AI art clashes with her plot.",
+   "more": "In film, the final cut is the right to decide the finished version. Branching choices let players reach different endings, so the writer controls less.",
+   "why": "Under your question on his game"
+  },
+  {
+   "who": "vivekvarma05",
+   "id": "2137906088351563992",
+   "about": "Hardware or software side?",
+   "say": "Ask which side he works on himself before you answer. It turns his question into a proper two-way chat.",
+   "more": "Building hardware means fixing a design before shipping it, while software can be changed after launch. Each choice changes how often users see updates.",
+   "why": "Under your wearable health tech reply"
+  },
+  {
+   "who": "IvicaDukoski",
+   "id": "2137894337086451762",
+   "about": "Says it is for every business",
+   "say": "Ask for one first customer type, not every owner. Everyone is a market, but a first buyer is a plan.",
+   "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broader pitches often come later.",
+   "why": "Under your target buyer question"
+  },
+  {
+   "who": "Oliver1wtv",
+   "id": "2137892341348454782",
+   "about": "Using AI to make videos",
+   "say": "Ask what kind of videos and which tools he uses. Short ads and long explainers need very different setups.",
+   "more": "AI video tools can generate short clips from a text prompt or an image. Editing, timing and fixing odd details are often still done by hand, and take time.",
+   "why": "Under 'what are you working on atm?'"
+  },
+  {
+   "who": "jromie14",
+   "id": "2137852534199095310",
+   "about": "Linking MausBot to own server",
+   "say": "Ask if running it on his own server is for privacy or cost. The reason shapes how far he takes the setup.",
+   "more": "Self-hosted means running software on your own server, not a company's cloud. Remote access, firewall rules and permissions are common sticking points.",
+   "why": "Under 'what are you working on atm?'"
+  },
+  {
+   "who": "alex_R_78",
+   "id": "2137837921075904600",
+   "about": "Happy to talk in chat",
+   "say": "Say thanks and suggest one question to open the chat. A clear first ask beats a vague let's talk.",
+   "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
+   "why": "Under your question on getting involved"
+  },
+  {
+   "who": "aapakari",
+   "id": "2137830152541479406",
+   "about": "Commercial or risk: which is harder?",
+   "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more.",
+   "more": "Commercial teams usually want a deal done, while risk teams check what could go wrong. Which side slows a decision depends on who lives with the outcome.",
+   "why": "Under your introduction post"
+  },
+  {
+   "who": "Awu0818",
+   "id": "2137721119104770175",
+   "about": "Link per edge; equity vs credits",
+   "say": "Ask which deal to split into equity and credits first. Circular deals are easier to check if both publish.",
+   "more": "A circular deal is when one firm invests in another that then buys its products. Splitting equity, an ownership stake, from compute credits shows returns.",
+   "why": "Under your reply on keeping links on edges"
+  }
+ ]
 }
