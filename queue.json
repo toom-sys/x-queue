@@ -1,225 +1,140 @@
 {
-  "at": "2026-12-30T16:27:53Z",
+  "at": "2026-12-30T21:22:40Z",
   "posts": [
     {
-      "who": "RuneKvist",
-      "id": "2138253472353091975",
-      "about": "Insurance as a brake on AI risk",
-      "say": "Ask what the cap would be. Nuclear only became insurable once the law fixed a limit and pooled the rest.",
-      "more": "US nuclear plants buy $500m of private cover per site; above that each reactor owes up to about $158m into a shared pool of roughly $16bn (NRC)."
+      "who": "firstadopter",
+      "id": "2138351990610837843",
+      "about": "New Waymo Ojai rides felt hesitant",
+      "say": "Ask whether the hesitant driving is the new car or the slimmer sensor kit, since both changed at once.",
+      "more": "Waymo's sixth-gen kit uses 13 cameras, 4 lidars and 6 radars, 42% fewer sensors than before, under $20k each. Fewer eyes is cheaper but may drive warier."
     },
     {
       "who": "firstadopter",
-      "id": "2138304586217820561",
-      "about": "Cisco and a 2027 supercycle",
-      "say": "Compare it to March 2000, when Cisco was briefly the world's biggest firm. Guess when this cycle peaks.",
-      "more": "Cisco was worth $555bn in March 2000 on $8.5bn of yearly sales, about 65 times revenue, a price that assumed the boom never slowed (LA Times)."
+      "id": "2138344405182603359",
+      "about": "NYT and the Claude spyware story",
+      "say": "Ask what the hidden test was meant to catch. A fraud check with no notice still needs a reason to audit.",
+      "more": "Per MacRumors the hidden test ran 15 to 27 December on under 10% of free and paid accounts. Undisclosed means users never got the chance to say no to it."
     },
     {
-      "who": "nathanbenaich",
-      "id": "2138292746867859803",
-      "about": "Robot makers handing off actuators",
-      "say": "Ask who owns the margin once actuators go to suppliers. They are half the robot's bill, so half the moat.",
-      "more": "Actuators, the motors and gears in each joint, are about 50% of a humanoid's parts cost, and 50 to 70% of that supply sits in China (Humanoid.guide)."
+      "who": "lennysan",
+      "id": "2138361142280126858",
+      "about": "Weights stolen ahead of AI 2027",
+      "say": "Compare it with AI 2027's own forecast of an early 2027 theft. Two months early says security lags pace.",
+      "more": "AI 2027's April 2025 security forecast had China stealing frontier weights in early 2027. Its bar for safe is stopping a theft attempt within two months."
     },
     {
-      "who": "chigrl",
-      "id": "2138271314133536896",
-      "about": "NRG's 1 GW hyperscaler power deal",
-      "say": "Ask what the hyperscaler plans to run there in 2030. The power arrives years after the chips are bought.",
-      "more": "NRG's first gas unit comes online in late 2029 and full power in early 2030, and the 15-year term only starts then (NRG release). So this is power for 2045."
+      "who": "deepanshusharmx",
+      "id": "2138381240420172278",
+      "about": "Who was behind the Gemini theft",
+      "say": "Ask what evidence would settle it. So far the facts cover what was taken and when, not who took it.",
+      "more": "Google says code for two Gemini models was taken on 24 and 25 December, with no user data. The FBI is investigating and nobody official has named a culprit."
     },
     {
-      "who": "carrioresearch",
-      "id": "2138250354504749417",
-      "about": "Oracle capex versus slow revenue",
-      "say": "Push back that the loan term is the issue. The depreciation life chosen decides how bad the books look.",
-      "more": "Firms choose how many years a server is written off over, from 2 to 6. On $1m of kit, 5 years instead of 6 adds $33,333 of cost a year (GPU Insights)."
+      "who": "Swingtrader",
+      "id": "2138334610752782441",
+      "about": "Google TPU output to match Nvidia",
+      "say": "Guess TPUs match Nvidia on units in 2027, then ask how much of Google's volume rests on just two buyers.",
+      "more": "Analyst Ming-Chi Kuo sees 8 to 9 million TPUs in 2027 and UBS sees 8.8 million Nvidia GPUs. Kuo ties Google's outlook to orders from OpenAI and Anthropic."
     },
     {
-      "who": "StragglerLiu",
-      "id": "2138238779999887558",
-      "about": "Meta's TPU lease and neoclouds",
-      "say": "Compare it with CoreWeave's older Meta loans. Ask if newer debt still sits inside a matching contract.",
-      "more": "CoreWeave's DDTL 5.5, a loan drawn as GPUs arrive, is its first whose customer contracts end before the loan does (American Compute). Earlier ones matched."
+      "who": "MertOnMarkets",
+      "id": "2138315593526735017",
+      "about": "Amazon B200 price vs Trainium",
+      "say": "Ask whether Amazon would ever cut the B200 rate if demand cooled. Prices that only rise signal scarcity.",
+      "more": "Reuters says Nvidia expects revenue up 75% next fiscal year, maybe past $700bn, as demand beats supply. A reserved price is a cheaper rate for a fixed term."
     },
     {
-      "who": "PSInvestor",
-      "id": "2138300326956691925",
-      "about": "Bain on permits and power",
-      "say": "Guess that power sets the pace into 2030, not demand. Each new chip needs far more power than the last.",
-      "more": "Nvidia's Rubin racks draw about 2,300W per chip, 3.3 times an H100 (American Compute). So each upgrade needs much more power, not just more buildings."
+      "who": "HighyieldHarry",
+      "id": "2138353157885300902",
+      "about": "AI holdcos vs PE buyouts",
+      "say": "Push back on the threat: AI holdcos still buy firms like PE does. Their edge only shows after the deal.",
+      "more": "CNBC: Long Lake agreed a $6.3bn take-private of a travel firm at a 65% premium. Paying that far over market price leaves less room for the buyer's return."
     },
     {
-      "who": "MI_Investments",
-      "id": "2138258534584533200",
-      "about": "Losses from AI agents",
-      "say": "Ask if pushing agent losses onto customers lasts. Usually a clear rule on liability comes before cover.",
-      "more": "At Three Mile Island in 1979, $140m of private cover paid lost wages to over 600 families (NRC). The law had set who pays first, then the cover followed."
+      "who": "SagoLabsVC",
+      "id": "2138334650875433038",
+      "about": "An Anthropic exit and SpaceX value",
+      "say": "Ask who carries the gap if Anthropic leaves: SpaceX's revenue line or the lenders behind the buildings.",
+      "more": "One Nvidia GB300 rack of 72 chips draws up to 142kW, so a gigawatt is about 7,000 racks. Refilling that much capacity at market rates is the real question."
     },
     {
-      "who": "WSWhaleAlert",
-      "id": "2138284518956302576",
-      "about": "Broadcom's purchase commitments",
-      "say": "Ask what would make those commitments bite. The answer is whether the buyers can keep raising debt.",
-      "more": "Needham reckons eight data centre and ex-bitcoin mining firms need $23bn of new debt to build out (post today). If lenders pull back, chip orders slow."
+      "who": "GelosSnake",
+      "id": "2138380509897957681",
+      "about": "Are cyber insurers heading for ruin",
+      "say": "Push back on bankruptcy: the market is small and reprices yearly. The risk is one event hitting all.",
+      "more": "Industry estimates put 2025 global cyber premium near $15.6bn, and only 10 to 20% of small firms buy it. A small pot hit by one shared outage is the worry."
     },
     {
-      "who": "brockm",
-      "id": "2138287136894033943",
-      "about": "Prompt injection aimed at AI review",
-      "say": "Ask if text planted to fool AI reviewers is now normal. Security teams use models to read unknown code.",
-      "more": "Prompt injection means hiding orders in text a model reads, so it obeys them, not you. If the reviewer is a model, the code can tell it what to report."
-    },
-    {
-      "who": "farhanhelmycode",
-      "id": "2138257080784187768",
-      "about": "A pager for AI agents",
-      "say": "Joke that agents never sleep, so the pager is for the human paying the bill when one loops all night.",
-      "more": "Laminar, an open-source tool, already flags when an agent is stuck in a loop (post today). An agent looping overnight can run up a token bill nobody sees."
-    },
-    {
-      "who": "OzDegen101",
-      "id": "2138299009714311236",
-      "about": "Skipping the pre-seed round",
-      "say": "Say US pre-seed has stalled while Europe's has grown. Cheap builds did not kill the round, just moved it.",
-      "more": "The median US pre-seed has been $500k since 2024; in Germany it is $2.15m in 2026, about four times bigger (FundingWatcher). Cheaper builds, bigger cheques."
-    },
-    {
-      "who": "RoundtableSpace",
-      "id": "2138224830231290124",
-      "about": "Picking the first AGI lab",
-      "say": "Joke that Meta's bondholders already picked. They lent for a data centre that is not due back till 2049.",
-      "more": "A $27.3bn bond funding Meta's Hyperion data centre matures in May 2049, 23.6 years after issue, while the GPUs inside are written off in about 5.5 years."
+      "who": "PsudoMike",
+      "id": "2138381780486939051",
+      "about": "Alberta outage and student aid",
+      "say": "Ask how anyone checks who is genuine when paying by hand. Manual workarounds are where fraud follows.",
+      "more": "Alberta says the 12 December incident may affect about 350,000 people and about 51% of offline systems are back. Manual pay is slower and easier to fake."
     }
   ],
   "quote": {
-    "who": "SpaceAlphaX11",
-    "id": "2138287838961820114",
-    "about": "SpaceX's 90-day cloud contracts",
-    "say": "Compare a 90-day exit with take-or-pay. One leaves the lender guessing, the other pays out regardless.",
-    "more": "CoreWeave's Meta deal is take-or-pay: Meta pays whether or not it uses the capacity, and the GPU loan repays inside it by 2032. A 90-day exit has no floor."
+    "who": "wallstengine",
+    "id": "2138309073108083077",
+    "about": "SpaceX runs 1.2m Blackwell chips",
+    "say": "Say what a million GB300s means in power: about two gigawatts of racks, before cooling or the rest.",
+    "more": "Nvidia rates a GB300 rack of 72 chips at up to 142kW. A million chips is about 13,900 racks, near 2GW, before cooling or the rest of the site draws power."
   },
   "waiting": [
     {
       "who": "nodiligence",
       "id": "2138266739217743928",
-      "about": "Says the airline built the plane too",
-      "say": "Agree, then say that makes it harder for the buyer. A seller who designs the asset knows its value best.",
-      "more": "Server write-off lives run 2 to 6 years across six big firms (GPU Insights). A buyer of custom chips must guess that life without the designer's own data.",
-      "why": "Under your OpenAI chip leaseback reply"
-    },
-    {
-      "who": "squarepiai",
-      "id": "2138249065842307482",
-      "about": "Usually plays Texas hold'em",
-      "say": "Ask whether he prefers live cash games or tournaments. The two reward quite different levels of risk.",
-      "more": "In a cash game you can leave with your chips and get money back. In a tournament you pay once and are out when your chips run out, so survival matters more.",
-      "why": "Under your question on his poker games"
+      "about": "Says the airline designed the plane",
+      "say": "Agree, then say AI has the same twist: the chipmaker designs the kit and sometimes backs the lease.",
+      "more": "A reply you got today says Nvidia guaranteed $105bn for OpenAI. When the seller also backs the buyer, the price says less about what the asset is worth.",
+      "why": "Under your reply on sale-leasebacks"
     },
     {
       "who": "zavo_soar",
       "id": "2138205479910391960",
-      "about": "Wants live control over agents",
-      "say": "Ask who is liable for actions already queued when a mandate is revoked. That gap is where disputes start.",
-      "more": "US banks have changed terms so customers pay for agent purchases they did not approve (post today). Actions queued after revoking are the next grey area.",
-      "why": "Under your post on AI agent mandates"
+      "about": "Asks about payments mid-task",
+      "say": "Say the fix is making each payment reversible until it settles, so revoking access never strands money.",
+      "more": "Card payments work in two steps: a hold first, settlement later, so a hold can be cancelled. An agent that pays in one step cannot be stopped partway.",
+      "why": "Under your reply on revoking agent access"
     },
     {
       "who": "StragglerLiu",
       "id": "2138204731596222682",
-      "about": "Says ratings lean on credit wraps",
-      "say": "Ask what happens to remote sites when the credit wrap ends. Re-leasing only works where tenants queue up.",
-      "more": "A credit wrap means a stronger firm guarantees the rent. Without one, raters assume the site can be re-let; that works in busy hubs, less in remote spots.",
-      "why": "Under your post on the BIS AI debt map"
-    },
-    {
-      "who": "johnpolimeni",
-      "id": "2138148260045111800",
-      "about": "Kashupay is US only for now",
-      "say": "Ask when the UK is on the list and what blocks it today. Licences usually set the order countries come in.",
-      "more": "Borderless payments send money between countries. Payment firms often need a separate licence in each country, so each new market adds cost and delay.",
-      "why": "Under your Kashupay UK question"
-    },
-    {
-      "who": "alien_insurance",
-      "id": "2138038559802294761",
-      "about": "Makes AI ads",
-      "say": "Ask which tools he uses for the ads and who buys them. Who pays tells you if it is a business or a hobby.",
-      "more": "Freelance ad makers usually charge per video or per campaign. Knowing who pays, and how often, shows whether the income is steady or just occasional.",
-      "why": "Under 'what are you working on atm?'"
-    },
-    {
-      "who": "thevdm_",
-      "id": "2137984484926439522",
-      "about": "Explains WakeZ wrist haptics",
-      "say": "Ask how they show the timing works rather than the vibration itself. That is what a buyer will want shown.",
-      "more": "Trials usually test against a sham, such as vibrations at random times. If only the AI-timed group improves, the timing is doing the work, not the buzz.",
-      "why": "Under a founder sales guide thread"
+      "about": "Explains credit wraps and re-leasing",
+      "say": "Ask how far a guarantee stretches when the guarantor is also the supplier. Circular backing is weaker.",
+      "more": "A credit wrap is a stronger firm promising to pay if the tenant cannot. If that firm also sold the chips, one bad year hits sale and promise at once.",
+      "why": "Under your reply on lease ratings"
     },
     {
       "who": "bart",
       "id": "2137963819666153924",
-      "about": "Says free tools still count",
-      "say": "Ask what that means for open-source models. If being free does not matter, a hobby repo is a product too.",
-      "more": "The revised EU Product Liability Directive took effect on 9 December and counts software and AI as products. Strict liability means no need to prove fault.",
-      "why": "Under your EU product liability post"
+      "about": "Says paid or free is not the test",
+      "say": "Ask what the test is then: intended use or the claims made. That decides if a free tool is a product.",
+      "more": "Medical device rules generally turn on what a tool claims to do, such as diagnose or treat, not on price. A free app that advises on dosing can still count.",
+      "why": "Under your reply on free clinical tools"
     },
     {
       "who": "jeffersonchoi",
       "id": "2137936762047725763",
-      "about": "AI does code and art, she the story",
-      "say": "Joke that the story writer holds the real power. Ask if the AI art has ever changed the plot she wrote.",
-      "more": "Horror games live on mood, so art and story have to match. If AI draws faster than she writes, the art may start leading the plot rather than following it.",
-      "why": "Under your intro post"
+      "about": "AI does code and art, partner story",
+      "say": "Joke that the plot is the one part AI can't overrule, then ask when the first playable version lands.",
+      "more": "Many studios split work the same way: tools speed up art and code, while one person keeps the final say on story so the game still hangs together.",
+      "why": "Under your question on his game"
     },
     {
-      "who": "vivekvarma05",
-      "id": "2137906088351563992",
-      "about": "Hardware or software side?",
-      "say": "Ask which side he works on himself before you answer. It turns his question into a proper two-way chat.",
-      "more": "Building hardware means fixing a design before shipping it, while software can be changed after launch. Each choice changes how often users see updates.",
-      "why": "Under your wearable health tech reply"
-    },
-    {
-      "who": "IvicaDukoski",
-      "id": "2137894337086451762",
-      "about": "Says it is for every business",
-      "say": "Ask for one first customer type, not every owner. Everyone is a market, but a first buyer is a plan.",
-      "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broader pitches often come later.",
-      "why": "Under your target buyer question"
+      "who": "thevdm_",
+      "id": "2137984484926439522",
+      "about": "Haptic wrist method, clinical trials",
+      "say": "Ask what the trials measured and how many people took part. Sample size shows how far a result travels.",
+      "more": "Trial size matters because small groups swing on chance. A result from a few dozen people is a lead; from several hundred it starts to look like proof.",
+      "why": "Under your question on WakeZ"
     },
     {
       "who": "Oliver1wtv",
       "id": "2137892341348454782",
-      "about": "Uses AI to make videos",
-      "say": "Ask which part of a video he still does by hand. That is usually where the difference in quality shows up.",
-      "more": "AI tools can turn a prompt into a clip, but editing, pacing and sound still take human time. His split shows which step the tools have not cracked yet.",
-      "why": "Under your intro post"
-    },
-    {
-      "who": "jromie14",
-      "id": "2137852534199095310",
-      "about": "Linking MausBot to a CentOS server",
-      "say": "Ask what he lets the bot touch on his own server. Running it at home means he owns any mistake it makes.",
-      "more": "A self-hosted agent runs on your own machine, so there is no vendor to blame if it deletes a file. Narrow permissions, like read-only folders, limit that.",
-      "why": "Under your let's connect post"
-    },
-    {
-      "who": "alex_R_78",
-      "id": "2137837921075904600",
-      "about": "Happy to talk in chat",
-      "say": "Say thanks and suggest one question to open the chat. A clear first ask beats a vague let's talk.",
-      "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
-      "why": "Under your question on getting involved"
-    },
-    {
-      "who": "aapakari",
-      "id": "2137830152541479406",
-      "about": "Commercial or risk: which is harder?",
-      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more.",
-      "more": "Commercial teams usually want a deal done, while risk teams check what could go wrong. Which side slows a decision depends on who lives with the outcome.",
-      "why": "Under your introduction post"
+      "about": "Says he uses AI to make videos",
+      "say": "Ask which part of making videos AI saves him the most time on, and whether viewers can tell it apart.",
+      "more": "AI video tools still find long scenes and keeping one face the same from shot to shot hard, so the useful question is which step he actually hands over.",
+      "why": "Under your question on what he builds"
     }
   ]
 }
