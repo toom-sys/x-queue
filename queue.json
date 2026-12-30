@@ -110,6 +110,14 @@
       "why": "Under your OpenAI chip leaseback reply"
     },
     {
+      "who": "squarepiai",
+      "id": "2138249065842307482",
+      "about": "Usually plays Texas hold'em",
+      "say": "Ask whether he prefers live cash games or tournaments. The two reward quite different levels of risk.",
+      "more": "In a cash game you can leave with your chips and get money back. In a tournament you pay once and are out when your chips run out, so survival matters more.",
+      "why": "Under your question on his poker games"
+    },
+    {
       "who": "zavo_soar",
       "id": "2138205479910391960",
       "about": "Wants live control over agents",
@@ -122,8 +130,24 @@
       "id": "2138204731596222682",
       "about": "Says ratings lean on credit wraps",
       "say": "Ask what happens to remote sites when the credit wrap ends. Re-leasing only works where tenants queue up.",
-      "more": "A credit wrap means a strong company guarantees the rent. CoreWeave's DDTL 5.5 is its first loan to outlast its contracts, so re-leasing matters more.",
+      "more": "A credit wrap means a stronger firm guarantees the rent. Without one, raters assume the site can be re-let; that works in busy hubs, less in remote spots.",
       "why": "Under your post on the BIS AI debt map"
+    },
+    {
+      "who": "johnpolimeni",
+      "id": "2138148260045111800",
+      "about": "Kashupay is US only for now",
+      "say": "Ask when the UK is on the list and what blocks it today. Licences usually set the order countries come in.",
+      "more": "Borderless payments send money between countries. Payment firms often need a separate licence in each country, so each new market adds cost and delay.",
+      "why": "Under your Kashupay UK question"
+    },
+    {
+      "who": "alien_insurance",
+      "id": "2138038559802294761",
+      "about": "Makes AI ads",
+      "say": "Ask which tools he uses for the ads and who buys them. Who pays tells you if it is a business or a hobby.",
+      "more": "Freelance ad makers usually charge per video or per campaign. Knowing who pays, and how often, shows whether the income is steady or just occasional.",
+      "why": "Under 'what are you working on atm?'"
     },
     {
       "who": "thevdm_",
@@ -150,6 +174,22 @@
       "why": "Under your intro post"
     },
     {
+      "who": "vivekvarma05",
+      "id": "2137906088351563992",
+      "about": "Hardware or software side?",
+      "say": "Ask which side he works on himself before you answer. It turns his question into a proper two-way chat.",
+      "more": "Building hardware means fixing a design before shipping it, while software can be changed after launch. Each choice changes how often users see updates.",
+      "why": "Under your wearable health tech reply"
+    },
+    {
+      "who": "IvicaDukoski",
+      "id": "2137894337086451762",
+      "about": "Says it is for every business",
+      "say": "Ask for one first customer type, not every owner. Everyone is a market, but a first buyer is a plan.",
+      "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broader pitches often come later.",
+      "why": "Under your target buyer question"
+    },
+    {
       "who": "Oliver1wtv",
       "id": "2137892341348454782",
       "about": "Uses AI to make videos",
@@ -166,20 +206,20 @@
       "why": "Under your let's connect post"
     },
     {
-      "who": "JordanVossAI",
-      "id": "2137678940487680153",
-      "about": "Left corporate to build a business",
-      "say": "Ask which part of the business AI has not made cheaper yet. That tells you where the real work still sits.",
-      "more": "Solo founders often hand AI the writing, code and support first. Sales calls and customer trust are harder to hand over, so they stay with the founder.",
-      "why": "Under your intro post"
+      "who": "alex_R_78",
+      "id": "2137837921075904600",
+      "about": "Happy to talk in chat",
+      "say": "Say thanks and suggest one question to open the chat. A clear first ask beats a vague let's talk.",
+      "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
+      "why": "Under your question on getting involved"
     },
     {
-      "who": "alexandermyrup",
-      "id": "2137677668586029335",
-      "about": "Starting product at an AI lab",
-      "say": "Congratulate him, then ask how he expects product work at a lab to differ from a normal software startup.",
-      "more": "At a lab the model can change under the product every few months, so plans shift with each release. At a startup the tech is steadier and customers lead.",
-      "why": "Under your reply on his growth post"
+      "who": "aapakari",
+      "id": "2137830152541479406",
+      "about": "Commercial or risk: which is harder?",
+      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more.",
+      "more": "Commercial teams usually want a deal done, while risk teams check what could go wrong. Which side slows a decision depends on who lives with the outcome.",
+      "why": "Under your introduction post"
     }
   ]
 }
