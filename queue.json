@@ -89,6 +89,14 @@
       "why": "Under your reply on sale-leasebacks"
     },
     {
+      "who": "squarepiai",
+      "id": "2138249065842307482",
+      "about": "Usually plays Texas hold'em",
+      "say": "Ask whether he prefers live cash games or tournaments. The two reward quite different levels of risk.",
+      "more": "In a cash game you can leave with your chips and get money back. In a tournament you pay once and are out when your chips run out, so survival matters more.",
+      "why": "Under your question on his poker games"
+    },
+    {
       "who": "zavo_soar",
       "id": "2138205479910391960",
       "about": "Asks about payments mid-task",
@@ -103,6 +111,30 @@
       "say": "Ask how far a guarantee stretches when the guarantor is also the supplier. Circular backing is weaker.",
       "more": "A credit wrap is a stronger firm promising to pay if the tenant cannot. If that firm also sold the chips, one bad year hits sale and promise at once.",
       "why": "Under your reply on lease ratings"
+    },
+    {
+      "who": "johnpolimeni",
+      "id": "2138148260045111800",
+      "about": "Kashupay is US only for now",
+      "say": "Ask when the UK is on the list and what blocks it today. Licences usually set the order countries come in.",
+      "more": "Borderless payments send money between countries. Payment firms often need a separate licence in each country, so each new market adds cost and delay.",
+      "why": "Under your Kashupay UK question"
+    },
+    {
+      "who": "alien_insurance",
+      "id": "2138038559802294761",
+      "about": "Makes AI ads",
+      "say": "Ask which tools he uses for the ads and who buys them. Who pays tells you if it is a business or a hobby.",
+      "more": "Freelance ad makers usually charge per video or per campaign. Knowing who pays, and how often, shows whether the income is steady or just occasional.",
+      "why": "Under 'what are you working on atm?'"
+    },
+    {
+      "who": "thevdm_",
+      "id": "2137984484926439522",
+      "about": "Haptic wrist method, clinical trials",
+      "say": "Ask what the trials measured and how many people took part. Sample size shows how far a result travels.",
+      "more": "Trial size matters because small groups swing on chance. A result from a few dozen people is a lead; from several hundred it starts to look like proof.",
+      "why": "Under your question on WakeZ"
     },
     {
       "who": "bart",
@@ -121,12 +153,20 @@
       "why": "Under your question on his game"
     },
     {
-      "who": "thevdm_",
-      "id": "2137984484926439522",
-      "about": "Haptic wrist method, clinical trials",
-      "say": "Ask what the trials measured and how many people took part. Sample size shows how far a result travels.",
-      "more": "Trial size matters because small groups swing on chance. A result from a few dozen people is a lead; from several hundred it starts to look like proof.",
-      "why": "Under your question on WakeZ"
+      "who": "vivekvarma05",
+      "id": "2137906088351563992",
+      "about": "Hardware or software side?",
+      "say": "Ask which side he works on himself before you answer. It turns his question into a proper two-way chat.",
+      "more": "Building hardware means fixing a design before shipping it, while software can be changed after launch. Each choice changes how often users see updates.",
+      "why": "Under your wearable health tech reply"
+    },
+    {
+      "who": "IvicaDukoski",
+      "id": "2137894337086451762",
+      "about": "Says it is for every business",
+      "say": "Ask for one first customer type, not every owner. Everyone is a market, but a first buyer is a plan.",
+      "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broader pitches often come later.",
+      "why": "Under your target buyer question"
     },
     {
       "who": "Oliver1wtv",
@@ -135,6 +175,30 @@
       "say": "Ask which part of making videos AI saves him the most time on, and whether viewers can tell it apart.",
       "more": "AI video tools still find long scenes and keeping one face the same from shot to shot hard, so the useful question is which step he actually hands over.",
       "why": "Under your question on what he builds"
+    },
+    {
+      "who": "jromie14",
+      "id": "2137852534199095310",
+      "about": "Linking MausBot to a CentOS server",
+      "say": "Ask what he lets the bot touch on his own server. Running it at home means he owns any mistake it makes.",
+      "more": "A self-hosted agent runs on your own machine, so there is no vendor to blame if it deletes a file. Narrow permissions, like read-only folders, limit that.",
+      "why": "Under your let's connect post"
+    },
+    {
+      "who": "alex_R_78",
+      "id": "2137837921075904600",
+      "about": "Happy to talk in chat",
+      "say": "Say thanks and suggest one question to open the chat. A clear first ask beats a vague let's talk.",
+      "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
+      "why": "Under your question on getting involved"
+    },
+    {
+      "who": "aapakari",
+      "id": "2137830152541479406",
+      "about": "Commercial or risk: which is harder?",
+      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more.",
+      "more": "Commercial teams usually want a deal done, while risk teams check what could go wrong. Which side slows a decision depends on who lives with the outcome.",
+      "why": "Under your introduction post"
     }
   ]
 }
