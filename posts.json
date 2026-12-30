@@ -1,59 +1,59 @@
 {
-  "at": "2026-12-29T06:22:47Z",
+  "at": "2026-12-30T06:24:45Z",
   "text": [
     {
-      "name": "The AGI clause",
-      "post": "AGI on Thursday or not, Microsoft's licence to OpenAI runs to 2032.\n\nThe old line said declaring AGI would cut Microsoft off. April's rewrite ended that. Microsoft keeps its licence to 2032 and OpenAI pays it a revenue share to 2030, whatever the tech does.",
-      "where": "Microsoft blog, 27 Apr 2026, amended agreement list",
-      "source": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+      "name": "Read the lease first",
+      "post": "An 18-year AI lease worth $7.2bn, and the tenant has no name.\n\nHut 8's deal is good practice. Check any lease headline for:\n- years\n- who the tenant is\n- is power already connected\n- who pays tax, insurance and upkeep\n\nHere: 18, unnamed, yes, the tenant",
+      "where": "Hut 8 press release, 1 Dec 2026, Transaction Highlights",
+      "source": "https://www.prnewswire.com/news-releases/hut-8-signs-18-year-7-2-billion-lease-with-a-developer-of-frontier-ai-models-and-launches-its-first-in-house-ai-data-center-build-out-302953517.html"
     },
     {
-      "name": "Nvidia's credit score",
-      "post": "Nvidia's debt is 0.13x a year's earnings, and S&P still cut it.\n\nLast week it went down a notch to AA-. Another cut comes if debt passes 1.5x, and S&P names backing its customers' bills as one way that could happen. That's the number to watch.",
-      "where": "TECHi on the S&P notice, 23 Dec 2026, opening paragraphs",
-      "source": "https://www.techi.com/nvidia-credit-rating-sp-downgrade-debt-trigger/"
+      "name": "A year in a quarter",
+      "post": "$130bn of US data centres got blocked or delayed in three months.\n\nThat was early 2026. At least 75 projects, about all of 2025's total, mostly held up by local opposition. The money is there. Permission to build is what it can't buy.",
+      "where": "Data Center Watch, Q1 2026 report, key takeaway 1",
+      "source": "https://www.datacenterwatch.org/q1-2026-1"
     },
     {
-      "name": "Beaver County's deal",
-      "post": "$1.1m a year sounds small until it's half a county's tax take.\n\nThat's what Google's planned data centre in Beaver County, Utah sends to cutting residents' property tax, under a deal approved yesterday. Local schools and services also get at least $26m a year.",
-      "where": "Utah Inland Port Authority release, 28 Dec 2026",
-      "source": "https://inlandportauthority.utah.gov/press-releases/uipa-approves-data-center-agreement-delivering-historic-local-economic-benefits/"
+      "name": "Buybacks to share sales",
+      "post": "Alphabet went from buying back $40bn of shares to selling $43bn.\n\nSame nine months, a year apart. The idea that Big Tech funds AI from spare cash doesn't survive its own cash flow statement. In 2026 it asked shareholders for money rather than handing it back.",
+      "where": "Alphabet 10-Q Q3 2026, cash flow statement, financing activities",
+      "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
     },
     {
-      "name": "Building on a promise",
-      "post": "A $45bn Anthropic deal, and the builder hasn't got the money yet.\n\nNscale has paused work on the West Virginia campus for Anthropic. It says financing isn't fully secured and expects it by end of March. Plenty of this race is contracts waiting on a lender.",
-      "where": "TNW, 10 Dec 2026, standfirst and Nscale statement",
-      "source": "https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends"
+      "name": "Sell the house, stay in it",
+      "post": "Amazon sold 75% of 13 data centres and kept using them all.\n\nBlackstone's listed trust paid about $5bn. Amazon rents every building back for 12 years, extendable to 32, and keeps 25%. Like selling your house to a landlord and staying on as the tenant.",
+      "where": "BXDC press release, 16 Nov 2026, paragraphs 1 and 2",
+      "source": "https://ir.bxdc.com/press-releases-and-news/press-release-details/2026/Blackstone-Digital-Infrastructure-Trust-Announces-5-Billion-Acquisition-of-Stabilized-Data-Center-Portfolio/default.aspx"
     },
     {
-      "name": "Four checks on a deal",
-      "post": "A deal headline is worth nothing on my map without these 4.\n\nUse it on any AI deal you read about:\n1. who pays whom\n2. what kind of deal it is\n3. how much\n4. the document and the page it's on\n\nNo page, no link.",
-      "where": "metriqs.io, how each link is built",
-      "source": "https://metriqs.io"
+      "name": "Four years on a 20-year campus",
+      "post": "Meta owns 20% of its El Paso campus and rents the lot.\n\nBlackRock's side owns 80%, helped by $12.5bn of debt. Meta's lease runs four years, then four options to extend up to 20. So the lenders are counting on renewals, and only Meta decides those.",
+      "where": "Meta and BlackRock press release, 28 Jul 2026, financing paragraph",
+      "source": "https://s21.q4cdn.com/399680738/files/doc_news/Meta-Announces-New-Strategic-Venture-with-BlackRock-to-Develop-Data-Center-in-El-Paso-2026.pdf"
     }
   ],
   "quote": [
     {
-      "who": "zerohedge",
-      "id": "2137629170691977550",
-      "about": "OpenAI's $90bn 2027 compute bill",
-      "say": "Worth adding the Azure side. In Oct 2025 OpenAI signed up for an extra $250bn of Microsoft cloud. A revenue miss doesn't shrink that order."
+      "who": "jukan05",
+      "id": "2138105654510547385",
+      "about": "Broadcom lending Oracle for chips",
+      "say": "The FT says some lenders want OpenAI's chip-backed debt repaid in three years, not the usual five. Says a lot about how long they think the chips hold value."
     },
     {
-      "who": "Kalshi_Finance",
-      "id": "2137732418362544325",
-      "about": "Electricians limit US data centres",
-      "say": "The workaround needs crews too. Developers have announced 101GW of their own gas power for data centres. About 2GW of it is actually running."
+      "who": "_Investinq",
+      "id": "2138086182202618337",
+      "about": "Hyperscaler free cash flow negative",
+      "say": "Amazon's own figure: free cash flow was an outflow of $42bn over the 12 months to September, after spending on buildings and kit rose $95bn."
     },
     {
-      "who": "firesidealpha",
-      "id": "2137626804592754929",
-      "about": "Baker: Nvidia cheap vs Cisco in 2000",
-      "say": "Cheap on earnings maybe. A multiple misses the promises though. Nvidia has guaranteed up to $105bn of leases on OpenAI's Ohio campus if OpenAI can't pay."
+      "who": "josenajarro",
+      "id": "2138026719692898311",
+      "about": "HPE boss: demand fine, funding not",
+      "say": "The funding gap in one line: OpenAI plans $600bn on chips and infrastructure to 2030 and had about $130bn of cash in September, per the FT."
     }
   ],
   "pictures": [
-    "/news/nvidia-rating/",
-    "/table/backers/"
+    "/news/oracle-orders/",
+    "/news/new-york-freeze/"
   ]
 }
