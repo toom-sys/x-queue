@@ -116,24 +116,6 @@
   },
   "waiting": [
     {
-      "who": "tobemarizu101",
-      "id": "2138732080989135204",
-      "followers": 1975,
-      "about": "Says let's connect",
-      "say": "Say thanks for connecting and ask what real-time app he is building for startups at the moment, in brief.",
-      "more": "Marizu is a full-stack developer and entrepreneur working in MERN and Next.js, building fast real-time web apps for startups and businesses.",
-      "why": "Under your hello, let's connect intro post"
-    },
-    {
-      "who": "_deep_star",
-      "id": "2138731481883459906",
-      "followers": 4742,
-      "about": "Says let's connect",
-      "say": "Say good to connect and ask what kind of software he works on day to day, to find some common ground.",
-      "more": "Akashdeep describes himself as a software engineer who rules over computers, so a light reply that plays on that line would land well with him.",
-      "why": "Under your hello, let's connect intro post"
-    },
-    {
       "who": "DmitryGrinko",
       "id": "2138730601821917228",
       "followers": 2729,
@@ -152,15 +134,6 @@
       "why": "Under your pleasure-to-connect reply to him"
     },
     {
-      "who": "meerabdev",
-      "id": "2138720522586161538",
-      "followers": 69,
-      "about": "Agrees to connect",
-      "say": "Say welcome and ask what she is building with AI right now, and which milestone she is aiming for next.",
-      "more": "Meerab is building AI to make an impact and shares her progress milestone by milestone from her small room, so ask her about the very next step.",
-      "why": "Under your hello, let's connect intro post"
-    },
-    {
       "who": "kovdeny",
       "id": "2138711124401070153",
       "followers": 337,
@@ -168,15 +141,6 @@
       "say": "Answer how your year is ending in a line, then ask which AI agent test of his worked best on real work.",
       "more": "Denis works in go-to-market by day and runs an AI lab after work, testing agents on real work and life. He is a dad of two and a padel lover.",
       "why": "Under your congrats reply to him"
-    },
-    {
-      "who": "talkwithkai",
-      "id": "2138706564743598554",
-      "followers": 1258,
-      "about": "Agrees with you",
-      "say": "Ask what topic he is covering next in his AI and tech talks, so the thread turns into a real conversation.",
-      "more": "Kai hosts AI and tech talks and invites people to connect, so asking about his next topic gives him an easy reason to reply with some real detail.",
-      "why": "Under your good-to-connect reply to him"
     },
     {
       "who": "RobGuerra90",
@@ -188,67 +152,103 @@
       "why": "Under your hello, let's connect intro post"
     },
     {
-      "who": "Shaerobinson06",
-      "id": "2138703574897246520",
-      "followers": 3368,
-      "about": "Says connected",
-      "say": "Say good to connect and ask what he is learning from go-to-market work at a stealth startup this year.",
-      "more": "Shae does content creation and startups, is on a gap year from Western University and works in go-to-market at a startup that is still in stealth.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "AaravMaheshwar",
+      "id": "2138663380814905571",
+      "followers": 11,
+      "about": "Building an AI writing tool, poll",
+      "say": "Ask what result the poll has shown so far. Whether people can spot AI writing is worth answering.",
+      "more": "He is building an AI writing tool and running a public poll on whether readers can tell human from AI text, so his own tool is the thing being tested.",
+      "why": "Under your 'let's connect' intro post"
     },
     {
-      "who": "gloryidibie",
-      "id": "2138698625647595795",
-      "followers": 3010,
-      "about": "Tech and AI founder, connecting",
-      "say": "Say welcome and ask what UriBuild does and who it is for, since he is building two products at once.",
-      "more": "Glory is a technical founder and systems architect building Glotech Digitals and UriBuild, writing on AI, independent builders and startups.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "HixonStudio",
+      "id": "2138661711468953789",
+      "followers": 4080,
+      "about": "Runs AI hackathons, asks your builds",
+      "say": "Ask what the best project at a Hackyard hackathon was this year. Answer his question in general terms.",
+      "more": "He runs free online AI hackathons through Hackyard, which hit 400 members on the last day of the year, and posts charts about tech and AI tools.",
+      "why": "Under your 'let's connect' intro post"
     },
     {
-      "who": "constechDev",
-      "id": "2138697977279439065",
-      "followers": 248,
-      "about": "Founder, says let's connect",
-      "say": "Ask what ConstechAI builds and what an agentic software engineer hands to AI agents in a normal week.",
-      "more": "Christian calls himself an agentic software engineer, meaning he uses AI agents to write code, and he is the founder of a company called ConstechAI.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "victorfria",
+      "id": "2138645561452417030",
+      "followers": 649,
+      "about": "Asks if you use AI in poker",
+      "say": "Say whether you use AI in poker study, then ask if he plays. It is a light, easy way to start a chat.",
+      "more": "He asked directly about AI and poker, picked up from your bio, so a short honest answer about how you study the game is enough to keep the thread going.",
+      "why": "Under your 'let's connect' intro post"
     },
     {
-      "who": "JohanesSurya",
-      "id": "2138692327422185951",
-      "followers": 1862,
-      "about": "Tech person, nice to meet you",
-      "say": "Say nice to meet him and ask which of his directory sites is closest to paying its way, and what drove it.",
-      "more": "Johanes builds directory websites aiming for $10K a month, and shares his SEO experiments, meaning tests to rank higher on Google, as he goes.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "11pmdev",
+      "id": "2138636874776490311",
+      "followers": 855,
+      "about": "Builds after his day job",
+      "say": "Ask how he finds time to build after the day job, and what glueys is. Shared late nights build rapport.",
+      "more": "He says he builds after his day job and is now distributing a product called glueys, so he is at the hard stage of getting it in front of people.",
+      "why": "Under your 'let's connect' intro post"
     },
     {
-      "who": "FaeNovaCode",
-      "id": "2138686083319889942",
-      "followers": 80,
-      "about": "Says let's connect",
-      "say": "Say hello and ask what she is building in React and Next.js right now, to give her an easy way to reply.",
-      "more": "Favour is a computer scientist and software developer working in MERN, JavaScript, React and Next.js, and lists an interest in web3 projects too.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "HandsOnAngel1",
+      "id": "2138635212108042303",
+      "followers": 2165,
+      "about": "Building a founder media company",
+      "say": "Ask how the media company will reach founders each year: events, a newsletter or video. It shows interest.",
+      "more": "He answered your question with a plan to build a media company that helps thousands of founders a year, so ask what format he is starting with first.",
+      "why": "Under your reply asking what he works on"
     },
     {
-      "who": "Milesbyxb",
-      "id": "2138685349375471742",
-      "followers": 16,
-      "about": "Says connected",
-      "say": "Say good to connect and ask what he is building on his own, plus where he gets his good coffee from.",
-      "more": "Miles builds things on his own and lists AI, tech and good coffee as his interests, so the coffee line is a natural and friendly way to open the chat.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "JordanVossAI",
+      "id": "2138634750764241084",
+      "followers": 5351,
+      "about": "Says keeping up with AI is tiring",
+      "say": "Agree it is tiring and ask what he has stopped following to cope. A short, human reply fits here.",
+      "more": "He ran operations for years before AI work, rising from an entry role at 18 to VP at 32, so ask which old work habit helps him filter the noise now.",
+      "why": "Under your reply on keeping up mentally"
     },
     {
-      "who": "mrreal99999",
-      "id": "2138680356857671759",
-      "followers": 274,
-      "about": "Happy to connect, tech and AI",
-      "say": "Say thanks and ask which of his tools gets the most use, since he runs several products in parallel.",
-      "more": "Andre's bio links several of his projects, including an AI writing tool and a task tool that plugs into ClickUp, the project management app.",
-      "why": "Under your hello, let's connect intro post"
+      "who": "ashish_rajoriya",
+      "id": "2138631251087208474",
+      "followers": 201,
+      "about": "Plays chess like you play rackets",
+      "say": "Joke about chess versus racket sports and ask what rating he plays at. Keep it light and friendly.",
+      "more": "He compared his chess to your racket sports and followed you, so a playful reply about which game punishes a bad move faster keeps it personal.",
+      "why": "Under your 'let's connect' intro post"
+    },
+    {
+      "who": "steffdoesthings",
+      "id": "2138630430031278266",
+      "followers": 788,
+      "about": "Asks what to measure first",
+      "say": "Answer in general terms, then ask him which measure separated his successful apps from the dead ones.",
+      "more": "His profile lists 10 live apps and 5 dead ones. Asking him which measure separated the two turns his question into a useful exchange about his experience.",
+      "why": "Under your reply about autonomous agents"
+    },
+    {
+      "who": "clemetxrnal",
+      "id": "2138622100378366122",
+      "followers": 89,
+      "about": "Asks what you are building",
+      "say": "Answer in general terms, then ask him about Morgrath and which problem he wants it to solve first.",
+      "more": "His profile says he is currently building Morgrath and founded Tradylist. Asking about one of those two projects gives him something specific to answer.",
+      "why": "Under your reply saying good to connect"
+    },
+    {
+      "who": "PadraigOraghail",
+      "id": "2138622037782401164",
+      "followers": 2829,
+      "about": "Sees room for AI in learning",
+      "say": "Ask which part of learning he thinks AI changes first: content, pacing or feedback. It moves things on.",
+      "more": "He builds small consumer apps himself (touchingrass, tapspan, bayspan), so he has a view on what users stick with. Ask what kept people using his.",
+      "why": "Under your reply on a learning app idea"
+    },
+    {
+      "who": "PadraigOraghail",
+      "id": "2138621600983294332",
+      "followers": 2829,
+      "about": "Shares his apps, asks about yours",
+      "say": "Ask which of his three apps has the most users, then answer his question in a line. Keep it two-way.",
+      "more": "He listed touchingrass, tapspan and bayspan as simple apps and said he has to plan new ones for 2027. He is near 3,000 followers and active daily.",
+      "why": "Under your reply asking about his apps"
     }
   ]
 }
