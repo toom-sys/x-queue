@@ -1,270 +1,254 @@
 {
-  "at": "2026-12-31T16:49:19Z",
+  "at": "2026-12-31T21:07:17Z",
   "posts": [
     {
-      "who": "JordanVossAI",
-      "id": "2138664729048486244",
-      "followers": 5352,
-      "about": "One-off commenters on his posts",
-      "say": "Ask which of the one-off commenters came back after he replied. Replies are what turn strangers regular.",
-      "more": "He went from an entry-level role at 18 to VP of operations at 32 at the same firm, so he thinks in process. Ask what he changes in 2027 off this log."
+      "who": "duman_montana",
+      "id": "2138692735519560084",
+      "followers": 1087,
+      "about": "New to London, PM and builder",
+      "say": "Say welcome to London and offer a coffee or a drink in January to swap notes on what each is building.",
+      "more": "Fe is a product manager and builder, ex-Uber and ex-Nubank, from Brazil, just moved to London, plays guitar and bass, and wants a local tech community."
     },
     {
-      "who": "PadraigOraghail",
-      "id": "2138668925587976476",
-      "followers": 2833,
-      "about": "His agents working through NYE",
-      "say": "Joke that his agents get no bank holiday, then ask what they are building. A coffee in London fits here.",
-      "more": "He builds small consumer apps (touchingrass, tapspan and bayspan) and told you he must plan new ones for 2027. Ask which one the agents work on tonight."
+      "who": "ambassador_grim",
+      "id": "2138707509720334609",
+      "followers": 17896,
+      "about": "Gemini code stolen via a login",
+      "say": "Ask whether the stolen credential sat outside Google's security keys, like a service account or token.",
+      "more": "Google made physical security keys compulsory for staff logins in 2017. Verizon's 2026 breach report found stolen logins in 36% of confirmed breaches."
     },
     {
-      "who": "manic_pixie_agi",
-      "id": "2138639305509605599",
-      "followers": 1989,
-      "about": "Training a model with no prior model",
-      "say": "Compare it to Constitutional AI, which leaned on an earlier model. Clean training may not be possible now.",
-      "more": "Anthropic's 2022 Constitutional AI paper used AI feedback, not human labels, to train harmlessness: one model graded another, so an earlier one was in loop."
+      "who": "LiDaosen",
+      "id": "2138736011467423892",
+      "followers": 3269,
+      "about": "Labs building a second chip source",
+      "say": "Guess that the 90-day exit gets used as a lever on price by mid-2027, rather than as a way to walk away.",
+      "more": "SpaceX's filing says neither side can cancel until lock-in periods end in Jan and Mar 2027. Then 90 days' notice ends a deal worth up to $120.5bn."
     },
     {
-      "who": "heykeithbrown",
-      "id": "2138663296139940011",
-      "followers": 1394,
-      "about": "12 agents ranking tech companies",
-      "say": "Ask what the agents actually scored on when they picked a winner. Their criteria are the useful finding.",
-      "more": "Agents rank a tool by what they can read and call (clean APIs, docs, no captchas), not by how its screens look, so a tool loved by people can score badly."
+      "who": "stas_sorokin_",
+      "id": "2138740401032888553",
+      "followers": 2083,
+      "about": "AGENTS.md stops duplicate fixes",
+      "say": "Ask which single line in the AGENTS.md did the most work, since the fix there is cheaper than a new model.",
+      "more": "AGENTS.md is a plain text file of rules a coding agent reads before it starts. Stas builds Tectomight, a layer meant to make AI agents finish the job."
     },
     {
-      "who": "alexkoh",
-      "id": "2138620442680389836",
-      "followers": 5315,
-      "about": "HBM and the memory wall",
-      "say": "Say the base die is where the power shifts: once logic moves in, memory starts to look like a foundry job.",
-      "more": "Nvidia's custom HBM moves the memory controller into the base die for up to 30% more bandwidth and 15% less power than standard HBM4E, made on TSMC 3nm."
+      "who": "buildwithnoam",
+      "id": "2138734726022058392",
+      "followers": 1832,
+      "about": "Solo founder's year with agents",
+      "say": "Ask which agent took the most work off his plate this year, and which job he still refuses to hand over.",
+      "more": "Noam is 23, a solo founder building with AI agents every day, and shares publicly what works and what fails on the road to his next revenue target."
     },
     {
-      "who": "mdnghtmss",
-      "id": "2138617571867774996",
-      "followers": 3216,
-      "about": "Power limits on data centres",
-      "say": "Guess that by end 2027 a signed grid connection is scarcer than a chip, and the timelines already show it.",
-      "more": "Fermi's 605 MW Texas deal signed this week gets power in phases from Q3 2027 to Q2 2028, so a contract signed now waits up to 18 months for the electricity."
+      "who": "markfenner",
+      "id": "2138732895552369023",
+      "followers": 8272,
+      "about": "Four people, one huge open model",
+      "say": "Push back that the cheap run is not the story. The story is how busy they kept the GPUs, which few manage.",
+      "more": "River says its chips did useful maths 57% of the time (MFU). Similar open runs usually manage 20% to 35%, so the same hardware got far more done per hour."
     },
     {
-      "who": "MarcusWallStX",
-      "id": "2138636707406958723",
-      "followers": 4277,
-      "about": "Checking a viral GOOGL/IREN claim",
-      "say": "Ask which sentence turned out to be real. Reading the filing instead of the repost deserves a coffee.",
-      "more": "A 10-Q is the quarterly report a US listed firm must file with its regulator. Going to it and the grid operator's notice is rarer than it should be on here."
+      "who": "SkidfreeK",
+      "id": "2138699868399181837",
+      "followers": 3092,
+      "about": "10-year yield and data centre build",
+      "say": "Ask how long data centres can keep building when every other rate-sensitive project is already shrinking.",
+      "more": "The Fed lifted its rate to 4% to 4.25% last week, and a Fed governor said property investment is falling everywhere except power and data centres."
     },
     {
-      "who": "logicrxt",
-      "id": "2138661625422848304",
-      "followers": 3832,
-      "about": "Neocloud capex forecast cut",
-      "say": "Push back that a forecast cut is not a cancelled contract. Signed leases keep the spend running for years.",
-      "more": "The Fed counted over $1 trillion of data centre leases signed but not yet started at big tech. Those are commitments, so spending lags any forecast change."
+      "who": "IbbyBenali",
+      "id": "2138720596888617099",
+      "followers": 2232,
+      "about": "China's draft AI law",
+      "say": "Ask how China would enforce the clause on harm from AI built abroad, since a US lab has no assets there.",
+      "more": "The draft has 81 articles. One says liability will be pursued when AI built or used outside China harms its security or its people's rights and interests."
     },
     {
-      "who": "LucasBMarkets",
-      "id": "2138638594117972131",
-      "followers": 2241,
-      "about": "Fed on AI financing and borrowing",
-      "say": "Ask which projects firms are pausing: the debt-funded ones or the cash-funded ones. That split matters.",
-      "more": "Fed Governor Barr said the seven largest AI firms' on-book debt should top $800bn by year end. Debt-funded projects feel rate rises first, cash ones less."
+      "who": "Morpheu5Watcher",
+      "id": "2138737028217159798",
+      "followers": 1064,
+      "about": "Oracle, debt and its big customer",
+      "say": "Say the debt worries more than the tax bill, because the cash gap has to be borrowed again every year.",
+      "more": "Oracle's cash covered about half its building last year, a $43bn gap. Debt rose $48bn, it sold $30bn of new shares and paid $5.6bn interest."
     },
     {
-      "who": "zdch",
-      "id": "2138656097838023163",
-      "followers": 8053,
-      "about": "Mandatory liability cover for labs",
-      "say": "Say the hard part is pricing: a mandate needs someone to price a catastrophic loss nobody has seen yet.",
-      "more": "Weil's plan pairs insurance mandates with strict liability: a lab pays for harm even with no proven negligence, the carelessness a court normally needs."
-    },
-    {
-      "who": "mihirtwt",
-      "id": "2138635553570767221",
-      "followers": 4786,
-      "about": "His 2026 at a YC startup",
-      "say": "Ask what the first paying customer actually paid for, and what v2 changes. That is the real 2026 win.",
-      "more": "He moved from design engineering into systems and AI this year and built his own bots tool, so ask what he learned shipping it alongside a startup job."
-    },
-    {
-      "who": "buildwithmaya",
-      "id": "2138649163755643216",
-      "followers": 5467,
-      "about": "buildingnow founder episodes",
-      "say": "Ask which founder in the series surprised her most. Running a whole interview show is a story in itself.",
-      "more": "She is on day 3 of releasing every remaining buildingnow founder interview before the year ends, a show built on talks with early-stage builders."
+      "who": "carmenli",
+      "id": "2138737113537380799",
+      "followers": 8041,
+      "about": "Year-end review of GPU prices",
+      "say": "Ask which divergence surprised her most, and whether rents keep climbing once new supply lands in 2027.",
+      "more": "Carmen runs Silicon Data, whose indices show H100 and B200 rents each up 57% in a year, to $3.08 and $7.21 per GPU-hour, when forecasts said they'd fall."
     },
     {
       "who": "deanwball",
-      "id": "2138633658672230618",
-      "followers": 78600,
-      "about": "His 2026 review and 2027 outlook",
-      "say": "Ask what would have to happen in 2027 for him to go back to being just a writer. It tests his forecast.",
-      "more": "His essay says he chose to stay a writer in his 2025 review, then 73 days later his March 2026 essay Clawed made him a political actor anyway."
+      "id": "2138698652260429904",
+      "followers": 78610,
+      "about": "China's AI law vs US safety ideas",
+      "say": "Ask if the open-source shield in China's draft goes further than any US bill, and who it helps most.",
+      "more": "Article 74 frees developers who publish open models from liability for damage caused by others, unless they acted with intent or gross negligence."
     },
     {
-      "who": "firstadopter",
-      "id": "2138647019803803709",
-      "followers": 111273,
-      "about": "Copper tariffs and inflation",
-      "say": "Say the stockpile delays the hit: a year of copper is already in US warehouses, so data centre costs lag.",
-      "more": "The tariff is 15% from 1 Jan 2027, then 30% from 1 Jan 2028. About 1.7m tonnes, roughly a year of US demand, is already stored, so pain lands in 2028."
+      "who": "amasad",
+      "id": "2138683828571169117",
+      "followers": 520753,
+      "about": "Agents as another firm's employee",
+      "say": "Compare it to online sellers who found the marketplace learning from their data, then competing with them.",
+      "more": "The EU opened a case in July 2019 over Amazon using sellers' private data for its own retail. It took until Dec 2022 to get binding promises to stop."
     },
     {
-      "who": "nathanbenaich",
-      "id": "2138588621993107848",
-      "followers": 76459,
-      "about": "Korea's AI push",
-      "say": "Ask whether Korea's GPU plan is the state buying demand for its own chip industry. That is the real test.",
-      "more": "Korea will hand out 33,000 GPUs to local firms in 2027, 3.7 times this year's volume, and cut usage fees for small firms and startups by about 38%."
+      "who": "rubendominguez",
+      "id": "2138731914496262401",
+      "followers": 16271,
+      "about": "Pricing an OpenAI IPO",
+      "say": "Ask what the price looks like if 2027 revenue lands at half the plan, as the valuation rests on it.",
+      "more": "OpenAI told investors it expects about $105bn revenue in 2027, up from about $35bn in 2026, while still burning around $40bn of cash in 2027."
     }
   ],
   "quote": {
-    "who": "mtmalinen",
-    "id": "2138590083716411903",
-    "followers": 93835,
-    "about": "Private credit losses and AI",
-    "say": "Say the bigger AI exposure is not loans at all but leases and guarantees that never show up as debt.",
-    "more": "The Fed found over $3tn of AI promises off big tech's books: $1tn+ of unstarted leases and $2tn+ of take-or-pay deals (pay even if you do not use it)."
+    "who": "punk9059",
+    "id": "2138737401619198096",
+    "followers": 130812,
+    "about": "Big Tech profit vs cash after capex",
+    "say": "Say the gap means bond buyers now fund the AI build, and ask who holds that debt if returns come in late.",
+    "more": "Q3 cash capex at the big four doubled to $201.9bn and only Microsoft's operating cash covered its own. Depreciation, the yearly write-down, rose 39% to 56%."
   },
   "waiting": [
     {
-      "who": "AaravMaheshwar",
-      "id": "2138663380814905571",
-      "followers": 11,
-      "about": "Building an AI writing tool, poll",
-      "say": "Ask what result the poll has shown so far. Whether people can spot AI writing is worth answering.",
-      "more": "He is building an AI writing tool and running a public poll on whether readers can tell human from AI text, so his own tool is the thing being tested.",
-      "why": "Under your 'let's connect' intro post"
+      "who": "tobemarizu101",
+      "id": "2138732080989135204",
+      "followers": 1975,
+      "about": "Says let's connect",
+      "say": "Say thanks for connecting and ask what real-time app he is building for startups at the moment, in brief.",
+      "more": "Marizu is a full-stack developer and entrepreneur working in MERN and Next.js, building fast real-time web apps for startups and businesses.",
+      "why": "Under your hello, let's connect intro post"
     },
     {
-      "who": "HixonStudio",
-      "id": "2138661711468953789",
-      "followers": 4080,
-      "about": "Runs AI hackathons, asks your builds",
-      "say": "Ask what the best project at a Hackyard hackathon was this year. Answer his question in general terms.",
-      "more": "He runs free online AI hackathons through Hackyard, which hit 400 members on the last day of the year, and posts charts about tech and AI tools.",
-      "why": "Under your 'let's connect' intro post"
+      "who": "_deep_star",
+      "id": "2138731481883459906",
+      "followers": 4742,
+      "about": "Says let's connect",
+      "say": "Say good to connect and ask what kind of software he works on day to day, to find some common ground.",
+      "more": "Akashdeep describes himself as a software engineer who rules over computers, so a light reply that plays on that line would land well with him.",
+      "why": "Under your hello, let's connect intro post"
     },
     {
-      "who": "victorfria",
-      "id": "2138645561452417030",
-      "followers": 649,
-      "about": "Asks if you use AI in poker",
-      "say": "Say whether you use AI in poker study, then ask if he plays. It is a light, easy way to start a chat.",
-      "more": "He asked directly about AI and poker, picked up from your bio, so a short honest answer about how you study the game is enough to keep the thread going.",
-      "why": "Under your 'let's connect' intro post"
+      "who": "DmitryGrinko",
+      "id": "2138730601821917228",
+      "followers": 2729,
+      "about": "Shares his two apps, asks yours",
+      "say": "Answer his question with what you are building, then ask when his first app goes live on the App Store.",
+      "more": "Dmitry is a software engineer in AI and cloud architecture who builds his own products and shares real progress, challenges and lessons in public.",
+      "why": "Under your reply asking what he's building"
     },
     {
-      "who": "11pmdev",
-      "id": "2138636874776490311",
-      "followers": 855,
-      "about": "Builds after his day job",
-      "say": "Ask how he finds time to build after the day job, and what glueys is. Shared late nights build rapport.",
-      "more": "He says he builds after his day job and is now distributing a product called glueys, so he is at the hard stage of getting it in front of people.",
-      "why": "Under your 'let's connect' intro post"
-    },
-    {
-      "who": "HandsOnAngel1",
-      "id": "2138635212108042303",
-      "followers": 2165,
-      "about": "Building a founder media company",
-      "say": "Ask how the media company will reach founders each year: events, a newsletter or video. It shows interest.",
-      "more": "He answered your question with a plan to build a media company that helps thousands of founders a year, so ask what format he is starting with first.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "JordanVossAI",
-      "id": "2138634750764241084",
-      "followers": 5351,
-      "about": "Says keeping up with AI is tiring",
-      "say": "Agree it is tiring and ask what he has stopped following to cope. A short, human reply fits here.",
-      "more": "He ran operations for years before AI work, rising from an entry role at 18 to VP at 32, so ask which old work habit helps him filter the noise now.",
-      "why": "Under your reply on keeping up mentally"
-    },
-    {
-      "who": "ashish_rajoriya",
-      "id": "2138631251087208474",
-      "followers": 201,
-      "about": "Plays chess like you play rackets",
-      "say": "Joke about chess versus racket sports and ask what rating he plays at. Keep it light and friendly.",
-      "more": "He compared his chess to your racket sports and followed you, so a playful reply about which game punishes a bad move faster keeps it personal.",
-      "why": "Under your 'let's connect' intro post"
-    },
-    {
-      "who": "steffdoesthings",
-      "id": "2138630430031278266",
-      "followers": 788,
-      "about": "Asks what to measure first",
-      "say": "Answer in general terms, then ask him which measure separated his successful apps from the dead ones.",
-      "more": "His profile lists 10 live apps and 5 dead ones. Asking him which measure separated the two turns his question into a useful exchange about his experience.",
-      "why": "Under your reply about autonomous agents"
-    },
-    {
-      "who": "clemetxrnal",
-      "id": "2138622100378366122",
-      "followers": 89,
+      "who": "ryanvonkane",
+      "id": "2138726657896939804",
+      "followers": 1407,
       "about": "Asks what you are building",
-      "say": "Answer in general terms, then ask him about Morgrath and which problem he wants it to solve first.",
-      "more": "His profile says he is currently building Morgrath and founded Tradylist. Asking about one of those two projects gives him something specific to answer.",
-      "why": "Under your reply saying good to connect"
+      "say": "Answer what you are building in one line, then ask how he found the first artists for his royalties app.",
+      "more": "Ryan is a solo founder whose bio says 16 artists and labels use his music royalties product, and who also runs an ecommerce reselling business.",
+      "why": "Under your pleasure-to-connect reply to him"
     },
     {
-      "who": "PadraigOraghail",
-      "id": "2138622037782401164",
-      "followers": 2829,
-      "about": "Sees room for AI in learning",
-      "say": "Ask which part of learning he thinks AI changes first: content, pacing or feedback. It moves things on.",
-      "more": "He builds small consumer apps himself (touchingrass, tapspan, bayspan), so he has a view on what users stick with. Ask what kept people using his.",
-      "why": "Under your reply on a learning app idea"
+      "who": "meerabdev",
+      "id": "2138720522586161538",
+      "followers": 69,
+      "about": "Agrees to connect",
+      "say": "Say welcome and ask what she is building with AI right now, and which milestone she is aiming for next.",
+      "more": "Meerab is building AI to make an impact and shares her progress milestone by milestone from her small room, so ask her about the very next step.",
+      "why": "Under your hello, let's connect intro post"
     },
     {
-      "who": "PadraigOraghail",
-      "id": "2138621600983294332",
-      "followers": 2829,
-      "about": "Shares his apps, asks about yours",
-      "say": "Ask which of his three apps has the most users, then answer his question in a line. Keep it two-way.",
-      "more": "He listed touchingrass, tapspan and bayspan as simple apps and said he has to plan new ones for 2027. He is near 3,000 followers and active daily.",
-      "why": "Under your reply asking about his apps"
+      "who": "kovdeny",
+      "id": "2138711124401070153",
+      "followers": 337,
+      "about": "Thanks you, asks about your 2026",
+      "say": "Answer how your year is ending in a line, then ask which AI agent test of his worked best on real work.",
+      "more": "Denis works in go-to-market by day and runs an AI lab after work, testing agents on real work and life. He is a dad of two and a padel lover.",
+      "why": "Under your congrats reply to him"
     },
     {
-      "who": "louisbuildsUK",
-      "id": "2138620623081357624",
-      "followers": 1993,
-      "about": "South coast, asks where you are",
-      "say": "Say roughly where you are and suggest a coffee when either of you is in London. He asked, so answer.",
-      "more": "He left a corporate job this year and now builds with AI full time from the south coast, so a meet-up in London is a realistic next step for you both.",
-      "why": "Under your reply asking where he works"
+      "who": "talkwithkai",
+      "id": "2138706564743598554",
+      "followers": 1258,
+      "about": "Agrees with you",
+      "say": "Ask what topic he is covering next in his AI and tech talks, so the thread turns into a real conversation.",
+      "more": "Kai hosts AI and tech talks and invites people to connect, so asking about his next topic gives him an easy reason to reply with some real detail.",
+      "why": "Under your good-to-connect reply to him"
     },
     {
-      "who": "AxelCrossLee",
-      "id": "2138616900083126407",
-      "followers": 720,
-      "about": "Building WhatPays in public",
-      "say": "Ask what WhatPays does and who it is for. Building in public means he will be glad someone asked.",
-      "more": "He says he is into tech and AI and is building a product called WhatPays in public, sharing progress as he goes, so a direct question gets a good reply.",
-      "why": "Under your 'let's connect' intro post"
+      "who": "RobGuerra90",
+      "id": "2138705993634832592",
+      "followers": 4360,
+      "about": "Asks your favourite tech stack",
+      "say": "Answer which tech stack excites you most now, and ask him which of his prompts went stale the fastest.",
+      "more": "Rob joked that AI moves so fast half his prompts are out of date by lunch. His bio is empty, so his own answer on prompts is the best way in.",
+      "why": "Under your hello, let's connect intro post"
     },
     {
-      "who": "Marshall_chp",
-      "id": "2138613772499702268",
-      "followers": 415,
-      "about": "Hopes an OpenAI IPO changes it",
-      "say": "Ask whether an IPO would change the product or just the price of the shares. It is a fair, dry point.",
-      "more": "An IPO lets a firm raise money from the public, but it also brings quarterly reporting, which can push a company to chase revenue over research.",
-      "why": "Under your reply on preferring Claude"
+      "who": "Shaerobinson06",
+      "id": "2138703574897246520",
+      "followers": 3368,
+      "about": "Says connected",
+      "say": "Say good to connect and ask what he is learning from go-to-market work at a stealth startup this year.",
+      "more": "Shae does content creation and startups, is on a gap year from Western University and works in go-to-market at a startup that is still in stealth.",
+      "why": "Under your hello, let's connect intro post"
     },
     {
-      "who": "nvsanh90",
-      "id": "2138610167105372613",
-      "followers": 11554,
-      "about": "Solo builder from Vietnam",
-      "say": "Ask what he is building solo right now and how the Vietnam builder scene compares. Shows real interest.",
-      "more": "He describes himself as a solo builder from Vietnam working on AI, SaaS and web development, and has over 11,000 followers, so he has an audience.",
-      "why": "Under your 'let's connect' intro post"
+      "who": "gloryidibie",
+      "id": "2138698625647595795",
+      "followers": 3010,
+      "about": "Tech and AI founder, connecting",
+      "say": "Say welcome and ask what UriBuild does and who it is for, since he is building two products at once.",
+      "more": "Glory is a technical founder and systems architect building Glotech Digitals and UriBuild, writing on AI, independent builders and startups.",
+      "why": "Under your hello, let's connect intro post"
+    },
+    {
+      "who": "constechDev",
+      "id": "2138697977279439065",
+      "followers": 248,
+      "about": "Founder, says let's connect",
+      "say": "Ask what ConstechAI builds and what an agentic software engineer hands to AI agents in a normal week.",
+      "more": "Christian calls himself an agentic software engineer, meaning he uses AI agents to write code, and he is the founder of a company called ConstechAI.",
+      "why": "Under your hello, let's connect intro post"
+    },
+    {
+      "who": "JohanesSurya",
+      "id": "2138692327422185951",
+      "followers": 1862,
+      "about": "Tech person, nice to meet you",
+      "say": "Say nice to meet him and ask which of his directory sites is closest to paying its way, and what drove it.",
+      "more": "Johanes builds directory websites aiming for $10K a month, and shares his SEO experiments, meaning tests to rank higher on Google, as he goes.",
+      "why": "Under your hello, let's connect intro post"
+    },
+    {
+      "who": "FaeNovaCode",
+      "id": "2138686083319889942",
+      "followers": 80,
+      "about": "Says let's connect",
+      "say": "Say hello and ask what she is building in React and Next.js right now, to give her an easy way to reply.",
+      "more": "Favour is a computer scientist and software developer working in MERN, JavaScript, React and Next.js, and lists an interest in web3 projects too.",
+      "why": "Under your hello, let's connect intro post"
+    },
+    {
+      "who": "Milesbyxb",
+      "id": "2138685349375471742",
+      "followers": 16,
+      "about": "Says connected",
+      "say": "Say good to connect and ask what he is building on his own, plus where he gets his good coffee from.",
+      "more": "Miles builds things on his own and lists AI, tech and good coffee as his interests, so the coffee line is a natural and friendly way to open the chat.",
+      "why": "Under your hello, let's connect intro post"
+    },
+    {
+      "who": "mrreal99999",
+      "id": "2138680356857671759",
+      "followers": 274,
+      "about": "Happy to connect, tech and AI",
+      "say": "Say thanks and ask which of his tools gets the most use, since he runs several products in parallel.",
+      "more": "Andre's bio links several of his projects, including an AI writing tool and a task tool that plugs into ClickUp, the project management app.",
+      "why": "Under your hello, let's connect intro post"
     }
   ]
 }
