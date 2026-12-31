@@ -1,239 +1,270 @@
 {
-  "at": "2026-12-31T07:28:30Z",
-  "posts": [
-    {
-      "who": "RuneKvist",
-      "id": "2138253472353091975",
-      "about": "Insurance as a way to govern RSI",
-      "say": "Ask who would audit a self-improving model the way engineers audit reactors. Pricing needs an inspector.",
-      "more": "Each US reactor site holds $500m of private cover, and each reactor can be billed up to $158m more after an accident. Shared bills mean they police peers."
-    },
-    {
-      "who": "shl",
-      "id": "2138395990793302351",
-      "about": "Opus as a better CEO",
-      "say": "Joke that the real test is the first board meeting where it has to explain a missed quarter in person.",
-      "more": "A CEO is judged on bad news as much as plans: explaining a miss, cutting costs, keeping staff. A model that only drafts strategy skips the hardest part."
-    },
-    {
-      "who": "azeem",
-      "id": "2138237915352232202",
-      "about": "AI answers we cannot question",
-      "say": "Ask what would make an AI answer checkable: a confidence score, a test you can rerun, or a reason given.",
-      "more": "AlphaFold's database gives each prediction a confidence score, and flagged about 4% as low accuracy after a bug. A score tells you which answers to doubt."
-    },
-    {
-      "who": "nathanbenaich",
-      "id": "2138210305536639284",
-      "about": "Weekly 'cyber issue' emails",
-      "say": "Say the emails match the official count: breaches are routine now, and most firms only spot the big ones.",
-      "more": "A UK government survey found 43% of businesses had a breach or attack in the past 12 months, about 612,000 firms. It says the true figure is likely higher."
-    },
-    {
-      "who": "A471874",
-      "id": "2138528143321223458",
-      "about": "Broadcom lending to Oracle",
-      "say": "Ask what Broadcom does if Oracle's tenant pays late. A lender that also sells is paid twice or not at all.",
-      "more": "Nvidia has also been reported backing about $105bn for OpenAI. When the seller lends or guarantees, its sales and its loans can go bad in the same year."
-    },
-    {
-      "who": "ketanrama",
-      "id": "2138500974570553657",
-      "about": "Liability cover vs ex ante rules",
-      "say": "Compare with nuclear, where cover and rules work together: rules set a floor, cover prices the risk above.",
-      "more": "Nuclear insurers employ about 3% of US nuclear engineers to audit plants, on top of the regulator's checks. Cover adds inspectors; it doesn't replace rules."
-    },
-    {
-      "who": "TradexWhisperer",
-      "id": "2138503710171152620",
-      "about": "Google TPUs vs Nvidia in 2027",
-      "say": "Guess that by end of 2027 Nvidia's share of AI chip spend falls, even as its dollar sales keep growing.",
-      "more": "AI startups raised over $600bn in 2026, about 3 of every 4 startup dollars per Crunchbase. With that much cash, Nvidia can lose share and still sell more."
-    },
-    {
-      "who": "logicrxt",
-      "id": "2138471987886367058",
-      "about": "The compute deflation story",
-      "say": "Agree, then point to what the big buyers actually spend. Rising capex is the best test of deflation talk.",
-      "more": "Amazon's spending on buildings and kit rose $95bn in the 12 months to September, pushing free cash flow, the cash left after that spending, to minus $42bn."
-    },
-    {
-      "who": "StragglerLiu",
-      "id": "2138529310353019049",
-      "about": "Copper tariff and the US stockpile",
-      "say": "Ask if the big builders bought copper forward before January. Hedged buyers barely feel it for a year.",
-      "more": "Buying forward means fixing today's price for metal delivered later. A builder that did it before the 15% duty pays the old price until those deals end."
-    },
-    {
-      "who": "Soulwandering15",
-      "id": "2138512726167359844",
-      "about": "NRG 15-year power deal",
-      "say": "Ask how the deal holds if the buyer needs less power by the late 2030s. Fifteen years outlives many chips.",
-      "more": "Texas alone has planned data centres that could draw over 130GW, more than the UK grid produces (WSJ). If only part gets built, long deals get reopened."
-    },
-    {
-      "who": "wifeydoteth",
-      "id": "2138522883022299325",
-      "about": "Training on another model's answers",
-      "say": "Ask how anyone proves a model learned from another's answers. Breaking the terms is easy; proof is hard.",
-      "more": "OpenAI said in November that attempts to copy its models fell from a 54% success rate to 0.2% after new safeguards. Labs now block copying, not prove it."
-    },
-    {
-      "who": "Bamdalas",
-      "id": "2138528467750670354",
-      "about": "Korea rules for AI agents calling",
-      "say": "Compare with the US, which went further in 2024. Then guess the UK copies one of them within a year.",
-      "more": "In February 2024 the US regulator ruled that calls using AI-made voices need the person's prior consent, like robocalls. Korea just lets staff hang up."
-    },
-    {
-      "who": "who_rsehgal",
-      "id": "2138464961622081759",
-      "about": "Stopping prompt injection",
-      "say": "Ask what broke first when they scoped tools in practice: the agent's usefulness or the attacker's options.",
-      "more": "A post today showed a basic injection appears to leak duck.ai's hidden instructions. That is embarrassing, but it only gets costly once the model can act."
-    },
-    {
-      "who": "rohitmal",
-      "id": "2138487884252615010",
-      "about": "SAP buying Pigment",
-      "say": "Ask whether exits like this can keep up with the money going in. The 2026 funding figure makes that hard.",
-      "more": "AI startups raised over $600bn in 2026, more than double 2025, per Crunchbase. A $3bn sale is a great result, but it takes 200 of them to pay that back."
-    },
-    {
-      "who": "RahulLakhaney",
-      "id": "2138523047305097354",
-      "about": "Startup moat is a long prompt",
-      "say": "Joke that the moat lasts until someone pastes the prompt into a cheaper model. Then price is all it has.",
-      "more": "A moat is whatever stops rivals copying you, such as data, contracts or switching costs. A prompt can be copied in seconds, so it protects almost nothing."
-    }
-  ],
-  "quote": {
-    "who": "aparanjape",
-    "id": "2138510388652306613",
-    "about": "Texas plans 130GW of data centres",
-    "say": "Say most of this never gets built, and ask which part gets paid for first. Plans are cheap; power isn't.",
-    "more": "NRG's new 15-year deal supplies about 1GW to one cloud firm, with the first unit not running until late 2029. Matching 130GW would take 130 deals like that."
+ "at": "2026-12-31T12:49:55Z",
+ "posts": [
+  {
+   "who": "Awu0818",
+   "id": "2138580422862786609",
+   "followers": 5865,
+   "about": "Google AI code theft and small teams",
+   "say": "Ask what a small team should tell its own customers this week, before Google shares any more detail.",
+   "more": "Google says the break-in ran over Christmas Eve and Christmas Day, with no model tampering and no access to customer data. So the first question is trust."
   },
-  "waiting": [
-    {
-      "who": "nodiligence",
-      "id": "2138266739217743928",
-      "about": "Says the airline designed the plane",
-      "say": "Agree, then say AI has the same twist: the chipmaker designs the kit and sometimes backs the lease.",
-      "more": "A reply you got yesterday says Nvidia guaranteed $105bn for OpenAI. When the seller also backs the buyer, the price says less about what the asset is worth.",
-      "why": "Under your reply on sale-leasebacks"
-    },
-    {
-      "who": "squarepiai",
-      "id": "2138249065842307482",
-      "about": "Usually plays Texas hold'em",
-      "say": "Ask whether he prefers live cash games or tournaments. The two reward quite different levels of risk.",
-      "more": "In a cash game you can leave with your chips and get money back. In a tournament you pay once and are out when your chips run out, so survival matters more.",
-      "why": "Under your question on his poker games"
-    },
-    {
-      "who": "zavo_soar",
-      "id": "2138205479910391960",
-      "about": "Asks about payments mid-task",
-      "say": "Say the fix is making each payment reversible until it settles, so revoking access never strands money.",
-      "more": "Card payments work in two steps: a hold first, settlement later, so a hold can be cancelled. An agent that pays in one step cannot be stopped partway.",
-      "why": "Under your reply on revoking agent access"
-    },
-    {
-      "who": "StragglerLiu",
-      "id": "2138204731596222682",
-      "about": "Explains credit wraps and re-leasing",
-      "say": "Ask how far a guarantee stretches when the guarantor is also the supplier. Circular backing is weaker.",
-      "more": "A credit wrap is a stronger firm promising to pay if the tenant cannot. If that firm also sold the chips, one bad year hits sale and promise at once.",
-      "why": "Under your reply on lease ratings"
-    },
-    {
-      "who": "johnpolimeni",
-      "id": "2138148260045111800",
-      "about": "Kashupay is US only for now",
-      "say": "Ask when the UK is on the list and what blocks it today. Licences usually set the order countries come in.",
-      "more": "Borderless payments send money between countries. Payment firms often need a separate licence in each country, so each new market adds cost and delay.",
-      "why": "Under your Kashupay UK question"
-    },
-    {
-      "who": "alien_insurance",
-      "id": "2138038559802294761",
-      "about": "Makes AI ads",
-      "say": "Ask which tools he uses for the ads and who buys them. Who pays tells you if it is a business or a hobby.",
-      "more": "Freelance ad makers usually charge per video or per campaign. Knowing who pays, and how often, shows whether the income is steady or just occasional.",
-      "why": "Under 'what are you working on atm?'"
-    },
-    {
-      "who": "thevdm_",
-      "id": "2137984484926439522",
-      "about": "Haptic wrist method, clinical trials",
-      "say": "Ask what the trials measured and how many people took part. Sample size shows how far a result travels.",
-      "more": "Trial size matters because small groups swing on chance. A result from a few dozen people is a lead; from several hundred it starts to look like proof.",
-      "why": "Under your question on WakeZ"
-    },
-    {
-      "who": "bart",
-      "id": "2137963819666153924",
-      "about": "Says paid or free is not the test",
-      "say": "Ask what the test is then: intended use or the claims made. That decides if a free tool is a product.",
-      "more": "Medical device rules generally turn on what a tool claims to do, such as diagnose or treat, not on price. A free app that advises on dosing can still count.",
-      "why": "Under your reply on free clinical tools"
-    },
-    {
-      "who": "jeffersonchoi",
-      "id": "2137936762047725763",
-      "about": "AI does code and art, partner story",
-      "say": "Joke that the plot is the one part AI can't overrule, then ask when the first playable version lands.",
-      "more": "Many studios split work the same way: tools speed up art and code, while one person keeps the final say on story so the game still hangs together.",
-      "why": "Under your question on his game"
-    },
-    {
-      "who": "vivekvarma05",
-      "id": "2137906088351563992",
-      "about": "Hardware or software side?",
-      "say": "Ask which side he works on himself before you answer. It turns his question into a proper two-way chat.",
-      "more": "Building hardware means fixing a design before shipping it, while software can be changed after launch. Each choice changes how often users see updates.",
-      "why": "Under your wearable health tech reply"
-    },
-    {
-      "who": "IvicaDukoski",
-      "id": "2137894337086451762",
-      "about": "Says it is for every business",
-      "say": "Ask for one first customer type, not every owner. Everyone is a market, but a first buyer is a plan.",
-      "more": "A narrow first customer makes a product easier to describe and sell, because the problem and the buyer are clear. Broader pitches often come later.",
-      "why": "Under your target buyer question"
-    },
-    {
-      "who": "Oliver1wtv",
-      "id": "2137892341348454782",
-      "about": "Says he uses AI to make videos",
-      "say": "Ask which part of making videos AI saves him the most time on, and whether viewers can tell it apart.",
-      "more": "AI video tools still find long scenes and keeping one face the same from shot to shot hard, so the useful question is which step he actually hands over.",
-      "why": "Under your question on what he builds"
-    },
-    {
-      "who": "jromie14",
-      "id": "2137852534199095310",
-      "about": "Linking MausBot to a CentOS server",
-      "say": "Ask what he lets the bot touch on his own server. Running it at home means he owns any mistake it makes.",
-      "more": "A self-hosted agent runs on your own machine, so there is no vendor to blame if it deletes a file. Narrow permissions, like read-only folders, limit that.",
-      "why": "Under your let's connect post"
-    },
-    {
-      "who": "alex_R_78",
-      "id": "2137837921075904600",
-      "about": "Happy to talk in chat",
-      "say": "Say thanks and suggest one question to open the chat. A clear first ask beats a vague let's talk.",
-      "more": "A chat that starts with one concrete question, such as which local partner matters most, is easier to keep going. An open 'let's talk' can stall.",
-      "why": "Under your question on getting involved"
-    },
-    {
-      "who": "aapakari",
-      "id": "2137830152541479406",
-      "about": "Commercial or risk: which is harder?",
-      "say": "Say which side needs more convincing, with no names. Then ask which side he has seen hold things up more.",
-      "more": "Commercial teams usually want a deal done, while risk teams check what could go wrong. Which side slows a decision depends on who lives with the outcome.",
-      "why": "Under your introduction post"
-    }
-  ]
+  {
+   "who": "Domlokyn",
+   "id": "2138552097851224551",
+   "followers": 3116,
+   "about": "His 2026: new son, lay-off, two apps",
+   "say": "Ask what the two apps do and which of the next two he is most excited about, then wish him well for 2027.",
+   "more": "He had a son, lost his job and still shipped two apps with a co-founder, with two more coming. Ask about the apps and the co-founder, not about the lay-off."
+  },
+  {
+   "who": "buysidedesk",
+   "id": "2138608521193148602",
+   "followers": 1146,
+   "about": "Google TPUs catching Nvidia GPUs",
+   "say": "Ask what would show it first: falling GPU rental prices or lenders asking for more security on chip loans.",
+   "more": "Analyst Ming-Chi Kuo sees Google shipping 8 to 9m TPUs in 2027 and 14 to 15m in 2028. If cheap chips flood in, a used Nvidia GPU is worth less as security."
+  },
+  {
+   "who": "vaibhavbalkundi",
+   "id": "2138548848641405391",
+   "followers": 1109,
+   "about": "Oracle borrowing from Broadcom",
+   "say": "Guess when Oracle first draws on the loan, and say that date tells you when the Jalapeño racks go live.",
+   "more": "Oracle can draw until March 2029 at a fixed 5.5% and had drawn nothing by 30 November. A draw is when it borrows, so the first one means chips are bought."
+  },
+  {
+   "who": "DeepStateHawaii",
+   "id": "2138605154903400897",
+   "followers": 3471,
+   "about": "NM court pauses Project Rancho bonds",
+   "say": "Push back on 'dead': say the court only paused the deal while it decides, so it is stalled, not finished.",
+   "more": "The NM Supreme Court issued a temporary stay on $130bn of county bonds. The bonds let a county lease land to a project for payments made instead of tax."
+  },
+  {
+   "who": "Huarin_Ou",
+   "id": "2138605647776420259",
+   "followers": 1536,
+   "about": "2026 AI year in numbers",
+   "say": "Ask whose traffic the open-weights share measures, and say a router site sees more cheap models than labs.",
+   "more": "A router is a site that sends each request to the cheapest or best model. Its users pick cheap open models more, so its mix may not match the wider market."
+  },
+  {
+   "who": "masterlivens",
+   "id": "2138600052180299999",
+   "followers": 2787,
+   "about": "Fast local models vs cloud plans",
+   "say": "Ask if he has cancelled a cloud plan since testing it, and say that is the real test of breaking lock-in.",
+   "more": "Running a model at home swaps a monthly bill for an up-front graphics card plus power. Lock-in breaks when people stop paying monthly, not on good tests."
+  },
+  {
+   "who": "0x_nun",
+   "id": "2138563782356189472",
+   "followers": 7784,
+   "about": "Security risks of many AI models",
+   "say": "Ask which risk he would fix first once agents can use tools, since tools turn a bad prompt into damage.",
+   "more": "OWASP ranks prompt injection top of its 2026 list of 10. Models can't tell instructions from data, so hidden text can steer an agent into what it can reach."
+  },
+  {
+   "who": "vimal8rathore",
+   "id": "2138597675406901721",
+   "followers": 3042,
+   "about": "His story from PhD to startups",
+   "say": "Ask what the seed-stage days in a two-bedroom flat taught him that he still uses in his own work today.",
+   "more": "He left a PhD, started a first startup, passed a civil service exam, taught students, then joined an edtech firm at seed stage in a two-bedroom office."
+  },
+  {
+   "who": "dighealthbuzz",
+   "id": "2138572551534117350",
+   "followers": 1654,
+   "about": "Life sciences AI startup's big raise",
+   "say": "Joke that a small seed round now needs three of the best-known VC firms, so the word seed means nothing.",
+   "more": "Valkai launched on 7 December with more than $250m from Andreessen Horowitz, Index Ventures and Sequoia, three of the best-known venture capital firms."
+  },
+  {
+   "who": "Gerry_Flan93",
+   "id": "2138588116940189785",
+   "followers": 3029,
+   "about": "Bootstrapped founder moving to X",
+   "say": "Ask what made him bring the business to X after LinkedIn, and offer a coffee if he is ever in London.",
+   "more": "He has run a LinkedIn ghostwriting and lead-generation firm alone from Mayo for two years, bootstrapped (no outside investors), and just had a top month."
+  },
+  {
+   "who": "SleeplessDev3",
+   "id": "2138616193166791164",
+   "followers": 1813,
+   "about": "His comeback year as AI freelancer",
+   "say": "Ask what his first multi-agent project does and how the state grant came about, then wish him well.",
+   "more": "He went from broke to a government student grant, built his first multi-agent system (several AI agents splitting one task) and won his first client via X."
+  },
+  {
+   "who": "nathanbenaich",
+   "id": "2138600188449362394",
+   "followers": 76437,
+   "about": "Air Street's busiest quarter",
+   "say": "Ask how much of the new fund is committed after the busiest quarter, and whether 2027 needs a bigger one.",
+   "more": "Air Street raised a $232m Fund III in March 2026, up from $121m for Fund II and $17m for Fund I. Committed means promised to startups, not all paid out yet."
+  },
+  {
+   "who": "DrBonewitz",
+   "id": "2138602316601405693",
+   "followers": 16468,
+   "about": "Copper tariff and data centre builds",
+   "say": "Guess that fixed-price data centre build contracts signed this year are where the copper fight lands.",
+   "more": "The copper duty sits on top of all other duties. In a fixed-price contract the builder agreed a price up front, so new costs land on them unless passed on."
+  },
+  {
+   "who": "JOBhakdi",
+   "id": "2138570684418699401",
+   "followers": 44803,
+   "about": "Nvidia's own open models",
+   "say": "Ask if the Model Risk Bench is the bigger story, since regulated firms need model risk signed off first.",
+   "more": "With Nemotron 4, Nvidia launched a Model Risk Bench built with Microsoft. Model risk is the chance a model's wrong answer causes a loss, checked before use."
+  }
+ ],
+ "quote": {
+  "who": "rohanpaul_ai",
+  "id": "2138560012184404049",
+  "followers": 165281,
+  "about": "Private credit losses on software",
+  "say": "Compare private loan marks with public loan prices, and say lenders who set their own marks move late.",
+  "more": "Private loans don't trade daily, so the lender estimates their value itself. Public loans are priced by the market daily, so private marks lag the real hit."
+ },
+ "waiting": [
+  {
+   "who": "nvsanh90",
+   "id": "2138610167105372613",
+   "followers": 11546,
+   "about": "Solo builder in Vietnam says hello",
+   "say": "Ask what he is building across AI, SaaS and web, and which project he most wants to ship first in 2027.",
+   "more": "He calls himself a solo builder from Vietnam working on AI, SaaS and web. Ask about one live project so the reply is about him, not a follow swap.",
+   "why": "Under your hello post asking to connect"
+  },
+  {
+   "who": "caghanyaylagul",
+   "id": "2138607341016961122",
+   "followers": 755,
+   "about": "Runs an AI messaging SaaS, asks you",
+   "say": "Ask which channel his customers use most, email, WhatsApp, SMS or push, and what surprised him there.",
+   "more": "His platform personalises email, WhatsApp, SMS, push and web messages with AI. He asked what you do, so keep your side general and ask about his channels.",
+   "why": "Under your reply asking what he builds"
+  },
+  {
+   "who": "OpaNauts",
+   "id": "2138607086548447415",
+   "followers": 1027,
+   "about": "Explains which gamers it targets",
+   "say": "Ask how they keep daily-reward players coming back after week one, when most games tend to lose them.",
+   "more": "They target people who enjoy mobile games, daily rewards and community play. Daily rewards are small prizes for logging in each day, to build a habit.",
+   "why": "Under your reply asking who it targets"
+  },
+  {
+   "who": "Andrew_J_Clews",
+   "id": "2138606965697679833",
+   "followers": 514,
+   "about": "Shares his coding-agent memory tool",
+   "say": "Ask how his tool decides which past decisions an agent should keep and which it should quietly forget.",
+   "more": "His product gives AI coding agents a shared memory of a project: past decisions, requirements and style. Memory is what the agent keeps between sessions.",
+   "why": "Under your reply asking what he works on"
+  },
+  {
+   "who": "stevengbuilds",
+   "id": "2138601756938383852",
+   "followers": 3162,
+   "about": "Says his data is open in footnotes",
+   "say": "Say open data in footnotes is the right call, and ask which source was hardest to get hold of for it.",
+   "more": "He answered your data set question by saying it is open and in the footnotes. He gained 1,156 followers in 7 days, so ask what he learned from that.",
+   "why": "Under your question on his data set"
+  },
+  {
+   "who": "AlainnonoNip",
+   "id": "2138601272085447006",
+   "followers": 653,
+   "about": "Canadian SaaS founder asks about you",
+   "say": "Ask what his SaaS does and who pays for it, then answer his question in general terms, naming no work.",
+   "more": "Alain is a SaaS founder from Edmonton, Canada (YEG is its airport code). He asked which AI system you are building, so keep that general and ask about his.",
+   "why": "Under your hello post asking to connect"
+  },
+  {
+   "who": "smartwone",
+   "id": "2138592439212691943",
+   "followers": 1265,
+   "about": "Builds AI agents for car R&D",
+   "say": "Ask which part of car R&D his agents take on first, testing, design or paperwork, and how engineers react.",
+   "more": "He builds AI agents for automotive research and development, the work of designing and testing new cars. Agents are AI that carry out steps on their own.",
+   "why": "Under your reply asking what he works on"
+  },
+  {
+   "who": "LandShark892",
+   "id": "2138591835530441179",
+   "followers": 774,
+   "about": "Building a loft office for data work",
+   "say": "Ask what data he plans to tinker with in the new loft office, and if it is for work or a side project.",
+   "more": "He is building a home office in his loft to spend more time playing with data next year. Ask about the data project, which is what he is excited about.",
+   "why": "Under your reply asking what is new"
+  },
+  {
+   "who": "matkenzzi",
+   "id": "2138584446039163318",
+   "followers": 2399,
+   "about": "Works in AI sales software, asks you",
+   "say": "Ask what AI really changes in go-to-market software today, then answer his question in general terms.",
+   "more": "Go-to-market (GTM) software helps firms find, reach and win customers. He works on AI tools for it and asked about you, so keep your side brief and general.",
+   "why": "Under your reply asking what he works on"
+  },
+  {
+   "who": "MarcelDerau",
+   "id": "2138582692262211832",
+   "followers": 2438,
+   "about": "Asks if this is day job or side gig",
+   "say": "Say it is a side interest next to a day job, then ask which of his indie projects gets most of his time.",
+   "more": "Marcel posts for indie hackers and makers and shares new tools on his card site each day. Keep your answer about the day job vague and move to his projects.",
+   "why": "Under your reply saying good to connect"
+  },
+  {
+   "who": "StephenTec82370",
+   "id": "2138574288894493010",
+   "followers": 1108,
+   "about": "On a business trip in Korea",
+   "say": "Ask what took him to Korea and what he is seeing there on AI, since Korea is moving fast on it right now.",
+   "more": "He replied that he is on a business trip in Korea. Asking what he is seeing on the ground there gives him an easy, specific thing to answer about his work.",
+   "why": "Under your reply asking what he works on"
+  },
+  {
+   "who": "nodiligence",
+   "id": "2138266739217743928",
+   "followers": 11306,
+   "about": "Says the airline also designed plane",
+   "say": "Agree and say that is the twist: the renter helped design the chip, so the leased kit has one clear user.",
+   "more": "In an aircraft sale-leaseback an airline sells a plane to a lessor and rents it back. OpenAI co-designed the Jalapeño chip and Oracle plans to lease it out.",
+   "why": "Under your sale-leaseback comparison"
+  },
+  {
+   "who": "squarepiai",
+   "id": "2138249065842307482",
+   "followers": 1169,
+   "about": "Mostly plays Texas hold'em",
+   "say": "Ask whether he plays live or online, and whether he has tried AI to review his hands after a session.",
+   "more": "He has replied to you three times and mostly plays Texas hold'em. A light poker chat keeps the thread warm, and he is one of your most regular repliers.",
+   "why": "Under your poker odds reply"
+  },
+  {
+   "who": "zavo_soar",
+   "id": "2138205479910391960",
+   "followers": 2803,
+   "about": "Asks how to undo agent permissions",
+   "say": "Say the hard part is work in flight, and ask if he would freeze, finish or reverse a half-done payment.",
+   "more": "OWASP warns that once an agent's output drives tool calls, harm can reach whatever its tools reach. So revoking access mid-task needs a plan for open jobs.",
+   "why": "Under your agent mandate question"
+  },
+  {
+   "who": "StragglerLiu",
+   "id": "2138204731596222682",
+   "followers": 3090,
+   "about": "Explains credit wraps on leases",
+   "say": "Ask what happens to the rating if the guarantor is downgraded, since the deal leans on that one name.",
+   "more": "A credit wrap is when a stronger firm guarantees the rent, so lenders rate the loan on the guarantor, not the tenant. IG is investment grade, a safe rating.",
+   "why": "Under your rating question on tenants"
+  }
+ ]
 }
