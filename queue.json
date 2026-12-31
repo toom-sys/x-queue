@@ -212,6 +212,14 @@
       "why": "Under your question on what he builds"
     },
     {
+      "who": "jromie14",
+      "id": "2137852534199095310",
+      "about": "Linking MausBot to a CentOS server",
+      "say": "Ask what he lets the bot touch on his own server. Running it at home means he owns any mistake it makes.",
+      "more": "A self-hosted agent runs on your own machine, so there is no vendor to blame if it deletes a file. Narrow permissions, like read-only folders, limit that.",
+      "why": "Under your let's connect post"
+    },
+    {
       "who": "alex_R_78",
       "id": "2137837921075904600",
       "about": "Happy to talk in chat",
