@@ -195,6 +195,24 @@
       "why": "Under your 'let's connect' intro post"
     },
     {
+      "who": "steffdoesthings",
+      "id": "2138630430031278266",
+      "followers": 788,
+      "about": "Asks what to measure first",
+      "say": "Say you measure errors before speed, then ask him which measure helped him tell his best apps apart.",
+      "more": "His profile lists 10 live apps and 5 dead ones. Asking him which measure separated the two turns his question into a useful exchange about his experience.",
+      "why": "Under your reply about autonomous agents"
+    },
+    {
+      "who": "clemetxrnal",
+      "id": "2138622100378366122",
+      "followers": 89,
+      "about": "Asks what you are building",
+      "say": "Answer in general terms, then ask him about Morgrath and which problem he wants it to solve first.",
+      "more": "His profile says he is currently building Morgrath and founded Tradylist. Asking about one of those two projects gives him something specific to answer.",
+      "why": "Under your reply saying good to connect"
+    },
+    {
       "who": "PadraigOraghail",
       "id": "2138622037782401164",
       "followers": 2829,
@@ -247,24 +265,6 @@
       "say": "Ask what he is building solo right now and how the Vietnam builder scene compares. Shows real interest.",
       "more": "He describes himself as a solo builder from Vietnam working on AI, SaaS and web development, and has over 11,000 followers, so he has an audience.",
       "why": "Under your 'let's connect' intro post"
-    },
-    {
-      "who": "caghanyaylagul",
-      "id": "2138607341016961122",
-      "followers": 778,
-      "about": "AI SaaS for messaging, asks yours",
-      "say": "Ask which channel his customers use most, then answer his question in one general line. Keep it simple.",
-      "more": "His AI platform personalises email, WhatsApp, SMS, push and web messages, so ask which of the five channels drives most results for his customers.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "OpaNauts",
-      "id": "2138607086548447415",
-      "followers": 1043,
-      "about": "Mobile game aimed at web3 players",
-      "say": "Ask how they plan to reach mobile gamers who are not into crypto yet. It answers his pitch politely.",
-      "more": "They are targeting people who like mobile gaming, daily rewards and community features, especially crypto fans, and are getting ready to launch.",
-      "why": "Under your reply asking his target customer"
     }
   ]
 }
