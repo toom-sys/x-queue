@@ -1,270 +1,270 @@
 {
-  "at": "2026-12-31T12:49:55Z",
+  "at": "2026-12-31T16:49:19Z",
   "posts": [
     {
-      "who": "Awu0818",
-      "id": "2138580422862786609",
-      "followers": 5865,
-      "about": "Google AI code theft and small teams",
-      "say": "Ask what a small team should tell its own customers this week, before Google shares any more detail.",
-      "more": "Google says the break-in ran over Christmas Eve and Christmas Day, with no model tampering and no access to customer data. So the first question is trust."
+      "who": "JordanVossAI",
+      "id": "2138664729048486244",
+      "followers": 5352,
+      "about": "One-off commenters on his posts",
+      "say": "Ask which of the one-off commenters came back after he replied. Replies are what turn strangers regular.",
+      "more": "He went from an entry-level role at 18 to VP of operations at 32 at the same firm, so he thinks in process. Ask what he changes in 2027 off this log."
     },
     {
-      "who": "Domlokyn",
-      "id": "2138552097851224551",
-      "followers": 3116,
-      "about": "His 2026: new son, lay-off, two apps",
-      "say": "Ask what the two apps do and which of the next two he is most excited about, then wish him well for 2027.",
-      "more": "He had a son, lost his job and still shipped two apps with a co-founder, with two more coming. Ask about the apps and the co-founder, not about the lay-off."
+      "who": "PadraigOraghail",
+      "id": "2138668925587976476",
+      "followers": 2833,
+      "about": "His agents working through NYE",
+      "say": "Joke that his agents get no bank holiday, then ask what they are building. A coffee in London fits here.",
+      "more": "He builds small consumer apps (touchingrass, tapspan and bayspan) and told you he must plan new ones for 2027. Ask which one the agents work on tonight."
     },
     {
-      "who": "buysidedesk",
-      "id": "2138608521193148602",
-      "followers": 1146,
-      "about": "Google TPUs catching Nvidia GPUs",
-      "say": "Ask what would show it first: falling GPU rental prices or lenders asking for more security on chip loans.",
-      "more": "Analyst Ming-Chi Kuo sees Google shipping 8 to 9m TPUs in 2027 and 14 to 15m in 2028. If cheap chips flood in, a used Nvidia GPU is worth less as security."
+      "who": "manic_pixie_agi",
+      "id": "2138639305509605599",
+      "followers": 1989,
+      "about": "Training a model with no prior model",
+      "say": "Compare it to Constitutional AI, which leaned on an earlier model. Clean training may not be possible now.",
+      "more": "Anthropic's 2022 Constitutional AI paper used AI feedback, not human labels, to train harmlessness: one model graded another, so an earlier one was in loop."
     },
     {
-      "who": "vaibhavbalkundi",
-      "id": "2138548848641405391",
-      "followers": 1109,
-      "about": "Oracle borrowing from Broadcom",
-      "say": "Guess when Oracle first draws on the loan, and say that date tells you when the Jalapeño racks go live.",
-      "more": "Oracle can draw until March 2029 at a fixed 5.5% and had drawn nothing by 30 November. A draw is when it borrows, so the first one means chips are bought."
+      "who": "heykeithbrown",
+      "id": "2138663296139940011",
+      "followers": 1394,
+      "about": "12 agents ranking tech companies",
+      "say": "Ask what the agents actually scored on when they picked a winner. Their criteria are the useful finding.",
+      "more": "Agents rank a tool by what they can read and call (clean APIs, docs, no captchas), not by how its screens look, so a tool loved by people can score badly."
     },
     {
-      "who": "DeepStateHawaii",
-      "id": "2138605154903400897",
-      "followers": 3471,
-      "about": "NM court pauses Project Rancho bonds",
-      "say": "Push back on 'dead': say the court only paused the deal while it decides, so it is stalled, not finished.",
-      "more": "The NM Supreme Court issued a temporary stay on $130bn of county bonds. The bonds let a county lease land to a project for payments made instead of tax."
+      "who": "alexkoh",
+      "id": "2138620442680389836",
+      "followers": 5315,
+      "about": "HBM and the memory wall",
+      "say": "Say the base die is where the power shifts: once logic moves in, memory starts to look like a foundry job.",
+      "more": "Nvidia's custom HBM moves the memory controller into the base die for up to 30% more bandwidth and 15% less power than standard HBM4E, made on TSMC 3nm."
     },
     {
-      "who": "Huarin_Ou",
-      "id": "2138605647776420259",
-      "followers": 1536,
-      "about": "2026 AI year in numbers",
-      "say": "Ask whose traffic the open-weights share measures, and say a router site sees more cheap models than labs.",
-      "more": "A router is a site that sends each request to the cheapest or best model. Its users pick cheap open models more, so its mix may not match the wider market."
+      "who": "mdnghtmss",
+      "id": "2138617571867774996",
+      "followers": 3216,
+      "about": "Power limits on data centres",
+      "say": "Guess that by end 2027 a signed grid connection is scarcer than a chip, and the timelines already show it.",
+      "more": "Fermi's 605 MW Texas deal signed this week gets power in phases from Q3 2027 to Q2 2028, so a contract signed now waits up to 18 months for the electricity."
     },
     {
-      "who": "masterlivens",
-      "id": "2138600052180299999",
-      "followers": 2787,
-      "about": "Fast local models vs cloud plans",
-      "say": "Ask if he has cancelled a cloud plan since testing it, and say that is the real test of breaking lock-in.",
-      "more": "Running a model at home swaps a monthly bill for an up-front graphics card plus power. Lock-in breaks when people stop paying monthly, not on good tests."
+      "who": "MarcusWallStX",
+      "id": "2138636707406958723",
+      "followers": 4277,
+      "about": "Checking a viral GOOGL/IREN claim",
+      "say": "Ask which sentence turned out to be real. Reading the filing instead of the repost deserves a coffee.",
+      "more": "A 10-Q is the quarterly report a US listed firm must file with its regulator. Going to it and the grid operator's notice is rarer than it should be on here."
     },
     {
-      "who": "0x_nun",
-      "id": "2138563782356189472",
-      "followers": 7784,
-      "about": "Security risks of many AI models",
-      "say": "Ask which risk he would fix first once agents can use tools, since tools turn a bad prompt into damage.",
-      "more": "OWASP ranks prompt injection top of its 2026 list of 10. Models can't tell instructions from data, so hidden text can steer an agent into what it can reach."
+      "who": "logicrxt",
+      "id": "2138661625422848304",
+      "followers": 3832,
+      "about": "Neocloud capex forecast cut",
+      "say": "Push back that a forecast cut is not a cancelled contract. Signed leases keep the spend running for years.",
+      "more": "The Fed counted over $1 trillion of data centre leases signed but not yet started at big tech. Those are commitments, so spending lags any forecast change."
     },
     {
-      "who": "vimal8rathore",
-      "id": "2138597675406901721",
-      "followers": 3042,
-      "about": "His story from PhD to startups",
-      "say": "Ask what the seed-stage days in a two-bedroom flat taught him that he still uses in his own work today.",
-      "more": "He left a PhD, started a first startup, passed a civil service exam, taught students, then joined an edtech firm at seed stage in a two-bedroom office."
+      "who": "LucasBMarkets",
+      "id": "2138638594117972131",
+      "followers": 2241,
+      "about": "Fed on AI financing and borrowing",
+      "say": "Ask which projects firms are pausing: the debt-funded ones or the cash-funded ones. That split matters.",
+      "more": "Fed Governor Barr said the seven largest AI firms' on-book debt should top $800bn by year end. Debt-funded projects feel rate rises first, cash ones less."
     },
     {
-      "who": "dighealthbuzz",
-      "id": "2138572551534117350",
-      "followers": 1654,
-      "about": "Life sciences AI startup's big raise",
-      "say": "Joke that a small seed round now needs three of the best-known VC firms, so the word seed means nothing.",
-      "more": "Valkai launched on 7 December with more than $250m from Andreessen Horowitz, Index Ventures and Sequoia, three of the best-known venture capital firms."
+      "who": "zdch",
+      "id": "2138656097838023163",
+      "followers": 8053,
+      "about": "Mandatory liability cover for labs",
+      "say": "Say the hard part is pricing: a mandate needs someone to price a catastrophic loss nobody has seen yet.",
+      "more": "Weil's plan pairs insurance mandates with strict liability: a lab pays for harm even with no proven negligence, the carelessness a court normally needs."
     },
     {
-      "who": "Gerry_Flan93",
-      "id": "2138588116940189785",
-      "followers": 3029,
-      "about": "Bootstrapped founder moving to X",
-      "say": "Ask what made him bring the business to X after LinkedIn, and offer a coffee if he is ever in London.",
-      "more": "He has run a LinkedIn ghostwriting and lead-generation firm alone from Mayo for two years, bootstrapped (no outside investors), and just had a top month."
+      "who": "mihirtwt",
+      "id": "2138635553570767221",
+      "followers": 4786,
+      "about": "His 2026 at a YC startup",
+      "say": "Ask what the first paying customer actually paid for, and what v2 changes. That is the real 2026 win.",
+      "more": "He moved from design engineering into systems and AI this year and built his own bots tool, so ask what he learned shipping it alongside a startup job."
     },
     {
-      "who": "SleeplessDev3",
-      "id": "2138616193166791164",
-      "followers": 1813,
-      "about": "His comeback year as AI freelancer",
-      "say": "Ask what his first multi-agent project does and how the state grant came about, then wish him well.",
-      "more": "He went from broke to a government student grant, built his first multi-agent system (several AI agents splitting one task) and won his first client via X."
+      "who": "buildwithmaya",
+      "id": "2138649163755643216",
+      "followers": 5467,
+      "about": "buildingnow founder episodes",
+      "say": "Ask which founder in the series surprised her most. Running a whole interview show is a story in itself.",
+      "more": "She is on day 3 of releasing every remaining buildingnow founder interview before the year ends, a show built on talks with early-stage builders."
+    },
+    {
+      "who": "deanwball",
+      "id": "2138633658672230618",
+      "followers": 78600,
+      "about": "His 2026 review and 2027 outlook",
+      "say": "Ask what would have to happen in 2027 for him to go back to being just a writer. It tests his forecast.",
+      "more": "His essay says he chose to stay a writer in his 2025 review, then 73 days later his March 2026 essay Clawed made him a political actor anyway."
+    },
+    {
+      "who": "firstadopter",
+      "id": "2138647019803803709",
+      "followers": 111273,
+      "about": "Copper tariffs and inflation",
+      "say": "Say the stockpile delays the hit: a year of copper is already in US warehouses, so data centre costs lag.",
+      "more": "The tariff is 15% from 1 Jan 2027, then 30% from 1 Jan 2028. About 1.7m tonnes, roughly a year of US demand, is already stored, so pain lands in 2028."
     },
     {
       "who": "nathanbenaich",
-      "id": "2138600188449362394",
-      "followers": 76437,
-      "about": "Air Street's busiest quarter",
-      "say": "Ask how much of the new fund is committed after the busiest quarter, and whether 2027 needs a bigger one.",
-      "more": "Air Street raised a $232m Fund III in March 2026, up from $121m for Fund II and $17m for Fund I. Committed means promised to startups, not all paid out yet."
-    },
-    {
-      "who": "DrBonewitz",
-      "id": "2138602316601405693",
-      "followers": 16468,
-      "about": "Copper tariff and data centre builds",
-      "say": "Guess that fixed-price data centre build contracts signed this year are where the copper fight lands.",
-      "more": "The copper duty sits on top of all other duties. In a fixed-price contract the builder agreed a price up front, so new costs land on them unless passed on."
-    },
-    {
-      "who": "JOBhakdi",
-      "id": "2138570684418699401",
-      "followers": 44803,
-      "about": "Nvidia's own open models",
-      "say": "Ask if the Model Risk Bench is the bigger story, since regulated firms need model risk signed off first.",
-      "more": "With Nemotron 4, Nvidia launched a Model Risk Bench built with Microsoft. Model risk is the chance a model's wrong answer causes a loss, checked before use."
+      "id": "2138588621993107848",
+      "followers": 76459,
+      "about": "Korea's AI push",
+      "say": "Ask whether Korea's GPU plan is the state buying demand for its own chip industry. That is the real test.",
+      "more": "Korea will hand out 33,000 GPUs to local firms in 2027, 3.7 times this year's volume, and cut usage fees for small firms and startups by about 38%."
     }
   ],
   "quote": {
-    "who": "rohanpaul_ai",
-    "id": "2138560012184404049",
-    "followers": 165281,
-    "about": "Private credit losses on software",
-    "say": "Compare private loan marks with public loan prices, and say lenders who set their own marks move late.",
-    "more": "Private loans don't trade daily, so the lender estimates their value itself. Public loans are priced by the market daily, so private marks lag the real hit."
+    "who": "mtmalinen",
+    "id": "2138590083716411903",
+    "followers": 93835,
+    "about": "Private credit losses and AI",
+    "say": "Say the bigger AI exposure is not loans at all but leases and guarantees that never show up as debt.",
+    "more": "The Fed found over $3tn of AI promises off big tech's books: $1tn+ of unstarted leases and $2tn+ of take-or-pay deals (pay even if you do not use it)."
   },
   "waiting": [
     {
+      "who": "AaravMaheshwar",
+      "id": "2138663380814905571",
+      "followers": 11,
+      "about": "Building an AI writing tool, poll",
+      "say": "Ask what result the poll has shown so far. Whether people can spot AI writing is worth answering.",
+      "more": "He is building an AI writing tool and running a public poll on whether readers can tell human from AI text, so his own tool is the thing being tested.",
+      "why": "Under your 'let's connect' intro post"
+    },
+    {
+      "who": "HixonStudio",
+      "id": "2138661711468953789",
+      "followers": 4080,
+      "about": "Runs AI hackathons, asks your builds",
+      "say": "Ask what the best project at a Hackyard hackathon was this year. Answer his question in general terms.",
+      "more": "He runs free online AI hackathons through Hackyard, which hit 400 members on the last day of the year, and posts charts about tech and AI tools.",
+      "why": "Under your 'let's connect' intro post"
+    },
+    {
+      "who": "victorfria",
+      "id": "2138645561452417030",
+      "followers": 649,
+      "about": "Asks if you use AI in poker",
+      "say": "Say whether you use AI in poker study, then ask if he plays. It is a light, easy way to start a chat.",
+      "more": "He asked directly about AI and poker, picked up from your bio, so a short honest answer about how you study the game is enough to keep the thread going.",
+      "why": "Under your 'let's connect' intro post"
+    },
+    {
+      "who": "11pmdev",
+      "id": "2138636874776490311",
+      "followers": 855,
+      "about": "Builds after his day job",
+      "say": "Ask how he finds time to build after the day job, and what glueys is. Shared late nights build rapport.",
+      "more": "He says he builds after his day job and is now distributing a product called glueys, so he is at the hard stage of getting it in front of people.",
+      "why": "Under your 'let's connect' intro post"
+    },
+    {
+      "who": "HandsOnAngel1",
+      "id": "2138635212108042303",
+      "followers": 2165,
+      "about": "Building a founder media company",
+      "say": "Ask how the media company will reach founders each year: events, a newsletter or video. It shows interest.",
+      "more": "He answered your question with a plan to build a media company that helps thousands of founders a year, so ask what format he is starting with first.",
+      "why": "Under your reply asking what he works on"
+    },
+    {
+      "who": "JordanVossAI",
+      "id": "2138634750764241084",
+      "followers": 5351,
+      "about": "Says keeping up with AI is tiring",
+      "say": "Agree it is tiring and ask what he has stopped following to cope. A short, human reply fits here.",
+      "more": "He ran operations for years before AI work, rising from an entry role at 18 to VP at 32, so ask which old work habit helps him filter the noise now.",
+      "why": "Under your reply on keeping up mentally"
+    },
+    {
+      "who": "ashish_rajoriya",
+      "id": "2138631251087208474",
+      "followers": 201,
+      "about": "Plays chess like you play rackets",
+      "say": "Joke about chess versus racket sports and ask what rating he plays at. Keep it light and friendly.",
+      "more": "He compared his chess to your racket sports and followed you, so a playful reply about which game punishes a bad move faster keeps it personal.",
+      "why": "Under your 'let's connect' intro post"
+    },
+    {
       "who": "PadraigOraghail",
-      "id": "2138617558894866891",
-      "followers": 2789,
-      "about": "Builds iOS apps, works in Germany",
-      "say": "Ask whether his iOS apps solve problems he sees in shops, then welcome a chat about his first users.",
-      "more": "He builds iPhone apps in public and works with physical businesses. Those clients could give him his first app users, since he already knows their problems.",
-      "why": "Under your hello post asking to connect"
+      "id": "2138622037782401164",
+      "followers": 2829,
+      "about": "Sees room for AI in learning",
+      "say": "Ask which part of learning he thinks AI changes first: content, pacing or feedback. It moves things on.",
+      "more": "He builds small consumer apps himself (touchingrass, tapspan, bayspan), so he has a view on what users stick with. Ask what kept people using his.",
+      "why": "Under your reply on a learning app idea"
+    },
+    {
+      "who": "PadraigOraghail",
+      "id": "2138621600983294332",
+      "followers": 2829,
+      "about": "Shares his apps, asks about yours",
+      "say": "Ask which of his three apps has the most users, then answer his question in a line. Keep it two-way.",
+      "more": "He listed touchingrass, tapspan and bayspan as simple apps and said he has to plan new ones for 2027. He is near 3,000 followers and active daily.",
+      "why": "Under your reply asking about his apps"
+    },
+    {
+      "who": "louisbuildsUK",
+      "id": "2138620623081357624",
+      "followers": 1993,
+      "about": "South coast, asks where you are",
+      "say": "Say roughly where you are and suggest a coffee when either of you is in London. He asked, so answer.",
+      "more": "He left a corporate job this year and now builds with AI full time from the south coast, so a meet-up in London is a realistic next step for you both.",
+      "why": "Under your reply asking where he works"
     },
     {
       "who": "AxelCrossLee",
       "id": "2138616900083126407",
-      "followers": 698,
+      "followers": 720,
       "about": "Building WhatPays in public",
-      "say": "Ask what WhatPays is for and which part of building it in public has brought him the most useful feedback.",
-      "more": "Building in public means sharing progress with followers as a product develops. His reply names WhatPays but not the problem it solves, so start with that.",
-      "why": "Under your hello post asking to connect"
+      "say": "Ask what WhatPays does and who it is for. Building in public means he will be glad someone asked.",
+      "more": "He says he is into tech and AI and is building a product called WhatPays in public, sharing progress as he goes, so a direct question gets a good reply.",
+      "why": "Under your 'let's connect' intro post"
     },
     {
       "who": "Marshall_chp",
       "id": "2138613772499702268",
-      "followers": 363,
-      "about": "Hopes an OpenAI IPO changes things",
-      "say": "Ask whether he wants OpenAI to list so its model improves or so investors get to see its finances.",
-      "more": "An IPO is a company's first sale of shares to the public, which brings regular financial reports. Those reports would not by themselves improve its model.",
-      "why": "Under your reply choosing Claude"
+      "followers": 415,
+      "about": "Hopes an OpenAI IPO changes it",
+      "say": "Ask whether an IPO would change the product or just the price of the shares. It is a fair, dry point.",
+      "more": "An IPO lets a firm raise money from the public, but it also brings quarterly reporting, which can push a company to chase revenue over research.",
+      "why": "Under your reply on preferring Claude"
     },
     {
       "who": "nvsanh90",
       "id": "2138610167105372613",
-      "followers": 11546,
-      "about": "Solo builder in Vietnam says hello",
-      "say": "Ask what he is building across AI, SaaS and web, and which project he most wants to ship first in 2027.",
-      "more": "He calls himself a solo builder from Vietnam working on AI, SaaS and web. Ask about one live project so the reply is about him, not a follow swap.",
-      "why": "Under your hello post asking to connect"
+      "followers": 11554,
+      "about": "Solo builder from Vietnam",
+      "say": "Ask what he is building solo right now and how the Vietnam builder scene compares. Shows real interest.",
+      "more": "He describes himself as a solo builder from Vietnam working on AI, SaaS and web development, and has over 11,000 followers, so he has an audience.",
+      "why": "Under your 'let's connect' intro post"
     },
     {
       "who": "caghanyaylagul",
       "id": "2138607341016961122",
-      "followers": 755,
-      "about": "Runs an AI messaging SaaS, asks you",
-      "say": "Ask which channel his customers use most, email, WhatsApp, SMS or push, and what surprised him there.",
-      "more": "His platform personalises email, WhatsApp, SMS, push and web messages with AI. He asked what you do, so keep your side general and ask about his channels.",
-      "why": "Under your reply asking what he builds"
+      "followers": 778,
+      "about": "AI SaaS for messaging, asks yours",
+      "say": "Ask which channel his customers use most, then answer his question in one general line. Keep it simple.",
+      "more": "His AI platform personalises email, WhatsApp, SMS, push and web messages, so ask which of the five channels drives most results for his customers.",
+      "why": "Under your reply asking what he works on"
     },
     {
       "who": "OpaNauts",
       "id": "2138607086548447415",
-      "followers": 1027,
-      "about": "Explains which gamers it targets",
-      "say": "Ask how they keep daily-reward players coming back after week one, when most games tend to lose them.",
-      "more": "They target people who enjoy mobile games, daily rewards and community play. Daily rewards are small prizes for logging in each day, to build a habit.",
-      "why": "Under your reply asking who it targets"
-    },
-    {
-      "who": "Andrew_J_Clews",
-      "id": "2138606965697679833",
-      "followers": 514,
-      "about": "Shares his coding-agent memory tool",
-      "say": "Ask how his tool decides which past decisions an agent should keep and which it should quietly forget.",
-      "more": "His product gives AI coding agents a shared memory of a project: past decisions, requirements and style. Memory is what the agent keeps between sessions.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "stevengbuilds",
-      "id": "2138601756938383852",
-      "followers": 3162,
-      "about": "Says his data is open in footnotes",
-      "say": "Say open data in footnotes is the right call, and ask which source was hardest to get hold of for it.",
-      "more": "He answered your data set question by saying it is open and in the footnotes. He gained 1,156 followers in 7 days, so ask what he learned from that.",
-      "why": "Under your question on his data set"
-    },
-    {
-      "who": "AlainnonoNip",
-      "id": "2138601272085447006",
-      "followers": 653,
-      "about": "Canadian SaaS founder asks about you",
-      "say": "Ask what his SaaS does and who pays for it, then answer his question in general terms, naming no work.",
-      "more": "Alain is a SaaS founder from Edmonton, Canada (YEG is its airport code). He asked which AI system you are building, so keep that general and ask about his.",
-      "why": "Under your hello post asking to connect"
-    },
-    {
-      "who": "smartwone",
-      "id": "2138592439212691943",
-      "followers": 1265,
-      "about": "Builds AI agents for car R&D",
-      "say": "Ask which part of car R&D his agents take on first, testing, design or paperwork, and how engineers react.",
-      "more": "He builds AI agents for automotive research and development, the work of designing and testing new cars. Agents are AI that carry out steps on their own.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "LandShark892",
-      "id": "2138591835530441179",
-      "followers": 774,
-      "about": "Building a loft office for data work",
-      "say": "Ask what data he plans to tinker with in the new loft office, and if it is for work or a side project.",
-      "more": "He is building a home office in his loft to spend more time playing with data next year. Ask about the data project, which is what he is excited about.",
-      "why": "Under your reply asking what is new"
-    },
-    {
-      "who": "matkenzzi",
-      "id": "2138584446039163318",
-      "followers": 2399,
-      "about": "Works in AI sales software, asks you",
-      "say": "Ask what AI really changes in go-to-market software today, then answer his question in general terms.",
-      "more": "Go-to-market (GTM) software helps firms find, reach and win customers. He works on AI tools for it and asked about you, so keep your side brief and general.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "MarcelDerau",
-      "id": "2138582692262211832",
-      "followers": 2438,
-      "about": "Asks if this is day job or side gig",
-      "say": "Say it is a side interest next to a day job, then ask which of his indie projects gets most of his time.",
-      "more": "Marcel posts for indie hackers and makers and shares new tools on his card site each day. Keep your answer about the day job vague and move to his projects.",
-      "why": "Under your reply saying good to connect"
-    },
-    {
-      "who": "StephenTec82370",
-      "id": "2138574288894493010",
-      "followers": 1108,
-      "about": "On a business trip in Korea",
-      "say": "Ask what took him to Korea and what he is seeing there on AI, since Korea is moving fast on it right now.",
-      "more": "He replied that he is on a business trip in Korea. Asking what he is seeing on the ground there gives him an easy, specific thing to answer about his work.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "nodiligence",
-      "id": "2138266739217743928",
-      "followers": 11306,
-      "about": "Says the airline also designed plane",
-      "say": "Agree and say that is the twist: the renter helped design the chip, so the leased kit has one clear user.",
-      "more": "In an aircraft sale-leaseback an airline sells a plane to a lessor and rents it back. OpenAI co-designed the Jalapeño chip and Oracle plans to lease it out.",
-      "why": "Under your sale-leaseback comparison"
+      "followers": 1043,
+      "about": "Mobile game aimed at web3 players",
+      "say": "Ask how they plan to reach mobile gamers who are not into crypto yet. It answers his pitch politely.",
+      "more": "They are targeting people who like mobile gaming, daily rewards and community features, especially crypto fans, and are getting ready to launch.",
+      "why": "Under your reply asking his target customer"
     }
   ]
 }
