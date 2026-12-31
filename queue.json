@@ -1,83 +1,118 @@
 {
-  "at": "2026-12-30T21:22:40Z",
+  "at": "2026-12-31T07:28:00Z",
   "posts": [
     {
-      "who": "firstadopter",
-      "id": "2138351990610837843",
-      "about": "New Waymo Ojai rides felt hesitant",
-      "say": "Ask whether the hesitant driving is the new car or the slimmer sensor kit, since both changed at once.",
-      "more": "Waymo's sixth-gen kit uses 13 cameras, 4 lidars and 6 radars, 42% fewer sensors than before, under $20k each. Fewer eyes is cheaper but may drive warier."
+      "who": "RuneKvist",
+      "id": "2138253472353091975",
+      "about": "Insurance as a way to govern RSI",
+      "say": "Ask who would audit a self-improving model the way engineers audit reactors. Pricing needs an inspector.",
+      "more": "Each US reactor site holds $500m of private cover, and each reactor can be billed up to $158m more after an accident. Shared bills mean they police peers."
     },
     {
-      "who": "firstadopter",
-      "id": "2138344405182603359",
-      "about": "NYT and the Claude spyware story",
-      "say": "Ask what the hidden test was meant to catch. A fraud check with no notice still needs a reason to audit.",
-      "more": "Per MacRumors the hidden test ran 15 to 27 December on under 10% of free and paid accounts. Undisclosed means users never got the chance to say no to it."
+      "who": "shl",
+      "id": "2138395990793302351",
+      "about": "Opus as a better CEO",
+      "say": "Joke that the real test is the first board meeting where it has to explain a missed quarter in person.",
+      "more": "A CEO is judged on bad news as much as plans: explaining a miss, cutting costs, keeping staff. A model that only drafts strategy skips the hardest part."
     },
     {
-      "who": "lennysan",
-      "id": "2138361142280126858",
-      "about": "Weights stolen ahead of AI 2027",
-      "say": "Compare it with AI 2027's own forecast of an early 2027 theft. Two months early says security lags pace.",
-      "more": "AI 2027's April 2025 security forecast had China stealing frontier weights in early 2027. Its bar for safe is stopping a theft attempt within two months."
+      "who": "azeem",
+      "id": "2138237915352232202",
+      "about": "AI answers we cannot question",
+      "say": "Ask what would make an AI answer checkable: a confidence score, a test you can rerun, or a reason given.",
+      "more": "AlphaFold's database gives each prediction a confidence score, and flagged about 4% as low accuracy after a bug. A score tells you which answers to doubt."
     },
     {
-      "who": "deepanshusharmx",
-      "id": "2138381240420172278",
-      "about": "Who was behind the Gemini theft",
-      "say": "Ask what evidence would settle it. So far the facts cover what was taken and when, not who took it.",
-      "more": "Google says code for two Gemini models was taken on 24 and 25 December, with no user data. The FBI is investigating and nobody official has named a culprit."
+      "who": "nathanbenaich",
+      "id": "2138210305536639284",
+      "about": "Weekly 'cyber issue' emails",
+      "say": "Say the emails match the official count: breaches are routine now, and most firms only spot the big ones.",
+      "more": "A UK government survey found 43% of businesses had a breach or attack in the past 12 months, about 612,000 firms. It says the true figure is likely higher."
     },
     {
-      "who": "Swingtrader",
-      "id": "2138334610752782441",
-      "about": "Google TPU output to match Nvidia",
-      "say": "Guess TPUs match Nvidia on units in 2027, then ask how much of Google's volume rests on just two buyers.",
-      "more": "Analyst Ming-Chi Kuo sees 8 to 9 million TPUs in 2027 and UBS sees 8.8 million Nvidia GPUs. Kuo ties Google's outlook to orders from OpenAI and Anthropic."
+      "who": "A471874",
+      "id": "2138528143321223458",
+      "about": "Broadcom lending to Oracle",
+      "say": "Ask what Broadcom does if Oracle's tenant pays late. A lender that also sells is paid twice or not at all.",
+      "more": "Nvidia has also been reported backing about $105bn for OpenAI. When the seller lends or guarantees, its sales and its loans can go bad in the same year."
     },
     {
-      "who": "MertOnMarkets",
-      "id": "2138315593526735017",
-      "about": "Amazon B200 price vs Trainium",
-      "say": "Ask whether Amazon would ever cut the B200 rate if demand cooled. Prices that only rise signal scarcity.",
-      "more": "Reuters says Nvidia expects revenue up 75% next fiscal year, maybe past $700bn, as demand beats supply. A reserved price is a cheaper rate for a fixed term."
+      "who": "ketanrama",
+      "id": "2138500974570553657",
+      "about": "Liability cover vs ex ante rules",
+      "say": "Compare with nuclear, where cover and rules work together: rules set a floor, cover prices the risk above.",
+      "more": "Nuclear insurers employ about 3% of US nuclear engineers to audit plants, on top of the regulator's checks. Cover adds inspectors; it doesn't replace rules."
     },
     {
-      "who": "HighyieldHarry",
-      "id": "2138353157885300902",
-      "about": "AI holdcos vs PE buyouts",
-      "say": "Push back on the threat: AI holdcos still buy firms like PE does. Their edge only shows after the deal.",
-      "more": "CNBC: Long Lake agreed a $6.3bn take-private of a travel firm at a 65% premium. Paying that far over market price leaves less room for the buyer's return."
+      "who": "TradexWhisperer",
+      "id": "2138503710171152620",
+      "about": "Google TPUs vs Nvidia in 2027",
+      "say": "Guess that by end of 2027 Nvidia's share of AI chip spend falls, even as its dollar sales keep growing.",
+      "more": "AI startups raised over $600bn in 2026, about 3 of every 4 startup dollars per Crunchbase. With that much cash, Nvidia can lose share and still sell more."
     },
     {
-      "who": "SagoLabsVC",
-      "id": "2138334650875433038",
-      "about": "An Anthropic exit and SpaceX value",
-      "say": "Ask who carries the gap if Anthropic leaves: SpaceX's revenue line or the lenders behind the buildings.",
-      "more": "One Nvidia GB300 rack of 72 chips draws up to 142kW, so a gigawatt is about 7,000 racks. Refilling that much capacity at market rates is the real question."
+      "who": "logicrxt",
+      "id": "2138471987886367058",
+      "about": "The compute deflation story",
+      "say": "Agree, then point to what the big buyers actually spend. Rising capex is the best test of deflation talk.",
+      "more": "Amazon's spending on buildings and kit rose $95bn in the 12 months to September, pushing free cash flow, the cash left after that spending, to minus $42bn."
     },
     {
-      "who": "GelosSnake",
-      "id": "2138380509897957681",
-      "about": "Are cyber insurers heading for ruin",
-      "say": "Push back on bankruptcy: the market is small and reprices yearly. The risk is one event hitting all.",
-      "more": "Industry estimates put 2025 global cyber premium near $15.6bn, and only 10 to 20% of small firms buy it. A small pot hit by one shared outage is the worry."
+      "who": "StragglerLiu",
+      "id": "2138529310353019049",
+      "about": "Copper tariff and the US stockpile",
+      "say": "Ask whether data centre build contracts pass copper costs on or fix them. Fixed prices hit the builders.",
+      "more": "Build contracts are either fixed price, where the builder eats cost rises, or cost plus, where the client pays. With a 15% tariff, that decides who pays."
     },
     {
-      "who": "PsudoMike",
-      "id": "2138381780486939051",
-      "about": "Alberta outage and student aid",
-      "say": "Ask how anyone checks who is genuine when paying by hand. Manual workarounds are where fraud follows.",
-      "more": "Alberta says the 12 December incident may affect about 350,000 people and about 51% of offline systems are back. Manual pay is slower and easier to fake."
+      "who": "Soulwandering15",
+      "id": "2138512726167359844",
+      "about": "NRG 15-year power deal",
+      "say": "Ask how the deal holds if the buyer needs less power by the late 2030s. Fifteen years outlives many chips.",
+      "more": "Texas alone has planned data centres that could draw over 130GW, more than the UK grid produces (WSJ). If only part gets built, long deals get reopened."
+    },
+    {
+      "who": "wifeydoteth",
+      "id": "2138522883022299325",
+      "about": "Training on another model's answers",
+      "say": "Ask how anyone proves a model learned from another's answers. Breaking the terms is easy; proof is hard.",
+      "more": "OpenAI said in November that attempts to copy its models fell from a 54% success rate to 0.2% after new safeguards. Labs now block copying, not prove it."
+    },
+    {
+      "who": "Bamdalas",
+      "id": "2138528467750670354",
+      "about": "Korea rules for AI agents calling",
+      "say": "Compare with the US, which went further in 2024. Then guess the UK copies one of them within a year.",
+      "more": "In February 2024 the US regulator ruled that calls using AI-made voices need the person's prior consent, like robocalls. Korea just lets staff hang up."
+    },
+    {
+      "who": "who_rsehgal",
+      "id": "2138464961622081759",
+      "about": "Stopping prompt injection",
+      "say": "Ask what broke first when they scoped tools in practice: the agent's usefulness or the attacker's options.",
+      "more": "A post today showed a basic injection appears to leak duck.ai's hidden instructions. That is embarrassing, but it only gets costly once the model can act."
+    },
+    {
+      "who": "rohitmal",
+      "id": "2138487884252615010",
+      "about": "SAP buying Pigment",
+      "say": "Ask whether exits like this can keep up with the money going in. The 2026 funding figure makes that hard.",
+      "more": "AI startups raised over $600bn in 2026, more than double 2025, per Crunchbase. A $3bn sale is a great result, but it takes 200 of them to pay that back."
+    },
+    {
+      "who": "RahulLakhaney",
+      "id": "2138523047305097354",
+      "about": "Startup moat is a long prompt",
+      "say": "Joke that the moat lasts until someone pastes the prompt into a cheaper model. Then price is all it has.",
+      "more": "A moat is whatever stops rivals copying you, such as data, contracts or switching costs. A prompt can be copied in seconds, so it protects almost nothing."
     }
   ],
   "quote": {
-    "who": "wallstengine",
-    "id": "2138309073108083077",
-    "about": "SpaceX runs 1.2m Blackwell chips",
-    "say": "Say what a million GB300s means in power: about two gigawatts of racks, before cooling or the rest.",
-    "more": "Nvidia rates a GB300 rack of 72 chips at up to 142kW. A million chips is about 13,900 racks, near 2GW, before cooling or the rest of the site draws power."
+    "who": "aparanjape",
+    "id": "2138510388652306613",
+    "about": "Texas plans 130GW of data centres",
+    "say": "Say most of this never gets built, and ask which part gets paid for first. Plans are cheap; power isn't.",
+    "more": "NRG's new 15-year deal supplies about 1GW to one cloud firm, with the first unit not running until late 2029. Matching 130GW would take 130 deals like that."
   },
   "waiting": [
     {
@@ -85,7 +120,7 @@
       "id": "2138266739217743928",
       "about": "Says the airline designed the plane",
       "say": "Agree, then say AI has the same twist: the chipmaker designs the kit and sometimes backs the lease.",
-      "more": "A reply you got today says Nvidia guaranteed $105bn for OpenAI. When the seller also backs the buyer, the price says less about what the asset is worth.",
+      "more": "A reply you got yesterday says Nvidia guaranteed $105bn for OpenAI. When the seller also backs the buyer, the price says less about what the asset is worth.",
       "why": "Under your reply on sale-leasebacks"
     },
     {
@@ -175,14 +210,6 @@
       "say": "Ask which part of making videos AI saves him the most time on, and whether viewers can tell it apart.",
       "more": "AI video tools still find long scenes and keeping one face the same from shot to shot hard, so the useful question is which step he actually hands over.",
       "why": "Under your question on what he builds"
-    },
-    {
-      "who": "jromie14",
-      "id": "2137852534199095310",
-      "about": "Linking MausBot to a CentOS server",
-      "say": "Ask what he lets the bot touch on his own server. Running it at home means he owns any mistake it makes.",
-      "more": "A self-hosted agent runs on your own machine, so there is no vendor to blame if it deletes a file. Narrow permissions, like read-only folders, limit that.",
-      "why": "Under your let's connect post"
     },
     {
       "who": "alex_R_78",
