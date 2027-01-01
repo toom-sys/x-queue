@@ -1,1 +1,59 @@
-{"at":"2026-12-31T06:24:46Z","text":[{"name":"One plant, one customer","post":"A $3.2bn gas plant is being built for one customer.\n\nNRG has signed a 15-year deal with an unnamed AI cloud giant to power about 1 GW of new data centres. Like a landlord putting up a whole block to one tenant's spec. First power isn't due until late 2029.","where":"NRG press release, 30 Dec 2026, paras 1 and Economic benefits","source":"https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new"},{"name":"Blanks in the paperwork","post":"A county approved $130bn of bonds with blanks in the paperwork.\n\nLea County in New Mexico said yes for a Google data centre campus. The state says terms were unfinished and public land went over at a price nobody disclosed. The top court froze it on 29 Dec.","where":"NM DOJ release 18 Dec 2026, complaint bullets; NM Supreme Court order S-1-SC-41762, 29 Dec","source":"https://nmdoj.gov/press-release/new-mexico-department-of-justice-challenges-nearly-135-billion-lea-county-deal-involving-major-data-c"},{"name":"Paying before using","post":"A customer is paying $230m upfront for chips it hasn't used yet.\n\nSharon AI's new deal makes the buyer prepay a quarter of a $920m contract. Sharon says that cash goes on paying down the loan that bought the chips. So the customer is quietly funding the build.","where":"Sharon AI press release, 30 Dec 2026, opening paragraphs","source":"https://finance.yahoo.com/technology/ai/articles/sharon-ai-signs-us-920-120000655.html"},{"name":"Orders aren't cash","post":"A full order book still needed $9.5bn of fresh money this month.\n\nThe myth is that a big backlog means cash in hand. CoreWeave raised over $9.5bn from shares, a loan and a prepayment to fund work it already sold through 2027. Orders come before the money.","where":"CoreWeave press release via StorageNewsletter, 30 Dec 2026, headline and summary","source":"https://www.storagenewsletter.com/2026/12/30/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027/"},{"name":"Four checks per link","post":"3 firms part-own both AI leaders and get paid by them too.\n\nEvery link on the money map I built passes four checks:\n- who owns part of whom\n- who pays whom for chips or cloud\n- the amount, in writing\n- the document and page\n\nSave it for the next deal headline.","where":"metriqs.io, Who funds whom table","source":"https://metriqs.io/table/backers/"}],"quote":[{"who":"StockMKTNewz","id":"2138409294953680898","about":"Nvidia funds firms that buy its GPUs","say":"Nvidia's own 10-Q: $58bn on shares in other companies in nine months, up from $5bn. Its own buildings and kit got $9bn."},{"who":"wallstengine","id":"2138441789954814431","about":"Dario backs compute cap until secure","say":"A compute cap until you prove you can keep hackers out rewards whoever already has the most compute. Who writes the test matters more than the cap."},{"who":"Kalshi","id":"2138372552594759823","about":"Tesla signs long-term Anthropic deal","say":"The NYT says SpaceX lost Anthropic access for training Grok on its output. Now Tesla has signed a long-term deal with the same rival."}],"pictures":["/news/altman-date/","/news/chip-bill/"]}
+{
+  "at": "2027-01-01T06:27:53Z",
+  "text": [
+    {
+      "name": "The customer pays the extra",
+      "post": "Xcel is building $8bn of power for one unnamed customer.\n\nAbout 4.4 GW of new plants on a 20-year deal. Its filing says the data centre owner pays the extra cost of serving it for the whole term, with credit protections. Regulators get their say in 2027.",
+      "where": "Xcel Energy 8-K, 30 Dec 2026, Item 8.01",
+      "source": "https://www.sec.gov/Archives/edgar/data/72903/000007290326000195/xel-20261230.htm"
+    },
+    {
+      "name": "Seller, lender, tenant",
+      "post": "Sharon AI sold a site, then lent the buyer $100m.\n\nThe buyer, a small firm soon to be Barry AI, pays for an old paper mill near Albury with a $40m IOU. Sharon AI also takes $100m of its notes, loans that can turn into shares, and plans to run the chips there.",
+      "where": "Stark Focus Group press release, 30 Dec 2026, use of proceeds and private placement terms",
+      "source": "https://www.tradingview.com/news/prnewswire:77ba91eee2d28:0-stark-focus-group-inc-announces-execution-of-definitive-agreements-for-up-to-us-280-million-in-financing-to-accelerate-development-of-the-albury-technology-park/"
+    },
+    {
+      "name": "No signature needed",
+      "post": "The chip bill passed 331 to 0 and Trump won't sign it.\n\nThe myth is that no signature kills it. He hasn't vetoed it, so it becomes law anyway. Fines for breaking US export rules go up to $1.2m a time or four times the deal, whichever is bigger.",
+      "where": "Troutman Pepper Locke note on the Export Controls Modernization Act, key points",
+      "source": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
+    },
+    {
+      "name": "Two billion a day",
+      "post": "AI borrowing ran at about $2bn a day in 2026, weekends included.\n\nGoldman counts over $687bn of AI debt by the end of November. Under half came from the big cloud firms. The rest was project loans and bonds from smaller firms, which lenders now eye harder.",
+      "where": "Morningstar, 22 Dec 2026, AI Credit Recap (Goldman Sachs estimate)",
+      "source": "https://www.morningstar.com/markets/how-much-bigger-can-ai-debt-deluge-get-2027"
+    },
+    {
+      "name": "A prompt for deal news",
+      "post": "My map takes 1 fact per link, and press releases bury it.\n\nPaste any AI deal release into a chatbot with this:\n\"Pull out who pays whom, the type of deal, the amount, and the document and page. Leave a blank where it doesn't say.\"\n\nThe blanks are the story.",
+      "where": "metriqs.io, how links are sourced",
+      "source": "https://metriqs.io"
+    }
+  ],
+  "quote": [
+    {
+      "who": "tenet_research",
+      "id": "2138738230979965066",
+      "about": "Anthropic IPO lock-up dates",
+      "say": "Anthropic's own prospectus flagged this. 3.7bn locked-up shares could be sold before the 180 days were up, so these dates matter more than the price"
+    },
+    {
+      "who": "_drgems",
+      "id": "2138852534769127906",
+      "about": "34 GW of US data centres in 2027",
+      "say": "New York's new freeze covers any data centre of 36 MW or more. 34 GW is roughly 940 sites over that line, so where they get built matters a lot"
+    },
+    {
+      "who": "The_Tradesman1",
+      "id": "2138864818979533001",
+      "about": "Big Tech to spend $1.2tn in 2027",
+      "say": "Goldman assumes 35% of the big cloud firms' new spend gets paid with debt. That's about $440bn of their own borrowing next year"
+    }
+  ],
+  "pictures": [
+    "/table/layers/",
+    "/news/nscale-pause/"
+  ]
+}
