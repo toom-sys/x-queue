@@ -132,6 +132,15 @@
   },
   "waiting": [
     {
+      "who": "princebuilds__",
+      "id": "2138980537717158148",
+      "followers": 556,
+      "about": "Asks what brought you to tech",
+      "say": "Answer what got you interested in tech in a line, then ask what brought him to building AI for hiring.",
+      "more": "Prince founded a startup building AI for hiring, freelancing and talent matching. He builds in public from India and just followed to connect with people.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
       "who": "BoboZivkovic",
       "id": "2138967210358100292",
       "followers": 3173,
@@ -240,31 +249,22 @@
       "why": "Under your reply welcoming Dmitry"
     },
     {
-      "who": "RobGuerra90",
-      "id": "2138705993634832592",
-      "followers": 4361,
-      "about": "Asks which tech stack excites you",
-      "say": "Joke about prompts going stale by lunch and name one tool you like. Then ask which one he would keep.",
-      "more": "He says AI moves so fast half his prompts are outdated by lunch, and asked which tech stack excites you. A stack is the set of tools a builder works with.",
-      "why": "Under your Hello X feed intro post"
+      "who": "ryanvonkane",
+      "id": "2138726657896939804",
+      "followers": 1414,
+      "about": "Asks what you are building",
+      "say": "Say what you are building in a line, then ask what he learnt from his 31-day push to $100 a month.",
+      "more": "His last post says he set a goal of $100 of monthly recurring revenue by 2027, stalled at $40 and missed it. He shared the miss openly, which is rare.",
+      "why": "Under your reply to him, 'Pleasure...'"
     },
     {
-      "who": "HixonStudio",
-      "id": "2138661711468953789",
-      "followers": 4086,
-      "about": "Runs AI hackathons, asks your builds",
-      "say": "Ask what the best hackathon build was and when the next one runs. It is a fast way to meet other builders.",
-      "more": "They run AI hackathons at Hackyard and asked whether you have built anything with AI yet. A hackathon is a short event where teams build a project fast.",
-      "why": "Under your Hello X feed intro post"
-    },
-    {
-      "who": "victorfria",
-      "id": "2138645561452417030",
-      "followers": 659,
-      "about": "Asks if you use AI in poker",
-      "say": "Answer on AI and poker in one honest line, then ask if he plays. Poker is an easy way to bond with people.",
-      "more": "Solvers are poker programs that work out the best play. Players train with them, but using one during real online play is banned on most poker sites.",
-      "why": "Under your Hello X feed intro post"
+      "who": "kovdeny",
+      "id": "2138711124401070153",
+      "followers": 336,
+      "about": "Asks how your 2026 wrapped up",
+      "say": "Say how your year ended in a sentence, then ask what he is most looking forward to building in 2027.",
+      "more": "You had just congratulated him on something in his thread, and he replied warmly with a question back. A short honest answer closes the loop nicely.",
+      "why": "Under your reply to him, 'Congrats Denis'"
     }
   ]
 }
