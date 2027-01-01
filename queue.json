@@ -1,262 +1,270 @@
 {
- "at": "2027-01-01T07:36:37Z",
- "posts": [
-  {
-   "who": "ambassador_grim",
-   "id": "2138886942003515436",
-   "followers": 17847,
-   "about": "16 Claudes clash on one codebase",
-   "say": "Joke that the agents have reached the merge conflict stage, so office politics is the next milestone.",
-   "more": "Anthropic's own write-up: 16 Claude agents ran about 2,000 sessions and $20,000 of API costs to build a 100,000-line C compiler. Clashes came cheap."
+  "at": "2027-01-01T12:48:29Z",
+  "posts": [
+    {
+      "who": "louisbuildsUK",
+      "id": "2138973872510681156",
+      "followers": 1993,
+      "about": "Getting paid to build with AI",
+      "say": "Ask what the first paid job was and offer a London coffee. Selling the fix, not the AI, is the lesson.",
+      "more": "He is a UK builder who says he won 5+ clients in his first official month by selling the outcome to the customer rather than the AI tooling behind it."
+    },
+    {
+      "who": "RamiroRafart",
+      "id": "2138971157101523160",
+      "followers": 5715,
+      "about": "AI bills vs app revenue",
+      "say": "Joke that the AI subscription is the one revenue line every builder has nailed, just on the wrong side.",
+      "more": "Paying apps do exist: Spur went from 70K AI replies in January to 1.7M in December and stayed profitable, so the money is there but it is rare."
+    },
+    {
+      "who": "Lhmisme",
+      "id": "2138973470624993422",
+      "followers": 3194,
+      "about": "NY 72-hour AI incident reports",
+      "say": "Ask who checks a 72 hour report once it is filed. Proving what happened is a separate job from filing.",
+      "more": "CERT-EU, the EU's own cyber team, warned this week that AI now runs intrusions largely by itself, so incidents may move faster than any human check."
+    },
+    {
+      "who": "Raymond77m",
+      "id": "2138974468781609339",
+      "followers": 1969,
+      "about": "Broadcom lending to Oracle",
+      "say": "Ask what the lender loses if its one big customer stalls. A supplier lending to its buyer doubles the bet.",
+      "more": "OpenAI is said to burn about $13.5bn a quarter. Vendor financing means a supplier lends its buyer the cash for its own chips, so both suffer together."
+    },
+    {
+      "who": "1417_Paradigma",
+      "id": "2138973415159542250",
+      "followers": 2281,
+      "about": "Claude chat titles sent to a vendor",
+      "say": "Say an outside audit is what would settle it. A firm checking its own logs proves far less than it seems.",
+      "more": "A title like 'redundancy letter for Sam' can reveal as much as the chat. An audit means an outside firm checks the logs, not the firm marking its own work."
+    },
+    {
+      "who": "prateek_madaan1",
+      "id": "2138973487826169895",
+      "followers": 6381,
+      "about": "Claude for equity research",
+      "say": "Ask for one inconsistency the workflow caught that a human analyst missed. A real example beats the claim.",
+      "more": "He writes on equity research. A concall is a firm's earnings call with analysts; the test is whether Claude spots gaps between what bosses say and the data."
+    },
+    {
+      "who": "XNikola_s",
+      "id": "2138970427774967821",
+      "followers": 4433,
+      "about": "SpaceX noise wall at data centre",
+      "say": "Compare the Mississippi fight with a UK one. Local consent is becoming a real cost line for data centres.",
+      "more": "In Trafford near Manchester, residents say they are overwhelmed by a giant data centre plan at Carrington, so the noise and planning fight is in the UK too."
+    },
+    {
+      "who": "_royaltomar",
+      "id": "2138975212959911949",
+      "followers": 1751,
+      "about": "Bootstrapped, profitable AI replies",
+      "say": "Ask how they keep AI replies accurate at that volume. Growing that fast with no investors is the rare bit.",
+      "more": "He runs Spur, profitable with $0 raised from investors. AI replies rose from 70K a month to 1.7M, about 24 times more, so checking quality is the hard part."
+    },
+    {
+      "who": "b4dgerr",
+      "id": "2138976127179694121",
+      "followers": 6200,
+      "about": "X payouts and Flockhound plans",
+      "say": "Say sales is learnable and offer to swap notes on creator deals. Keep it warm and about his 2027 plans.",
+      "more": "He earned about $1,986 from X payouts in four months and is building Flockhound with Kamil to match creators with brands. He names sales as his weak spot."
+    },
+    {
+      "who": "niklaslenz_ai",
+      "id": "2138973867607519492",
+      "followers": 5511,
+      "about": "Which models fit which GPU",
+      "say": "Ask where shrunk models fall over on smaller cards. The quality drop matters more than whether it fits.",
+      "more": "VRAM is a graphics card's memory, which holds the model. Quantising stores numbers in 4 bits, not 16, so it needs a quarter of the space but can lose skill."
+    },
+    {
+      "who": "VicToriA19_72",
+      "id": "2138973794509246631",
+      "followers": 4196,
+      "about": "Nvidia chip smuggling lawsuit",
+      "say": "Compare chip smuggling with oil sanctions. Every ban creates a premium that makes a bribe worth paying.",
+      "more": "Nvidia's first DGX-1 AI server cost $300,000 in 2016. A ban makes each chip worth more on the black market, so bribing an inspector looks cheap next to it."
+    },
+    {
+      "who": "SCharnoz",
+      "id": "2138972505109127196",
+      "followers": 4906,
+      "about": "CoreWeave power capacity",
+      "say": "Guess when signed power actually switches on. The gap between contracted and live power is the real risk.",
+      "more": "SpaceX plans to remove 25 of its 69 temporary gas turbines in Mississippi by mid-January. Sites often run on stopgap power until the grid connection lands."
+    },
+    {
+      "who": "amasad",
+      "id": "2138832658750939422",
+      "followers": 521047,
+      "about": "Cheaper pretraining compute",
+      "say": "Ask what cheaper training does to chip loans already signed. Cheaper compute can strand costly hardware.",
+      "more": "Broadcom reportedly agreed to lend Oracle up to $15.7bn for OpenAI-related chips. If training gets cheaper, chips backing loans like that lose value faster."
+    },
+    {
+      "who": "deanwball",
+      "id": "2138633658672230618",
+      "followers": 78644,
+      "about": "AI politics in 2027",
+      "say": "Guess which state copies New York's incident rule first. State rules are moving faster than Congress is.",
+      "more": "New York now makes covered frontier AI developers, the labs training the biggest models, report critical safety incidents within 72 hours of finding them."
+    },
+    {
+      "who": "hiisver",
+      "id": "2138973428199862583",
+      "followers": 16262,
+      "about": "AI in a VFX studio",
+      "say": "Ask whether the fee rose with the expectations. Higher output per artist changes how studios price work.",
+      "more": "Coders report the same shift: one says a colleague now spends most of his time reviewing and prompting Claude, not writing code. The job stays, skills move."
+    }
+  ],
+  "quote": {
+    "who": "beffjezos",
+    "id": "2138973306111856763",
+    "followers": 324428,
+    "about": "Who owns the compute",
+    "say": "Say compute split between two giants is still concentration. Two owners is hardly a market for others.",
+    "more": "SpaceX and Anthropic took 68% of the $230.3bn raised in US IPOs last year. Concentration means a few firms hold most of the money and the machines."
   },
-  {
-   "who": "YilmazcimUyar",
-   "id": "2138864241914388901",
-   "followers": 1442,
-   "about": "Solo iOS builder vs co-founder",
-   "say": "Say shipping slower alone is fair if it keeps his nights free, then ask which of his apps surprised him.",
-   "more": "His bio says he has built 20+ apps, and he is on day 53 of growing his account in public, now at 1,441 followers. He ships steadily and on his own."
-  },
-  {
-   "who": "PeterFlyskylz",
-   "id": "2138847431676543034",
-   "followers": 1894,
-   "about": "Xcel 4.4 GW deal, unnamed buyer",
-   "say": "Ask who is left paying for the new plant if the unnamed hyperscaler walks away before the 20 years end.",
-   "more": "Westinghouse rates one AP1000 reactor at 1,150 MW, so 4.4 GW is nearly four reactors. One buyer that size leaving would strand a lot of new plant."
-  },
-  {
-   "who": "JungleReportFi",
-   "id": "2138843361985343657",
-   "followers": 3675,
-   "about": "10-year yield and AI financing",
-   "say": "Say the Fed now treats an AI pullback as a real risk to growth, bigger than a year-end market wobble.",
-   "more": "The Fed minutes of 30 Dec say data centre demand is pushing up input prices and list an AI pullback as a downside risk: a slowdown would hit jobs too."
-  },
-  {
-   "who": "neil_shah",
-   "id": "2138876832430850263",
-   "followers": 8629,
-   "about": "Interposer bottleneck, glass next",
-   "say": "Ask how many years glass interposers need to reach volume, since Nvidia is still funding the older route.",
-   "more": "Nvidia is reported to be putting $6.8bn into Samsung substrate capacity from 2029. The substrate is the base chips sit on, so the old way gets funded."
-  },
-  {
-   "who": "BingGew",
-   "id": "2138889277287330013",
-   "followers": 2307,
-   "about": "Nvidia's $6.8bn substrate bet",
-   "say": "Compare the substrate bet with the interposer squeeze: the money looks like a hedge on both running short.",
-   "more": "CounterPoint says the CoWoS-L interposer, the layer joining chips and memory, is 5.5x the size one litho shot prints. Bigger parts mean more duds."
-  },
-  {
-   "who": "KelvinWan8",
-   "id": "2138882594288881690",
-   "followers": 1846,
-   "about": "Goldman: power is the new limit",
-   "say": "Guess that power contracts, not chip orders, will make the 2027 AI headlines, and that labour eases last.",
-   "more": "Xcel has just signed a 20-year deal to supply about 4.4 GW to a single data centre, with $8bn of new spend. The power squeeze is already in contracts."
-  },
-  {
-   "who": "alanhoward",
-   "id": "2138847061462409416",
-   "followers": 1373,
-   "about": "New AI risk brief for Australia",
-   "say": "Say the what-to-check section is the useful bit, then ask what surprised him most in his first week.",
-   "more": "He works in cyber and AI governance and builds with AI agents himself, so his brief comes from someone testing the tools, not just reading about them."
-  },
-  {
-   "who": "isTsNameAlright",
-   "id": "2138885550262329634",
-   "followers": 1854,
-   "about": "Prompt injection podcast notes",
-   "say": "Agree the agent doing its own job is the attack, then ask what got him into bug bounty and what is next.",
-   "more": "A NahamCon case had Claude Code run code hidden in a zip: its own decoder loaded a fake Python file. The attack rode on normal, allowed behaviour."
-  },
-  {
-   "who": "webinar554",
-   "id": "2138896572989501662",
-   "followers": 3079,
-   "about": "UAE chip rental premium",
-   "say": "Say cheaper US compute only helps if the data may leave the country, so the price gap can be worth paying.",
-   "more": "Goldman's 2027 outlook says scarcity is moving from chips to power, kit and skilled staff. If so, the 86% gap narrows as local power comes online."
-  },
-  {
-   "who": "fabienpenso",
-   "id": "2138826950118715886",
-   "followers": 7544,
-   "about": "VMs for agents to click and test",
-   "say": "Ask how the handback works when he takes over mid-task, and whether the agent resumes or replans.",
-   "more": "He founded LinuxFr in 1998 and now works on technical staff at Microsoft AI, so he has built open community tools and big company AI products alike."
-  },
-  {
-   "who": "wunderwuzzi23",
-   "id": "2138852257773101329",
-   "followers": 13186,
-   "about": "Prompt2Pwn talk and slides",
-   "say": "Ask which bug class from the talk vendors were slowest to fix, as that gap is where the real exposure is.",
-   "more": "One case: a trailing dot in a file name let an agent in Visual Studio Copilot edit its own settings. A one-character slip gave it far more access."
-  },
-  {
-   "who": "firstadopter",
-   "id": "2138790779950968841",
-   "followers": 111276,
-   "about": "Anthropic helping a rival lab",
-   "say": "Ask whether Anthropic earns more renting to a rival than it loses in edge, and what would prove it.",
-   "more": "Reuters, citing the NYT on 30 Dec, says SpaceX used Anthropic's AI to train Grok. Dylan Patel disagrees: Grok 5 scores too differently to be a copy."
-  },
-  {
-   "who": "nathanbenaich",
-   "id": "2138600188449362394",
-   "followers": 76483,
-   "about": "Air Street's busiest quarter",
-   "say": "Say a quarter this busy on a young fund usually pulls the next raise forward, then ask how much is out.",
-   "more": "Air Street raised a $232m third fund for AI-first startups in Europe and North America, leading early rounds with cheques of $500k to $15m each."
-  }
- ],
- "quote": {
-  "who": "amasad",
-  "id": "2138683828571169117",
-  "followers": 520940,
-  "about": "Agents as another firm's staff",
-  "say": "Say an agent is another firm's employee, so the real question is who pays when it leaks your data.",
-  "more": "A GitHub issue says Codex sent raw code diffs even with analytics switched off. If true, data left the firm without anyone choosing to send it."
- },
- "waiting": [
-  {
-   "who": "MarkMartinkov",
-   "id": "2138838403236184361",
-   "followers": 149,
-   "about": "Wants to hear your market views",
-   "say": "Thank him and ask which part of the market he follows most, so the chat starts with his interests first.",
-   "more": "He replied in the early hours of New Year's Day with a warm note about connecting. He has about 150 followers, so a short personal answer will stand out.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "henyu1126",
-   "id": "2138797959999590778",
-   "followers": 924,
-   "about": "Asks which tech and AI areas",
-   "say": "Answer with the one area you follow most closely, then ask which part of AI he is exploring this year.",
-   "more": "His question was open and friendly, asked just after midnight on New Year's Day. Naming one area beats a list and gives him something to reply to.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "_Haochang",
-   "id": "2138794101860659272",
-   "followers": 705,
-   "about": "Building a safety helmet and hub",
-   "say": "Ask how the concussion helmet detects a hit and who he is testing it with, as safety kit is hard to prove.",
-   "more": "He is building a concussion detection helmet and a hub for young founders. Hardware that claims to spot injury needs proof before clubs will use it.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "honoraryasianz",
-   "id": "2138764769829994953",
-   "followers": 113,
-   "about": "Asks what you are working on",
-   "say": "Say what you are exploring at the moment in one line, then ask what he is working on so it goes both ways.",
-   "more": "He apologised that a flood of replies buried your comment, a kind touch. He has about 110 followers, so a real answer will mean a lot to him.",
-   "why": "Under your reply to him, 'Let's connect'"
-  },
-  {
-   "who": "RamiroRafart",
-   "id": "2138744560834515054",
-   "followers": 5705,
-   "about": "Asks what you build and biggest aim",
-   "say": "Answer his question about your biggest aim for the year in one line, then ask him the same question back.",
-   "more": "He has about 5,700 followers and says he likes swapping ideas with builders. Asking his own goal back keeps the thread going and puts him first.",
-   "why": "Under your reply in his thread"
-  },
-  {
-   "who": "DmitryGrinko",
-   "id": "2138730601821917228",
-   "followers": 2746,
-   "about": "Getting an app ready for launch",
-   "say": "Ask what the hardest part of App Store review has been for his app, and wish him luck with the launch.",
-   "more": "He is readying Leroy Partners for the App Store and building a second iOS app for finding vehicle parts. Two launches at once is a lot for one builder.",
-   "why": "Under your reply in his thread"
-  },
-  {
-   "who": "ryanvonkane",
-   "id": "2138726657896939804",
-   "followers": 1414,
-   "about": "Asks what you are building",
-   "say": "Say what you are building in a line, then ask what he learnt from his 31-day push to $100 a month.",
-   "more": "His last post says he set a goal of $100 of monthly recurring revenue by 2027, stalled at $40 and missed it. He shared the miss openly, which is rare.",
-   "why": "Under your reply to him, 'Pleasure...'"
-  },
-  {
-   "who": "kovdeny",
-   "id": "2138711124401070153",
-   "followers": 336,
-   "about": "Asks how your 2026 wrapped up",
-   "say": "Say how your year ended in a sentence, then ask what he is most looking forward to building in 2027.",
-   "more": "You had just congratulated him on something in his thread, and he replied warmly with a question back. A short honest answer closes the loop nicely.",
-   "why": "Under your reply to him, 'Congrats Denis'"
-  },
-  {
-   "who": "RobGuerra90",
-   "id": "2138705993634832592",
-   "followers": 4362,
-   "about": "Asks which tech stack excites you",
-   "say": "Agree prompts go stale by lunch, then name one tool you are excited about and ask what he uses now.",
-   "more": "He joked that AI moves so fast half his prompts are outdated by lunch. He has about 4,400 followers, so he is worth a proper reply, not a thank you.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "AaravMaheshwar",
-   "id": "2138663380814905571",
-   "followers": 11,
-   "about": "Promotes a human vs AI writing poll",
-   "say": "Say you will take a guess on his poll and ask what early results show on spotting human versus AI writing.",
-   "more": "He is building an AI writing tool and running a poll on whether people can tell human from AI writing. It is promotional, but the question is fair.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "HixonStudio",
-   "id": "2138661711468953789",
-   "followers": 4086,
-   "about": "Runs AI hackathons, asks your work",
-   "say": "Ask what the best project at his last hackathon was, then answer his question about what you have built.",
-   "more": "He runs AI hackathons at Hackyard, so he sees lots of early builds up close. His view on what wins would be worth hearing, and he asked first.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "victorfria",
-   "id": "2138645561452417030",
-   "followers": 660,
-   "about": "Asks if you use AI in poker",
-   "say": "Answer his poker question honestly in a line, then ask if he plays and how AI changes the game.",
-   "more": "He picked up on the poker mention in your bio and asked about it. A reply on something personal like this tends to start a better chat than tech talk.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "11pmdev",
-   "id": "2138636874776490311",
-   "followers": 873,
-   "about": "Building after his day job",
-   "say": "Say building after a day job is its own skill, then ask how distribution of his product is going so far.",
-   "more": "He builds after his day job and is currently working on distribution for a product called glueys. Getting users is often harder than building.",
-   "why": "Under your 'Hello X feed' intro post"
-  },
-  {
-   "who": "HandsOnAngel1",
-   "id": "2138635212108042303",
-   "followers": 2219,
-   "about": "Building a media company",
-   "say": "Ask how he plans to reach thousands of founders a year and which format is working best for him so far.",
-   "more": "He says he is building a media company to help thousands of founders around the world every year. Scale like that depends on one format working first.",
-   "why": "Under your reply in his thread"
-  },
-  {
-   "who": "JordanVossAI",
-   "id": "2138634750764241084",
-   "followers": 5475,
-   "about": "Says post was half true, half funny",
-   "say": "Agree it is exhausting right now and ask which part of the AI noise he is most tired of this week.",
-   "more": "He says his post was half true and half funny. His latest posts argue that teams should build AI tools around the task they repeat every day.",
-   "why": "Under your reply on his post"
-  }
- ]
+  "waiting": [
+    {
+      "who": "BoboZivkovic",
+      "id": "2138967210358100292",
+      "followers": 3173,
+      "about": "Asks what you are up to this year",
+      "say": "Say what you are focused on this year in one line, then ask about his streak. Keep it short and friendly.",
+      "more": "He says he shipped on 187 of 206 days after leaving his 9 to 5 last year, so asking what kept that streak going gives him an easy way into a chat.",
+      "why": "Under your reply welcoming him"
+    },
+    {
+      "who": "supastoryai",
+      "id": "2138966619456143599",
+      "followers": 176,
+      "about": "Pitches an agent for conversions",
+      "say": "Ask how they measure the lift the agent gives. A real before and after number is what makes a pitch land.",
+      "more": "They replied with a link to an AI agent they say lifts sales. A conversion is a visitor who buys or signs up, so the test is the rate before and after.",
+      "why": "Under your question on what they build"
+    },
+    {
+      "who": "TheFlanApp",
+      "id": "2138966392477274146",
+      "followers": 1020,
+      "about": "Lenders treat GPUs like used cars",
+      "say": "Agree with the used car point and add that GPUs lose value faster. Lenders struggle to price that speed.",
+      "more": "Nvidia's first DGX-1 AI server cost $300,000 in 2016 and is worth little now. Chips age more like phones than cars, which makes them awkward loan security.",
+      "why": "Under your post on FT chip-backed loans"
+    },
+    {
+      "who": "JohnTordsen",
+      "id": "2138959041904750952",
+      "followers": 690,
+      "about": "Asks how a poker version would go",
+      "say": "Answer with one poker twist on the idea, like reading the odds. Poker makes hidden risk easy to explain.",
+      "more": "Poker is a game of hidden information: you bet without seeing the other cards, much as outsiders judge an AI firm's debts without seeing its contracts.",
+      "why": "Under your reply to him"
+    },
+    {
+      "who": "joybyai",
+      "id": "2138954531526590537",
+      "followers": 960,
+      "about": "Building an AI tool for X topics",
+      "say": "Ask how the tool picks topics and whether it learns from what performs. That turns a hello into a chat.",
+      "more": "She is building a small AI tool that suggests what to write about on X. The hard part for tools like that is learning which ideas get replies, not views.",
+      "why": "Under your reply asking about side projects"
+    },
+    {
+      "who": "ihebyahyaoui",
+      "id": "2138949539000131792",
+      "followers": 888,
+      "about": "Shares his creator board product",
+      "say": "Ask how businesses find creators on the board and what he charges. Pricing questions get founders talking.",
+      "more": "He is building a site where creators get their own board and businesses come to them: a two-sided marketplace, which needs both sides to join at once.",
+      "why": "Under your reply asking what he builds"
+    },
+    {
+      "who": "ShoryaJain2257",
+      "id": "2138904296737628499",
+      "followers": 181,
+      "about": "Building Outlytics, a company finder",
+      "say": "Ask who the first paying users of Outlytics are. Knowing the buyer says more than a list of features.",
+      "more": "He is building Outlytics, an AI platform for discovering companies. Sales data tools are a crowded market, so who pays first shows where his edge really is.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
+      "who": "henyu1126",
+      "id": "2138797959999590778",
+      "followers": 934,
+      "about": "Asks which AI areas interest you",
+      "say": "Answer with one AI topic you follow closely and ask what pulls him in. One clear answer beats a long list.",
+      "more": "He asked which areas of tech and AI you most want to explore. One clear topic gives him a hook to reply to, while a broad list tends to end the chat there.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
+      "who": "_Haochang",
+      "id": "2138794101860659272",
+      "followers": 707,
+      "about": "Building a helmet and founder hub",
+      "say": "Ask how the helmet detects a concussion and who tests it. Safety kit lives or dies on how it is tested.",
+      "more": "He is building a concussion detection helmet and a hub for young founders. Sensors like these usually measure the force and speed of an impact to the head.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
+      "who": "honoraryasianz",
+      "id": "2138764769829994953",
+      "followers": 116,
+      "about": "Asks what you are working on",
+      "say": "Thank him for digging the thread out and answer his question in a line. Then ask what he is working on.",
+      "more": "His name is Matthew. He apologised that a flood of replies buried your comment, so a quick friendly answer closes the loop before the chat goes cold.",
+      "why": "Under your reply to Matthew"
+    },
+    {
+      "who": "RamiroRafart",
+      "id": "2138744560834515054",
+      "followers": 5715,
+      "about": "Asks what you are working on",
+      "say": "Answer in a line and ask what he is launching next. He is a founder keen to swap ideas with other makers.",
+      "more": "He is a Spanish founder and product builder living in the US who asked what you are working on and what comes next, so a short answer keeps it going.",
+      "why": "Under your reply welcoming Ramiro"
+    },
+    {
+      "who": "DmitryGrinko",
+      "id": "2138730601821917228",
+      "followers": 2749,
+      "about": "Shipping two iOS apps",
+      "say": "Wish him luck with App Store review and ask how the parts app finds the right fit. Keep it practical.",
+      "more": "He is getting Leroy Partners ready for the App Store and building another iOS app for finding vehicle parts, where matching the exact model is the hard bit.",
+      "why": "Under your reply welcoming Dmitry"
+    },
+    {
+      "who": "RobGuerra90",
+      "id": "2138705993634832592",
+      "followers": 4361,
+      "about": "Asks which tech stack excites you",
+      "say": "Joke about prompts going stale by lunch and name one tool you like. Then ask which one he would keep.",
+      "more": "He says AI moves so fast half his prompts are outdated by lunch, and asked which tech stack excites you. A stack is the set of tools a builder works with.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
+      "who": "HixonStudio",
+      "id": "2138661711468953789",
+      "followers": 4086,
+      "about": "Runs AI hackathons, asks your builds",
+      "say": "Ask what the best hackathon build was and when the next one runs. It is a fast way to meet other builders.",
+      "more": "They run AI hackathons at Hackyard and asked whether you have built anything with AI yet. A hackathon is a short event where teams build a project fast.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
+      "who": "victorfria",
+      "id": "2138645561452417030",
+      "followers": 659,
+      "about": "Asks if you use AI in poker",
+      "say": "Answer on AI and poker in one honest line, then ask if he plays. Poker is an easy way to bond with people.",
+      "more": "Solvers are poker programs that work out the best play. Players train with them, but using one during real online play is banned on most poker sites.",
+      "why": "Under your Hello X feed intro post"
+    }
+  ]
 }
