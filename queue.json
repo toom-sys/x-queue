@@ -1,140 +1,168 @@
 {
-  "at": "2027-01-02T12:43:07Z",
+  "at": "2027-01-02T16:25:46Z",
   "posts": [
     {
       "who": "gloryidibie",
-      "id": "2139293873616912758",
-      "followers": 3062,
-      "about": "Learning AI in depth in 2027",
-      "say": "Ask which item on the list Glory starts with, and suggest the economics of AI as the best first pick.",
-      "more": "Stanford's 2025 AI Index: a top-tier AI query fell from $20 per million tokens in late 2022 to 7 cents by late 2024, about 280 times cheaper in 18 months."
+      "id": "2139385272814997514",
+      "followers": 3079,
+      "about": "Layers of the AI economy",
+      "say": "Ask Glory which layer UriBuild sits in and why he picked it over the crowded app layer everyone chases.",
+      "more": "His bio says he is a technical founder and systems architect building glotechdigitals and UriBuild, writing for independent builders on where AI is going."
     },
     {
-      "who": "Kira13eth",
-      "id": "2139293966646575347",
-      "followers": 2203,
-      "about": "Polymarket bets before Iran strikes",
-      "say": "Ask how Kira tells an insider from a fast reader on-chain, since both look like an early bet in the data.",
-      "more": "One write-up found 62 linked wallets in four clusters that bet about $180,000 before the first reported strike and stood to win about $437,000."
+      "who": "Chloe_XS3",
+      "id": "2139341437204635737",
+      "followers": 1947,
+      "about": "What tech banking is",
+      "say": "Compare it with SVB in March 2023 and ask what she now tells founders about keeping cash at a single bank.",
+      "more": "SVB customers pulled $42bn in one day and queued $100bn more: 81% of its $175bn deposits. Tech banks serve clients who move money together, so runs go fast."
     },
     {
-      "who": "TechTrendsKE",
-      "id": "2139335287163519274",
-      "followers": 6113,
-      "about": "Cyber accumulation risk in Kenya",
-      "say": "Compare it with the 2024 CrowdStrike outage, where one bad update hit thousands of firms at once.",
-      "more": "A published estimate put Fortune 500 losses from that outage at $5.4bn, with only $0.54bn to $1.08bn insured. Most of the hit stayed with the firms."
+      "who": "bleakocean",
+      "id": "2139394536799691009",
+      "followers": 1071,
+      "about": "River-1-Base licence terms",
+      "say": "Ask which licence version most people actually downloaded, since the terms changed twice on release day.",
+      "more": "The licence changed twice on 31 Dec: the 17:29 text forced the River name on any improved model, even unreleased; the 22:41 one only if released outside."
     },
     {
-      "who": "FinanceBureau_",
-      "id": "2139270480691400850",
-      "followers": 1448,
-      "about": "Google data centre bond deal frozen",
-      "say": "Ask if the project can go ahead without the county bonds, or if the bonds were what made it add up.",
-      "more": "The deal was almost $135bn of industrial revenue bonds: the county issues the debt, the company repays it, usually in return for tax breaks."
+      "who": "NorskTemplar",
+      "id": "2139392529237774358",
+      "followers": 1394,
+      "about": "Auditing AI agent access",
+      "say": "Say the monthly check is rarer than it should be, and ask who in a firm should own it as agents multiply.",
+      "more": "An Ory survey found 47% of firms give agents the same or more access than the staff they work with, yet only 12% have bought a tool built to secure agents."
     },
     {
-      "who": "stretchcloud",
-      "id": "2139328854262944030",
-      "followers": 4285,
-      "about": "Anthropic settlement then licensing",
-      "say": "Ask whether about $3,000 a book is now the going rate in licensing talks, now publishers have a price.",
-      "more": "The settlement paid about $3,000 a book across roughly 482,000 works. The first instalment paid out $2,203.56 per work, around 70% of the full award."
+      "who": "Fahrenheit__X",
+      "id": "2139393557634990174",
+      "followers": 9522,
+      "about": "Grok 5 cost per finished task",
+      "say": "Ask how many retries his agent loops needed per finished task, since retries set the real bill, not price.",
+      "more": "Grok 5 beta lists $1 per million input tokens and $3 output under 256k; once a prompt passes 256k, every token costs double. Long agent loops get there."
     },
     {
-      "who": "pvillega",
-      "id": "2139285585550307533",
-      "followers": 1262,
-      "about": "Agent reading bookmarks safely",
-      "say": "Ask what he has tried so far to let an agent read his saved articles safely, and offer a London coffee.",
-      "more": "OWASP puts prompt injection at the top of its 2026 list of AI app risks: hidden text in a page tells the agent to ignore you and do something else."
+      "who": "CassidyAWaters",
+      "id": "2139391277900910726",
+      "followers": 2508,
+      "about": "Big US building moves",
+      "say": "Ask Cassidy which kind of project is growing fastest on his ledger now, power plants or the data centres.",
+      "more": "His bio says he tracks every big build in America: more than 600 projects worth over $3.6 trillion on his Long Haul Ledger, updated as deals land."
     },
     {
-      "who": "niklaslenz_ai",
-      "id": "2139305247080067491",
-      "followers": 5769,
-      "about": "Four weeks into AktorLab",
-      "say": "Ask Niklas which of his home machines earns its keep for AktorLab, and say it would be good to connect.",
-      "more": "His bio says he runs local AI on four DGX Sparks, an M5 Ultra with 256GB, an RTX 5090 and two 5060 Tis, and ranks which models suit the kit you own."
+      "who": "finkrishna",
+      "id": "2139386832467140689",
+      "followers": 1172,
+      "about": "Cyber cost for Indian banks",
+      "say": "Ask whether banks will absorb that cyber cost or pass it on to customers, since it comes off the margin.",
+      "more": "A basis point (bp) is 0.01%, so 10 to 15 bps means 0.10% to 0.15% of assets a year in cyber spend, landing just as credit costs (loan losses) are falling."
     },
     {
-      "who": "AddySein2441",
-      "id": "2139309427639701557",
-      "followers": 1534,
-      "about": "Open weights versus closed flagships",
-      "say": "Push back that open is not one thing: licences differ so much that the label hides who is kept out.",
-      "more": "Meta's Llama licence needs special permission from Meta for any company with over 700 million monthly users. MIT and Apache 2.0 have no such limit."
+      "who": "Walidmaru",
+      "id": "2139390514067575106",
+      "followers": 3039,
+      "about": "How insurance gets sold",
+      "say": "Say he has the buying process right, then ask what got a nutrition student writing on selling to insurers.",
+      "more": "His bio says he is a writer and nutrition student who simplifies complex ideas. Long insurance sales cycles are an unusual topic for him, worth a chat."
     },
     {
-      "who": "Indajity",
-      "id": "2139315782223806887",
-      "followers": 5814,
-      "about": "Competitor becoming customer",
-      "say": "Guess that the TPU deals mean Google ends up selling chip time to its own model rivals by the end of 2027.",
-      "more": "Anthropic agreed access to up to 1 million Google TPUs, worth tens of billions of dollars, with well over a gigawatt of capacity coming online in 2026."
+      "who": "APaperMoonchild",
+      "id": "2139392775414264054",
+      "followers": 1090,
+      "about": "AI finding bugs faster",
+      "say": "Ask whether a patch time of under five days is quick enough when attackers can run the same AI scanners.",
+      "more": "Anthropic's scanner filed 85,077 bug reports, 12,253 high or critical. Maintainers took a median 4.7 days to fix the serious ones, against 6.6 days overall."
     },
     {
-      "who": "prateek_madaan1",
-      "id": "2139284054289862680",
-      "followers": 6391,
-      "about": "Indian banks wary of data centres",
-      "say": "Ask which check bites hardest for the banks, as the tenant's contract length decides who holds the risk.",
-      "more": "Reuters on 4 Dec: lenders in Asia are tightening checks on cash flow, customers and contract tenure, meaning how many years the tenant is locked in."
+      "who": "poxmetax",
+      "id": "2139394090672238670",
+      "followers": 2792,
+      "about": "Record 2026 startup funding",
+      "say": "Guess whether AI's falling share late in the year is the first sign of a cool-off or just smaller deals.",
+      "more": "US startups raised $618.5bn in 2026 against $321.8bn in 2025. But in the last quarter AI's share fell to 63%, down from 80% over the full year."
     },
     {
-      "who": "Kamalkkp20",
-      "id": "2139285587056369810",
-      "followers": 2713,
-      "about": "Johannesburg vs Nigeria data centres",
-      "say": "Ask whether Lagos can catch up, since nearly all of Nigeria's data centres sit in that one city already.",
-      "more": "Intelpoint, Feb 2026: South Africa has 61 data centres and Nigeria has 25, with 21 of those in Lagos. Power supply is the usual limit on building more."
+      "who": "tara__raj",
+      "id": "2139393101017792853",
+      "followers": 3727,
+      "about": "Co-founding Melitra in Boston",
+      "say": "Ask Tara what Multi does that the big workplace AI tools miss, and what made her leave Amazon to build it.",
+      "more": "Her bio says she is co-founder and CTO of Melitra, building Multi, an AI tool for frontier workplaces, after leading engineering at Amazon and Microsoft."
     },
     {
-      "who": "Vikesh_ai",
-      "id": "2139311391131799905",
-      "followers": 1631,
-      "about": "Orbital data centres joke",
-      "say": "Joke that space is a poor place to cool anything, as there is no air to carry heat away from the chips.",
-      "more": "The ISS, the largest thing we cool in orbit, can shed only about 70kW through its radiators. With no air in space, heat leaves only by radiating away."
+      "who": "Adam_Skouad",
+      "id": "2139391265737441631",
+      "followers": 1273,
+      "about": "Saying no to features solo",
+      "say": "Ask Adam which idea he parked that still tempts him, and whether his find-a-customer rule has held since.",
+      "more": "His bio says he founded MentionCatch, which finds high-intent leads on X, Hacker News and Bluesky, and that he builds in public, sharing progress openly."
     },
     {
-      "who": "azeem",
-      "id": "2139303185101603075",
-      "followers": 57481,
-      "about": "Fewer AI pilots, more results",
-      "say": "Ask what proof would show focus is the cause, rather than the winners just having better data already.",
-      "more": "An MIT NANDA report in 2025 found 95% of company investment in generative AI had produced zero return. Critics said its sample was small and narrow."
+      "who": "superalesha",
+      "id": "2139384722874630156",
+      "followers": 51060,
+      "about": "Labs renting SpaceX compute",
+      "say": "Say the renting has already started, and ask who is left with the idle chips if that contract ends early.",
+      "more": "SpaceX rents about 325,000 Nvidia GPUs to Anthropic for $1.25bn a month to May 2029. Its AI arm made 51.9% of SpaceX's Q3 revenue, so one client matters."
     },
     {
-      "who": "amasad",
-      "id": "2139249849329717680",
-      "followers": 521379,
-      "about": "Stewart Brand and AI for everyone",
-      "say": "Ask if AI for everyone depends more on open weights or on price, since cheap access is what spread the PC.",
-      "more": "Brand helped make the personal computer personal, including starting what is believed to be the first online chat room, well before the web existed."
-    },
-    {
-      "who": "rwenzori_",
-      "id": "2139275299317538906",
-      "followers": 21613,
-      "about": "Chip substrate shortages",
-      "say": "Guess substrate caps GPU shipments before power does, and ask who is paying up front for new capacity.",
-      "more": "Forecasts vary: one trade site puts the 2027 ABF substrate gap at 40%, twice Unimicron's 20%. ABF is the insulating film layered inside chip packages."
+      "who": "dorfman_p",
+      "id": "2139387997619409121",
+      "followers": 18796,
+      "about": "Llynfi SMR timeline slipping",
+      "say": "Ask what a realistic first-power date is now, given the consent application can wait until late 2027.",
+      "more": "Last Energy plans up to four 20MW reactors at Llynfi (80MW in all) and has until 10 Dec 2027 to apply for consent. Wales backs new nuclear at two sites now."
     }
   ],
   "quote": {
-    "who": "VraserX",
-    "id": "2139317626937454617",
-    "followers": 24889,
-    "about": "Nvidia's models vs its customers",
-    "say": "Say Nvidia now competes with the labs that are its biggest buyers, and ask how long it can do both.",
-    "more": "Nvidia announced its Nemotron 4 open models on 1 Dec 2026, with a larger Super version due early 2027. Free models cut demand for the labs' paid APIs."
+    "who": "StockSavvyShay",
+    "id": "2139393664271200627",
+    "followers": 468203,
+    "about": "Chips ready before data centres",
+    "say": "Compare the 19GW gap with Colossus 2 and ask which buyers park chips first while they wait for power.",
+    "more": "57GW needed minus 38GW ready leaves 19GW. Musk put Colossus 2 at about 1,246MW, so the shortfall is roughly 15 sites that size, all short of power."
   },
   "waiting": [
     {
+      "who": "oran_ovadia",
+      "id": "2139388327447167323",
+      "followers": 453,
+      "about": "Builds RL environments for agents",
+      "say": "Ask Oran how he turns real production traces into training environments, and which failures matter most.",
+      "more": "He says his stealth AI infra startup builds high-fidelity RL environments from real-world traces, so agents learn from what actually happened in production.",
+      "why": "Under your reply asking what he works on"
+    },
+    {
+      "who": "alexsmest",
+      "id": "2139378666216071507",
+      "followers": 245,
+      "about": "Says good to meet you",
+      "say": "Ask Alex what he is building right now, since he has used AI daily since 2022 and founded something at 21.",
+      "more": "His bio says he is a 21-year-old founder with five years of development experience who has used AI every day since 2022, so he started young and early.",
+      "why": "Under your reply saying let's connect"
+    },
+    {
+      "who": "jasonsuriano",
+      "id": "2139370397783220310",
+      "followers": 2095,
+      "about": "Confirms you are connected",
+      "say": "Ask Jason what AI and data work looks like at Tantus and which project takes most of his time right now.",
+      "more": "His bio says he leads AI and data at Tantus Solutions, is a three-time tech founder and former CEO and CPO, and wrote a book called Office Arcade.",
+      "why": "Under your reply saying great to connect"
+    },
+    {
+      "who": "soonbeomchoi",
+      "id": "2139341423266914474",
+      "followers": 448,
+      "about": "Suggests you connect",
+      "say": "Ask Steven what building the ears for AI agents means in practice, and who his first customers are for it.",
+      "more": "His bio says he is co-founder and CEO of AudAi, which builds the ears for AI agents, meaning audio input they can understand. He is also a metal fan.",
+      "why": "Under your reply saying let's connect"
+    },
+    {
       "who": "saqib_builds",
       "id": "2139341392388440255",
-      "followers": 261,
+      "followers": 271,
       "about": "Economics background in pricing",
       "say": "Ask Saqib which economics idea has been most useful when building Automika. Show interest in his work.",
       "more": "Saqib founded Automika after 12 years in data science. He studied economics and writes about what becomes more valuable as AI makes execution cheaper.",
@@ -143,7 +171,7 @@
     {
       "who": "inferredrules",
       "id": "2139341341486416179",
-      "followers": 203,
+      "followers": 224,
       "about": "Builds energy and car research data",
       "say": "Ask Theo which data is hardest to collect in energy or automotive work, and who uses what he builds.",
       "more": "Theo studied electrical and computer engineering at Illinois and describes himself as a builder and investor. He also runs a separate site he shared.",
@@ -152,16 +180,70 @@
     {
       "who": "jack_startup",
       "id": "2139323822268457317",
-      "followers": 4329,
+      "followers": 4334,
       "about": "Asks what you are working on",
       "say": "Answer in one line on what you are tracking this year, then ask Jack how he keeps his bot team in line.",
       "more": "His bio says he produces and invests in SaaS products and runs his company with one human and 25 AI bots, which is a good hook for a follow-up question.",
       "why": "Under your reply asking what he builds"
     },
     {
+      "who": "EdwinInvesting",
+      "id": "2139318176945225729",
+      "followers": 4757,
+      "about": "Confirms you are connected",
+      "say": "Ask Edwin which Munger habit he finds hardest to stick to, since his feed is built around Munger's ideas.",
+      "more": "His bio says he shares investing wisdom to help build a disciplined process and avoid mistakes, and he posts about Charlie Munger's habits and faith.",
+      "why": "Under your reply saying let's connect"
+    },
+    {
+      "who": "bruno_munhoz",
+      "id": "2139317225039241665",
+      "followers": 1136,
+      "about": "Shares a let's go reply",
+      "say": "Ask Bruno which AI assistant has held up best in daily family life, and where the others let him down.",
+      "more": "His bio says he is a Brazilian dad in South Florida and a burger hunter who tests AI assistants in real life, so he sees how they cope outside the lab.",
+      "why": "Under your reply about growing together"
+    },
+    {
+      "who": "AITestDesk",
+      "id": "2139316654722920849",
+      "followers": 186,
+      "about": "Notes you both play poker",
+      "say": "Ask Charlie which AI tool has surprised him most on real work, and whether any help at the poker table.",
+      "more": "His bio says he runs AI Test Desk, testing AI tools on real work and sharing only what is worth using. He picked up on the poker you both play, a good hook.",
+      "why": "Under your reply to a fellow poker player"
+    },
+    {
+      "who": "prabhalmac",
+      "id": "2139314595840029022",
+      "followers": 4319,
+      "about": "Says hi",
+      "say": "Ask Prabhal what he is building at Mirika Labs and which part of the engineering is hardest right now.",
+      "more": "His bio says he is an AI engineer building at Mirika Labs. He has over 4,000 followers and posts to find people in tech, so a question about his work lands.",
+      "why": "Under your reply saying pleasure to connect"
+    },
+    {
+      "who": "stevengbuilds",
+      "id": "2139311399155163262",
+      "followers": 3757,
+      "about": "Thanks you",
+      "say": "Ask Steve how splitting time between Toronto and Ho Chi Minh City shapes his work and side projects.",
+      "more": "His bio says he works across tech, finance and content, went to a top Canadian business school, and splits his time between Toronto and Ho Chi Minh City.",
+      "why": "Under your reply saying love this"
+    },
+    {
+      "who": "BanjoMousen",
+      "id": "2139273371703751022",
+      "followers": 169,
+      "about": "Returns your greeting",
+      "say": "Ask Soren how he got his first product to paying users, and which of his three he would keep if forced.",
+      "more": "His bio says he is 27 and builds products he would want himself: one at €5,000 annual recurring revenue (ARR), one on agent context, one for Danish users.",
+      "why": "Under your reply saying pleasure to connect"
+    },
+    {
       "who": "shipwithkaii",
       "id": "2139184253980041341",
-      "followers": 1272,
+      "followers": 1270,
       "about": "Studying network security",
       "say": "Ask Kai what got him into network security and whether he is pointing it at AI agents, which is topical.",
       "more": "His bio says he tests AI tools and posts daily breakdowns of agents, prompts and workflows. Agent security is a fast-growing area he could write about.",
@@ -170,101 +252,11 @@
     {
       "who": "ShoshinBoy05",
       "id": "2139141796190187760",
-      "followers": 1429,
+      "followers": 1427,
       "about": "Automations; asks what you're on",
       "say": "Answer his question in a line, then ask Seth which automation he is locking in first and why that one.",
       "more": "His bio says he is on the road to 5,000 followers, trying to build, learn and optimise through AI, and to max out all areas of life. He asked you back.",
       "why": "Under your reply about his mountain photo"
-    },
-    {
-      "who": "caghanyaylagul",
-      "id": "2139128761182302662",
-      "followers": 969,
-      "about": "Shares an X usage growth claim",
-      "say": "Ask whether that jump in time spent on X shows up in his email marketing results, which is his day job.",
-      "more": "His bio says he is founder and CEO of an email marketing and e-commerce growth firm, working across Boston, New York and Istanbul. He replied twice now.",
-      "why": "Under your reply on a turnaround story"
-    },
-    {
-      "who": "thomasdlvra",
-      "id": "2139100402213916769",
-      "followers": 471,
-      "about": "Apps and design work, asks yours",
-      "say": "Answer his question about you in a line, then ask which design job AI has sped up most for his clients.",
-      "more": "Thomas builds SaaS products and apps for companies worldwide and says he is trusted by leading global brands. He says AI is now in his design work.",
-      "why": "Under your reply asking what he is up to"
-    },
-    {
-      "who": "DanielEmprendeX",
-      "id": "2139070328076738797",
-      "followers": 881,
-      "about": "Builds time and finance apps",
-      "say": "Ask what his time management and finance apps do differently, and which one has the most users so far.",
-      "more": "He builds time management and finance apps and posts in Spanish and English. Ask whether he builds for one market first or both at the same time.",
-      "why": "Under your startups and finance connect post"
-    },
-    {
-      "who": "IlyassElamrani",
-      "id": "2139017916796264827",
-      "followers": 218,
-      "about": "Building an ad-page checker",
-      "say": "Ask how ClickCohere spots an ad that no longer matches its page, and who he sees paying for it first.",
-      "more": "ClickCohere checks that Meta ads match the landing page before launch and keeps watching the page after. He also asks what you have been vibe coding.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "GuanZaoAI",
-      "id": "2139005411697328485",
-      "followers": 78,
-      "about": "Asks which AI evals you trust",
-      "say": "Answer with the tests you trust, then ask which benchmark he still rates. His view gives you a comparison.",
-      "more": "An eval is a test set used to score a model. Public ones leak into training data and top out fast, so scores stop telling good models apart quickly.",
-      "why": "Under your reply to Erden on research"
-    },
-    {
-      "who": "Rifle_Blade",
-      "id": "2139001013646352639",
-      "followers": 421,
-      "about": "Building a tool for repetitive work",
-      "say": "Ask which repetitive task his tool finds most often, and what he learned from the first people to try it.",
-      "more": "He is building a tool that aims to find complicated and repetitive tasks people could hand off. Ask who his first users are and what they handed over.",
-      "why": "Under your Hello X feed intro post"
-    },
-    {
-      "who": "erden_xi",
-      "id": "2139000857865941394",
-      "followers": 4925,
-      "about": "Asks what you plan to build next",
-      "say": "Ask what Erden is building himself, then give a short, general answer on what you want to build in 2027.",
-      "more": "He has about 4,900 followers and liked the idea of building a strong team while researching new ideas. Turn it back to him: what is his team working on?",
-      "why": "Under your reply to Erden on research"
-    },
-    {
-      "who": "im_rohan_scott",
-      "id": "2138998215085314414",
-      "followers": 2309,
-      "about": "Lists three apps in progress",
-      "say": "Ask about the app he built for his mum, since that one has a story, and wish him luck with the approval.",
-      "more": "He is working on an X growth tool and an AI staff scheduling tool that is 80% done, and submitted an app for his mum to the store yesterday.",
-      "why": "Under your reply asking what Scott builds"
-    },
-    {
-      "who": "princebuilds__",
-      "id": "2138980537717158148",
-      "followers": 583,
-      "about": "Asks what brought you to tech",
-      "say": "Say what first pulled you towards tech in one plain line, then ask what he is building in India this year.",
-      "more": "Prince founded a startup building AI for hiring, freelancing and talent matching. He builds in public from India and just followed to connect with people.",
-      "why": "Under your Hello X feed intro post"
-    },
-    {
-      "who": "BoboZivkovic",
-      "id": "2138967210358100292",
-      "followers": 3197,
-      "about": "Asks what you are up to this year",
-      "say": "Give a one-line general answer on what you're focused on this year, then ask Bobo what he is up to.",
-      "more": "He has about 3,200 followers and opened with a warm happy new year. A question back about his own plans keeps the chat going rather than ending it.",
-      "why": "Under your reply welcoming Bobo"
     }
   ]
 }
