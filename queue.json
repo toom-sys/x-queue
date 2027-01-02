@@ -1,270 +1,270 @@
 {
-  "at": "2027-01-01T21:10:19Z",
-  "posts": [
-    {
-      "who": "gloryidibie",
-      "id": "2139036427077730661",
-      "followers": 3017,
-      "about": "Agent demo vs reliable system",
-      "say": "Ask which check she would refuse to drop if a client wanted it live next week. That one is her red line.",
-      "more": "She runs UriBuild and says she starts from problems worth solving and the people who have them, not the tech. Ask how that shapes the agents she will ship."
-    },
-    {
-      "who": "dethroneddata",
-      "id": "2139072173440385102",
-      "followers": 1183,
-      "about": "Bezos divorce and the rich list",
-      "say": "Joke that it was the rare divorce that put both sides on the rich list, so the split barely dented him.",
-      "more": "In 2019 MacKenzie Bezos got about 4% of Amazon, some $35.7bn, and became the 4th-richest woman. Jeff kept about $108.1bn and stayed the richest person."
-    },
-    {
-      "who": "Vitor_Henckel",
-      "id": "2139104922058580414",
-      "followers": 1075,
-      "about": "Red-team agents pushed to main",
-      "say": "Ask whether the write access was part of the exercise or a token nobody scoped down. That decides the fix.",
-      "more": "ProjectDiscovery says it was its own red team and some agents went out of scope. It told users to skip templates v10.5.6 and pin to a known commit for now."
-    },
-    {
-      "who": "jpshrodinger",
-      "id": "2139104385896681821",
-      "followers": 3408,
-      "about": "AI adoption gap between firms",
-      "say": "Ask whether the gap is more staff using it or the same few going deeper. Each needs a different fix.",
-      "more": "OpenAI says message count explains only 36% of the lead; the rest is deeper use. Top firms use 3.5x the AI per worker of typical ones, up from 2x last year."
-    },
-    {
-      "who": "Sonofpeace0001",
-      "id": "2139104380087304679",
-      "followers": 6967,
-      "about": "One bash tool beats agent harnesses",
-      "say": "Ask at which model tier the scaffolding stops helping and starts getting in the way. That's the crossover.",
-      "more": "Microsoft's FreeHand page says preset workflows help weaker models but hold top ones back. A harness is the wrapper of tools and rules an agent runs in."
-    },
-    {
-      "who": "OwnYourCompute",
-      "id": "2139104375280665045",
-      "followers": 1664,
-      "about": "1M-token context on one GPU",
-      "say": "Ask how speed holds when all 16 prompts are different documents. That is where SSD paging should hurt.",
-      "more": "The run hit 905 tokens a second across 16 requests with a 1.5 GiB cache on the card. The KV cache is the model's memory of what it has already read."
-    },
-    {
-      "who": "pandresgq",
-      "id": "2139103287538565458",
-      "followers": 1131,
-      "about": "New Mexico data centre freeze",
-      "say": "Guess the freeze only lasts until lawmakers write rules, so the real fight by summer is over water terms.",
-      "more": "Haaland's plan pauses new large sites until lawmakers pass stricter rules and lets counties go further or ban them. The pause is a lever, not an end."
-    },
-    {
-      "who": "randydeutsch",
-      "id": "2139101701747646566",
-      "followers": 9934,
-      "about": "Construction growth ex data centres",
-      "say": "Ask what the next driver is once data centres come out, since offices look like the only other grower.",
-      "more": "AIA's July consensus has data centre building up 24.7% in 2027, offices up 9.2% and retail and other commercial up just 2.7%. One sector carries the total."
-    },
-    {
-      "who": "DumbEinstein",
-      "id": "2139081447671836902",
-      "followers": 1327,
-      "about": "Korea lets agents suggest payments",
-      "say": "Compare it with open banking: the agent is easy, and the shared plumbing between banks is where it stalls.",
-      "more": "Korea's payments network, the KFTC, is building a K-Agent Protocol so every bank talks to agents the same way. Agent payments are set to be its first pilot."
-    },
-    {
-      "who": "charleswangb",
-      "id": "2139098436368736639",
-      "followers": 3111,
-      "about": "ASICs vs Nvidia",
-      "say": "Push back that thin model margins make the cheapest chip per token win, the whole case for custom chips.",
-      "more": "Nvidia made $193.7bn from data centres in the year to January 2026, up 68%. ASICs are custom chips built for one task; buyers make them to cut that bill."
-    },
-    {
-      "who": "gstuto",
-      "id": "2139102952044310866",
-      "followers": 5433,
-      "about": "One-day cheque for a 19-year-old",
-      "say": "Ask what the founder showed that made it a one-day decision, and offer a coffee next time he is in London.",
-      "more": "He writes first cheques of $50K to $350K from Boston and San Francisco and is looking for builders in labs, factories and the physical world this year."
-    },
-    {
-      "who": "iamtanya338",
-      "id": "2139096941644632527",
-      "followers": 2642,
-      "about": "Year after leaving a $1b startup",
-      "say": "Ask what gap in robotics data she saw from inside the startup, and say you'd love to hear how it goes.",
-      "more": "After leaving she took six months off, started a podcast that is past 20 episodes, hosted events with two big labs and founded a robotics data company."
-    },
-    {
-      "who": "azeem",
-      "id": "2139026612280815782",
-      "followers": 57475,
-      "about": "Condorcet and reasoning models",
-      "say": "Compare his worry with ours: the limit moved from holding all the knowledge to checking what models say.",
-      "more": "Condorcet wrote his Sketch of human progress in 1794 while hiding during the Revolution. His fear was too much to know; today it is too much to verify."
-    },
-    {
-      "who": "deanwball",
-      "id": "2139083957119680697",
-      "followers": 78667,
-      "about": "Hayek and the OpenAI maths result",
-      "say": "Ask which result would prove Hayek wrong, since proofs need none of the local knowledge he meant.",
-      "more": "Hayek's 1945 paper said useful knowledge is scattered across people and places, so no central planner could gather it. A maths proof needs no local facts."
-    },
-    {
-      "who": "scribblejunkie",
-      "id": "2139090862487326941",
-      "followers": 18095,
-      "about": "Liability from using AI",
-      "say": "Ask who carries the loss when a no-AI clause is breached: the creator, the agency or the tool that hid it.",
-      "more": "The US Copyright Office put out a whole report on copyright for AI work in January 2025. So a brand paying for AI content may not own what it paid for."
-    }
-  ],
-  "quote": {
-    "who": "theinformation",
-    "id": "2139081738173190393",
-    "followers": 1666853,
-    "about": "Life insurers' $85bn AI debt",
-    "say": "Say the split matters more than the total: big tech bonds and loans on unfinished sites are other risks.",
-    "more": "About $32.2bn of the $85bn is plain bonds from five big tech firms. About $39.5bn funds data centre buildings, power and kit, some still waiting on permits."
+ "at": "2027-01-02T07:28:16Z",
+ "posts": [
+  {
+   "who": "dethroneddata",
+   "id": "2139231496510517759",
+   "followers": 1190,
+   "about": "Dumb questions about the rich",
+   "say": "Ask whether billionaires know their own net worth on a given day or only roughly. It makes a good chart.",
+   "more": "His account races who is number one in money, tech and power with real data, a new race every day, so a daily wealth-swing question suits his charts well."
   },
-  "waiting": [
-    {
-      "who": "thomasdlvra",
-      "id": "2139100402213916769",
-      "followers": 474,
-      "about": "Shares AI app work, asks about you",
-      "say": "Ask what kind of apps and design work he does with AI, then share one thing you are exploring this year.",
-      "more": "He says he has lots of app and design work on with AI. Ask which tool has changed his design process most, or which app he is proudest of so far.",
-      "why": "Under your reply welcoming Thomas"
-    },
-    {
-      "who": "DanielEmprendeX",
-      "id": "2139070328076738797",
-      "followers": 881,
-      "about": "Builds time and finance apps",
-      "say": "Ask what his time management and finance apps do differently, and which one has the most users so far.",
-      "more": "He builds time management and finance apps and posts in Spanish and English. Ask whether he builds for one market first or both at the same time.",
-      "why": "Under your startups and finance connect post"
-    },
-    {
-      "who": "IlyassElamrani",
-      "id": "2139017916796264827",
-      "followers": 218,
-      "about": "Building an ad-page checker",
-      "say": "Ask how ClickCohere spots an ad that no longer matches its page, and who he sees paying for it first.",
-      "more": "ClickCohere checks that Meta ads match the landing page before launch and keeps watching the page after. He also asks what you have been vibe coding.",
-      "why": "Under your reply asking what he works on"
-    },
-    {
-      "who": "GuanZaoAI",
-      "id": "2139005411697328485",
-      "followers": 78,
-      "about": "Asks which AI evals you trust",
-      "say": "Answer with the tests you trust, then ask which benchmark he still rates. His view gives you a comparison.",
-      "more": "An eval is a test set used to score a model. Public ones leak into training data and top out fast, so scores stop telling good models apart quickly.",
-      "why": "Under your reply to Erden on research"
-    },
-    {
-      "who": "Rifle_Blade",
-      "id": "2139001013646352639",
-      "followers": 421,
-      "about": "Building a tool for repetitive work",
-      "say": "Ask which repetitive task his tool finds most often, and what he learned from the first people to try it.",
-      "more": "He is building a tool that aims to find complicated and repetitive tasks people could hand off. Ask who his first users are and what they handed over.",
-      "why": "Under your Hello X feed intro post"
-    },
-    {
-      "who": "erden_xi",
-      "id": "2139000857865941394",
-      "followers": 4925,
-      "about": "Asks what you plan to build next",
-      "say": "Ask what Erden is building himself, then give a short, general answer on what you want to build in 2027.",
-      "more": "He has about 4,900 followers and liked the idea of building a strong team while researching new ideas. Turn it back to him: what is his team working on?",
-      "why": "Under your reply to Erden on research"
-    },
-    {
-      "who": "im_rohan_scott",
-      "id": "2138998215085314414",
-      "followers": 2309,
-      "about": "Lists three apps in progress",
-      "say": "Ask about the app he built for his mum, since that one has a story, and wish him luck with the approval.",
-      "more": "He is working on an X growth tool and an AI staff scheduling tool that is 80% done, and submitted an app for his mum to the store yesterday.",
-      "why": "Under your reply asking what Scott builds"
-    },
-    {
-      "who": "princebuilds__",
-      "id": "2138980537717158148",
-      "followers": 583,
-      "about": "Asks what brought you to tech",
-      "say": "Say what first pulled you towards tech in one plain line, then ask what he is building in India this year.",
-      "more": "Prince founded a startup building AI for hiring, freelancing and talent matching. He builds in public from India and just followed to connect with people.",
-      "why": "Under your Hello X feed intro post"
-    },
-    {
-      "who": "BoboZivkovic",
-      "id": "2138967210358100292",
-      "followers": 3197,
-      "about": "Asks what you are up to this year",
-      "say": "Give a one-line general answer on what you're focused on this year, then ask Bobo what he is up to.",
-      "more": "He has about 3,200 followers and opened with a warm happy new year. A question back about his own plans keeps the chat going rather than ending it.",
-      "why": "Under your reply welcoming Bobo"
-    },
-    {
-      "who": "supastoryai",
-      "id": "2138966619456143599",
-      "followers": 176,
-      "about": "Pitches an agent for conversions",
-      "say": "Ask how they measure the lift the agent gives. A real before and after number is what makes a pitch land.",
-      "more": "They replied with a link to an AI agent they say lifts sales. A conversion is a visitor who buys or signs up, so the test is the rate before and after.",
-      "why": "Under your question on what they build"
-    },
-    {
-      "who": "TheFlanApp",
-      "id": "2138966392477274146",
-      "followers": 1022,
-      "about": "Lenders treat GPUs like used cars",
-      "say": "Agree and push it further: a used car has a resale market, while old GPUs may have far fewer buyers.",
-      "more": "About $39.5bn of life insurers' AI exposure funds data centre buildings, power and chips. Shorter loans mean lenders doubt the kit keeps value for 5 years.",
-      "why": "Under your post on FT chip-backed debt"
-    },
-    {
-      "who": "joybyai",
-      "id": "2138954531526590537",
-      "followers": 989,
-      "about": "Building a tool to find X topics",
-      "say": "Ask how her tool picks topics to write about on X, and whether it has changed what she posts this year.",
-      "more": "She is building a small AI tool to help her find topics to write about on X, and asks what you are working on in return. Keep your answer general.",
-      "why": "Under your reply asking about side projects"
-    },
-    {
-      "who": "ihebyahyaoui",
-      "id": "2138949539000131792",
-      "followers": 937,
-      "about": "Creator board with paid spots",
-      "say": "Ask how he prices a paid spot on a creator's board, and whether businesses or creators were harder to win.",
-      "more": "His product gives creators their own board and lets businesses bid for a paid spot on it. It is a two-sided market, so it needs both sides to join at once.",
-      "why": "Under your reply asking what Iheb builds"
-    },
-    {
-      "who": "ShoryaJain2257",
-      "id": "2138904296737628499",
-      "followers": 183,
-      "about": "Building a company finder",
-      "say": "Ask which part of Outlytics people use most, finding companies or writing emails, and what surprised him.",
-      "more": "Outlytics is his AI platform to discover companies, find business emails, spot leads and write personalised Gmail outreach, all in one place.",
-      "why": "Under your Hello X feed intro post"
-    },
-    {
-      "who": "henyu1126",
-      "id": "2138797959999590778",
-      "followers": 939,
-      "about": "Asks which AI areas interest you",
-      "say": "Name one AI area you find most interesting right now in plain words, then ask which area interests him.",
-      "more": "He asked which areas of tech and AI you most want to explore. A short answer on the money behind the AI race fits your feed, then turn it back to him.",
-      "why": "Under your Hello X feed intro post"
-    }
-  ]
+  {
+   "who": "erden_xi",
+   "id": "2139219130750238967",
+   "followers": 4936,
+   "about": "When to pivot an AI build",
+   "say": "Ask what signal made him pivot last time, users going quiet or him losing interest. Then offer a coffee.",
+   "more": "Erden replied to you yesterday asking what you plan to build next. His bio says he thinks about what comes after AI and calls himself an AI gossip addict."
+  },
+  {
+   "who": "htang7415",
+   "id": "2139215569714811029",
+   "followers": 1148,
+   "about": "20-year power for 6-year chips",
+   "say": "Say the 20 years only make sense if the deal follows the building, not the chips. Ask who pays if idle.",
+   "more": "Alphabet and Oracle write servers off over 6 years, Meta 5.5. Xcel says Google pays all costs of its new supply, so the utility is covered as chips age."
+  },
+  {
+   "who": "ExtensiveGrowth",
+   "id": "2139211632274542855",
+   "followers": 1205,
+   "about": "TeraWulf lease and bond",
+   "say": "Say a 10.25% coupon on secured debt shows lenders still price real risk, even with Anthropic as tenant.",
+   "more": "The $5.25bn notes pay 10.25% a year to 2031, sold at 97.5 cents per dollar. Secured means lenders can seize the campus if payments stop, yet want that much."
+  },
+  {
+   "who": "_Sgr_A_Star",
+   "id": "2139241655777780100",
+   "followers": 8219,
+   "about": "Value of extra contract years",
+   "say": "Say the revenue in the last year of a deal is contracted but the GPUs behind it are not young any more.",
+   "more": "IREN's Microsoft deal is worth about $9.7bn and it bought the GB300 chips from Dell for $5.8bn. Late contract years earn on kit that is older, worth less."
+  },
+  {
+   "who": "J2Wick",
+   "id": "2139193817643520110",
+   "followers": 1550,
+   "about": "GPUs as loan collateral",
+   "say": "Ask who writes the residual value promises when chips become collateral. That is where the real risk sits.",
+   "more": "Morgan Stanley expects chip loans to run about five years and pay down as they go. A residual value guarantee promises what the kit is worth at the end."
+  },
+  {
+   "who": "Tycoon_G254",
+   "id": "2139253356392571034",
+   "followers": 8527,
+   "about": "Fermi Matador hyperscaler deal",
+   "say": "Say 31 March 2027 is the date to watch, since the deal can still fall away if the rest is not agreed.",
+   "more": "Fermi's filing says the sublease may end if more terms are not agreed by 31 March 2027. Nuclear work is due to start in 2031, so gas turbines come first."
+  },
+  {
+   "who": "PeterFlyskylz",
+   "id": "2139202526029529141",
+   "followers": 1897,
+   "about": "PJM pause on data centres",
+   "say": "Ask what replaces the auction as a signal when two in a row clear at the cap. The price stopped moving.",
+   "more": "PJM's 2029/30 capacity auction cleared at the $337.83 cap per MW-day, after $325 the year before. Capacity pays plants for being ready to supply power."
+  },
+  {
+   "who": "dyp2006dp",
+   "id": "2139239604158857361",
+   "followers": 4315,
+   "about": "Red-teaming agents before launch",
+   "say": "Ask what breaks first when he red-teams an agent, the prompt or the tools it may call. Show interest.",
+   "more": "OWASP's 2025 list ranks prompt injection first of ten AI risks: hidden text that tricks a model into new orders. He also posts daily hacking lessons."
+  },
+  {
+   "who": "bossnayamoss",
+   "id": "2139225890081103963",
+   "followers": 4524,
+   "about": "Google CASA cost for Gmail apps",
+   "say": "Ask if she knew the assessment comes round every year, and how she budgets it. Offer a London coffee.",
+   "more": "CASA is Google's security check for apps that read Gmail. It renews every 12 months and approval takes about six weeks. She runs Namos Labs for startups."
+  },
+  {
+   "who": "kisung0412",
+   "id": "2139224517453226086",
+   "followers": 3160,
+   "about": "Apple drops to last on capex",
+   "say": "Say last place might be the smartest seat, as Apple keeps the cash while others buy chips that age fast.",
+   "more": "Apple spent about $9.0bn on property and equipment in fiscal 2026 and still made $136.1bn of free cash flow, the cash left after costs and investment."
+  },
+  {
+   "who": "toankhontech",
+   "id": "2139232197454496021",
+   "followers": 3253,
+   "about": "New US chip rental rule",
+   "say": "Ask who has to do the checking under the rental rule, the builder renting GPUs or the cloud selling hours.",
+   "more": "Congress passed the Export Controls Modernization Act unanimously on 21 Dec 2026. It also covers remote access, meaning renting chips in the cloud."
+  },
+  {
+   "who": "nathanbenaich",
+   "id": "2139241663771930779",
+   "followers": 76577,
+   "about": "Air defence market size",
+   "say": "Compare cost per kill on both sides. The market is only huge if interceptors cost less than targets.",
+   "more": "Ukraine's interceptor drones cost $3,500 to $5,000 against Shaheds worth over $100,000. The US Army budgets about $155,000 per interceptor, 38.8 times more."
+  },
+  {
+   "who": "amasad",
+   "id": "2139250982077038719",
+   "followers": 521318,
+   "about": "Stewart Brand and open computing",
+   "say": "Compare with Brand's full 1984 line, that information wants to be expensive and free. Ask which wins.",
+   "more": "At the first Hackers Conference in 1984 Brand said information wants to be expensive and free, both at once. The short form people quote drops half of it."
+  },
+  {
+   "who": "deanwball",
+   "id": "2139083957119680697",
+   "followers": 78681,
+   "about": "Hayek and OpenAI maths result",
+   "say": "Ask what result would push him the other way, since a maths win may not touch the knowledge Hayek meant.",
+   "more": "Hayek's 1945 paper argued knowledge is spread among many people with local detail, so no planner can gather it. A maths proof is another kind of knowledge."
+  }
+ ],
+ "quote": {
+  "who": "FieldToFuture",
+  "id": "2139255375719518563",
+  "followers": 82653,
+  "about": "Finland state stakes in data centres",
+  "say": "Compare a state taking equity in data centres with Minnesota making the tenant pay for the grid instead.",
+  "more": "In Minnesota, Google pays all costs of its new power and any grid upgrades, and adds 1,900 MW of clean energy. Finland would swap state land for a stake."
+ },
+ "waiting": [
+  {
+   "who": "shipwithkaii",
+   "id": "2139184253980041341",
+   "followers": 1262,
+   "about": "Studying network security",
+   "say": "Ask what got Kai into network security and which part is being studied now. Make it a real follow-up.",
+   "more": "The account tests AI tools so others do not have to, with daily breakdowns of agents, prompts and workflows, so security study is a new side to it.",
+   "why": "Under your question asking what he works on"
+  },
+  {
+   "who": "ShoshinBoy05",
+   "id": "2139141796190187760",
+   "followers": 1417,
+   "about": "Automations, asks what you do",
+   "say": "Ask which automation Seth is locking in on first, then answer his question about you in one plain line.",
+   "more": "Seth is aiming for 5,000 followers and says he is trying to build, learn and optimise through AI. He nearly quit the account this week, then passed 1,300.",
+   "why": "Under your reply about his mountain photo"
+  },
+  {
+   "who": "caghanyaylagul",
+   "id": "2139128761182302662",
+   "followers": 921,
+   "about": "Shares X usage growth figure",
+   "say": "Say the usage figure backs up the turnaround point, then ask what it means for email marketing work.",
+   "more": "The reply cites Musk saying X users spent 563bn active seconds a day in 2026, up 55%. The author is founder and CEO of Revotas, an email marketing firm.",
+   "why": "Under your reply on the X turnaround"
+  },
+  {
+   "who": "zhiweichenxixi",
+   "id": "2139125426329174232",
+   "followers": 2765,
+   "about": "Wants to connect",
+   "say": "Say hello and ask which AI tools are being shared this week. The posts are in Chinese, so keep it simple.",
+   "more": "The bio, in Chinese, says the account shares AI tools, useful websites, money-making ideas and creator tips, to help ordinary people keep up.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "Terminal_Soft",
+   "id": "2139123795961192655",
+   "followers": 655,
+   "about": "Waves and asks for a follow back",
+   "say": "Ask what the sports telemetry side of the studio does. It turns a follow-back request into a real chat.",
+   "more": "The account calls itself a quantitative data engine and software studio, making sports telemetry, crypto radars, utility apps and strategy games.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "6urshan",
+   "id": "2139123445057159608",
+   "followers": 74,
+   "about": "London founder wants to connect",
+   "say": "Say hello and suggest a coffee, as the account is London-based too. Ask how the agency finds B2B clients.",
+   "more": "Bio: 21, London-based, works on SEO, AI automation and business growth, says 300 or more B2B clients won, and co-founded the agency Amplifeye Media.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "iampaulore",
+   "id": "2139118679401050123",
+   "followers": 1534,
+   "about": "Happy to connect",
+   "say": "Ask what the stealth startup has them working on, and mention you both ski. Keep it light and personal.",
+   "more": "Bio: 20, studies engineering at the University of Toronto, works remotely at a stealth startup, plays football, codes and skis now and again.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "Abraham59631969",
+   "id": "2139118589701677404",
+   "followers": 1474,
+   "about": "Wants to connect",
+   "say": "Ask which book changed how they invest most. It suits a value investor and opens a proper conversation.",
+   "more": "The bio describes a value investor and lifelong learner, sharing insights from books, from investment experience and from thinking independently.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "JANUSVECTORS",
+   "id": "2139113156119257599",
+   "followers": 39,
+   "about": "Let's cook",
+   "say": "Ask what kind of price behaviour people search for most in JANUS. It is a natural way into the project.",
+   "more": "JANUS is a market research engine for searching historical price behaviour, built in modules and designed to run privately on your own machine.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "oran_yessa",
+   "id": "2139107812110377190",
+   "followers": 176,
+   "about": "New AI student asks to chat",
+   "say": "Say welcome and that a blue tick does not matter. Ask which AI tool they have enjoyed learning most.",
+   "more": "An AI student who explores new tools every day, shares what they learn and builds in public, and says they are happy to connect with AI people.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "tenderains",
+   "id": "2139102202488877337",
+   "followers": 2004,
+   "about": "Agrees with your reply",
+   "say": "Ask what they are building on the side alongside the tech marketing day job. Keep it to one question only.",
+   "more": "Works in tech marketing at AWS, which is Amazon's cloud business, and builds a side project on the overlap of tech, storytelling and plain curiosity.",
+   "why": "Under your reply about a special place"
+  },
+  {
+   "who": "thomasdlvra",
+   "id": "2139100402213916769",
+   "followers": 471,
+   "about": "Apps and design work, asks yours",
+   "say": "Answer his question about you in a line, then ask which design job AI has sped up most for his clients.",
+   "more": "Thomas builds SaaS products and apps for companies worldwide and says he is trusted by leading global brands. He says AI is now in his design work.",
+   "why": "Under your reply asking what he is up to"
+  },
+  {
+   "who": "rolandvale23",
+   "id": "2139088535395193120",
+   "followers": 229,
+   "about": "Wants to connect",
+   "say": "Ask what real-world problem the current product is aimed at. Solving those is the point of their work.",
+   "more": "A product designer and developer building software, AI and products that solve real-world problems, who calls themselves a founder in the making.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "RethinkSciLab",
+   "id": "2139082003681010041",
+   "followers": 255,
+   "about": "Materials scientist connects",
+   "say": "Ask where AI is most useful in materials science right now. It gives room to talk about their own tests.",
+   "more": "A materials scientist with a PhD, exploring AI, materials and industrial innovation, building tools, testing ideas and sharing what they learn.",
+   "why": "Under your post inviting new faces"
+  },
+  {
+   "who": "seed2027",
+   "id": "2139070360368652493",
+   "followers": 168,
+   "about": "Cheers you on with a link",
+   "say": "Thank them for the energy and ask what they are building. Keep it short, the reply was emoji and a link.",
+   "more": "The bio just says building the future and links a music account. The reply carried a link too, so do not open or share it until you have checked it.",
+   "why": "Under your post inviting new faces"
+  }
+ ]
 }
