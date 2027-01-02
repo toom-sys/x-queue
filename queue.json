@@ -133,33 +133,6 @@
       "why": "Under your reply asking what he works on"
     },
     {
-      "who": "alexsmest",
-      "id": "2139378666216071507",
-      "followers": 245,
-      "about": "Says good to meet you",
-      "say": "Ask Alex what he is building right now, since he has used AI daily since 2022 and founded something at 21.",
-      "more": "His bio says he is a 21-year-old founder with five years of development experience who has used AI every day since 2022, so he started young and early.",
-      "why": "Under your reply saying let's connect"
-    },
-    {
-      "who": "jasonsuriano",
-      "id": "2139370397783220310",
-      "followers": 2095,
-      "about": "Confirms you are connected",
-      "say": "Ask Jason what AI and data work looks like at Tantus and which project takes most of his time right now.",
-      "more": "His bio says he leads AI and data at Tantus Solutions, is a three-time tech founder and former CEO and CPO, and wrote a book called Office Arcade.",
-      "why": "Under your reply saying great to connect"
-    },
-    {
-      "who": "soonbeomchoi",
-      "id": "2139341423266914474",
-      "followers": 448,
-      "about": "Suggests you connect",
-      "say": "Ask Steven what building the ears for AI agents means in practice, and who his first customers are for it.",
-      "more": "His bio says he is co-founder and CEO of AudAi, which builds the ears for AI agents, meaning audio input they can understand. He is also a metal fan.",
-      "why": "Under your reply saying let's connect"
-    },
-    {
       "who": "saqib_builds",
       "id": "2139341392388440255",
       "followers": 271,
@@ -187,60 +160,6 @@
       "why": "Under your reply asking what he builds"
     },
     {
-      "who": "EdwinInvesting",
-      "id": "2139318176945225729",
-      "followers": 4757,
-      "about": "Confirms you are connected",
-      "say": "Ask Edwin which Munger habit he finds hardest to stick to, since his feed is built around Munger's ideas.",
-      "more": "His bio says he shares investing wisdom to help build a disciplined process and avoid mistakes, and he posts about Charlie Munger's habits and faith.",
-      "why": "Under your reply saying let's connect"
-    },
-    {
-      "who": "bruno_munhoz",
-      "id": "2139317225039241665",
-      "followers": 1136,
-      "about": "Shares a let's go reply",
-      "say": "Ask Bruno which AI assistant has held up best in daily family life, and where the others let him down.",
-      "more": "His bio says he is a Brazilian dad in South Florida and a burger hunter who tests AI assistants in real life, so he sees how they cope outside the lab.",
-      "why": "Under your reply about growing together"
-    },
-    {
-      "who": "AITestDesk",
-      "id": "2139316654722920849",
-      "followers": 186,
-      "about": "Notes you both play poker",
-      "say": "Ask Charlie which AI tool has surprised him most on real work, and whether any help at the poker table.",
-      "more": "His bio says he runs AI Test Desk, testing AI tools on real work and sharing only what is worth using. He picked up on the poker you both play, a good hook.",
-      "why": "Under your reply to a fellow poker player"
-    },
-    {
-      "who": "prabhalmac",
-      "id": "2139314595840029022",
-      "followers": 4319,
-      "about": "Says hi",
-      "say": "Ask Prabhal what he is building at Mirika Labs and which part of the engineering is hardest right now.",
-      "more": "His bio says he is an AI engineer building at Mirika Labs. He has over 4,000 followers and posts to find people in tech, so a question about his work lands.",
-      "why": "Under your reply saying pleasure to connect"
-    },
-    {
-      "who": "stevengbuilds",
-      "id": "2139311399155163262",
-      "followers": 3757,
-      "about": "Thanks you",
-      "say": "Ask Steve how splitting time between Toronto and Ho Chi Minh City shapes his work and side projects.",
-      "more": "His bio says he works across tech, finance and content, went to a top Canadian business school, and splits his time between Toronto and Ho Chi Minh City.",
-      "why": "Under your reply saying love this"
-    },
-    {
-      "who": "BanjoMousen",
-      "id": "2139273371703751022",
-      "followers": 169,
-      "about": "Returns your greeting",
-      "say": "Ask Soren how he got his first product to paying users, and which of his three he would keep if forced.",
-      "more": "His bio says he is 27 and builds products he would want himself: one at €5,000 annual recurring revenue (ARR), one on agent context, one for Danish users.",
-      "why": "Under your reply saying pleasure to connect"
-    },
-    {
       "who": "shipwithkaii",
       "id": "2139184253980041341",
       "followers": 1270,
@@ -257,6 +176,87 @@
       "say": "Answer his question in a line, then ask Seth which automation he is locking in first and why that one.",
       "more": "His bio says he is on the road to 5,000 followers, trying to build, learn and optimise through AI, and to max out all areas of life. He asked you back.",
       "why": "Under your reply about his mountain photo"
+    },
+    {
+      "who": "caghanyaylagul",
+      "id": "2139128761182302662",
+      "followers": 969,
+      "about": "Shares an X usage growth claim",
+      "say": "Ask whether that jump in time spent on X shows up in his email marketing results, which is his day job.",
+      "more": "His bio says he is founder and CEO of an email marketing and e-commerce growth firm, working across Boston, New York and Istanbul. He replied twice now.",
+      "why": "Under your reply on a turnaround story"
+    },
+    {
+      "who": "thomasdlvra",
+      "id": "2139100402213916769",
+      "followers": 471,
+      "about": "Apps and design work, asks yours",
+      "say": "Answer his question about you in a line, then ask which design job AI has sped up most for his clients.",
+      "more": "Thomas builds SaaS products and apps for companies worldwide and says he is trusted by leading global brands. He says AI is now in his design work.",
+      "why": "Under your reply asking what he is up to"
+    },
+    {
+      "who": "DanielEmprendeX",
+      "id": "2139070328076738797",
+      "followers": 881,
+      "about": "Builds time and finance apps",
+      "say": "Ask what his time management and finance apps do differently, and which one has the most users so far.",
+      "more": "He builds time management and finance apps and posts in Spanish and English. Ask whether he builds for one market first or both at the same time.",
+      "why": "Under your startups and finance connect post"
+    },
+    {
+      "who": "IlyassElamrani",
+      "id": "2139017916796264827",
+      "followers": 218,
+      "about": "Building an ad-page checker",
+      "say": "Ask how ClickCohere spots an ad that no longer matches its page, and who he sees paying for it first.",
+      "more": "ClickCohere checks that Meta ads match the landing page before launch and keeps watching the page after. He also asks what you have been vibe coding.",
+      "why": "Under your reply asking what he works on"
+    },
+    {
+      "who": "GuanZaoAI",
+      "id": "2139005411697328485",
+      "followers": 78,
+      "about": "Asks which AI evals you trust",
+      "say": "Answer with the tests you trust, then ask which benchmark he still rates. His view gives you a comparison.",
+      "more": "An eval is a test set used to score a model. Public ones leak into training data and top out fast, so scores stop telling good models apart quickly.",
+      "why": "Under your reply to Erden on research"
+    },
+    {
+      "who": "Rifle_Blade",
+      "id": "2139001013646352639",
+      "followers": 421,
+      "about": "Building a tool for repetitive work",
+      "say": "Ask which repetitive task his tool finds most often, and what he learned from the first people to try it.",
+      "more": "He is building a tool that aims to find complicated and repetitive tasks people could hand off. Ask who his first users are and what they handed over.",
+      "why": "Under your Hello X feed intro post"
+    },
+    {
+      "who": "erden_xi",
+      "id": "2139000857865941394",
+      "followers": 4925,
+      "about": "Asks what you plan to build next",
+      "say": "Ask what Erden is building himself, then give a short, general answer on what you want to build in 2027.",
+      "more": "He has about 4,900 followers and liked the idea of building a strong team while researching new ideas. Turn it back to him: what is his team working on?",
+      "why": "Under your reply to Erden on research"
+    },
+    {
+      "who": "im_rohan_scott",
+      "id": "2138998215085314414",
+      "followers": 2309,
+      "about": "Lists three apps in progress",
+      "say": "Ask about the app he built for his mum, since that one has a story, and wish him luck with the approval.",
+      "more": "He is working on an X growth tool and an AI staff scheduling tool that is 80% done, and submitted an app for his mum to the store yesterday.",
+      "why": "Under your reply asking what Scott builds"
+    },
+    {
+      "who": "princebuilds__",
+      "id": "2138980537717158148",
+      "followers": 583,
+      "about": "Asks what brought you to tech",
+      "say": "Say what first pulled you towards tech in one plain line, then ask what he is building in India this year.",
+      "more": "Prince founded a startup building AI for hiring, freelancing and talent matching. He builds in public from India and just followed to connect with people.",
+      "why": "Under your Hello X feed intro post"
     }
   ]
 }
